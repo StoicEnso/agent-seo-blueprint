@@ -7,6 +7,7 @@ playbooks:
   - references/playbooks/maintenance/navigating-google-updates.md
   - references/playbooks/maintenance/keyword-intent-evolution.md
   - references/playbooks/maintenance/gsc-position-4-20-opportunity-mining.md
+  - references/playbooks/maintenance/gsc-query-gap-content-loop.md
   - references/playbooks/maintenance/content-opportunity-audit-and-measurement.md
   - references/playbooks/maintenance/seo-operational-checklist.md
   - references/playbooks/maintenance/local-business-profile-audit.md
@@ -28,6 +29,7 @@ outputs:
   - monitoring/<date>_leading-indicators.json  # the 6 action-task checklist
   - monitoring/<date>_snapshot.json         # raw ordinary-search snapshot payload
   - monitoring/<date>_gsc-4-20-opportunities.json # current, verified quick-win/recovery rows
+  - monitoring/<date>_gsc-query-gap.json # missing-content/intent-mismatch gaps plus rejected/recovery rows
   - monitoring/<date>_content-opportunity-audit.json # optional recurring ranked candidate ledger
   - monitoring/<date>_content-opportunity-summary.md # optional review summary and exact proposed diffs
   - monitoring/content-change-ledger.jsonl # approved-write receipts plus 28/56-day enrollment
@@ -64,6 +66,8 @@ outputs:
 
 4. **Mine current GSC positions 4–20.** Load `references/playbooks/maintenance/gsc-position-4-20-opportunity-mining.md`. Use the latest final 28-day query+page rows, reject stale/irrelevant/intent-mismatched candidates, and inspect the live page/SERP before recommending a narrow change. Keep 90-day-only rows as recovery context unless current data confirms them. Save valid, rejected, and recovery-only rows to `monitoring/<date>_gsc-4-20-opportunities.json` and route implementation briefs to `content-production.md`.
 
+   **Optional missing-content query-gap loop.** When the user wants NEW content opportunities — queries the site ranks for but no dedicated page answers — load `references/playbooks/maintenance/gsc-query-gap-content-loop.md`. Join long-window query rows to their ranking pages, confirm candidates in the current final window, and classify missing-content vs intent-mismatch vs cannibalization/CTR before drafting. Do not create a duplicate page for an intent a comprehensive page already covers. Save records to `monitoring/<date>_gsc-query-gap.json` and route new-content briefs to `content-production.md`; publication stays approval-gated.
+
    **Optional recurring content-opportunity audit.** When the user wants a joined weekly audit rather than a one-off 4–20 list, load `references/playbooks/maintenance/content-opportunity-audit-and-measurement.md` and copy `assets/content-opportunity-ledger.json`. Join the current and previous final windows with the live CMS inventory and prior run. Store real click loss, CTR headroom, and rank headroom separately; use soft estimates only to order a capped review queue. Verify the live page, SERP, canonical, product truth, and cannibalization before drafting. The agent remains read/draft-only. Any approved write must use a deterministic executor that rejects stale revisions, records the live receipt, and enrolls like-for-like +28-day and +56-day reads with same-period site evidence. Save the audit and review summary to the declared outputs.
 
 5. **Track the six leading indicators (the work).** From `measuring-seo-results.md`, log the action-task checklist for the period: (1) content shipped, (2) new keywords/content targeted, (3) existing pages optimized, (4) link opportunities identified + contacted, (5) backlinks acquired, (6) competitor backlinks tracked. Save to `monitoring/<date>_leading-indicators.json`. These are checked weekly; the user fills them or the agent reads them from the workspace (briefs shipped, drafts sent in `outreach/`, etc.).
@@ -99,6 +103,7 @@ outputs:
 - `monitoring/<date>_leading-indicators.json` — the six action-task checklist for the period.
 - `monitoring/<date>_snapshot.json` — raw ordinary-search payload for trend diffing.
 - `monitoring/<date>_gsc-4-20-opportunities.json` — current valid opportunities plus rejected/recovery-only rows.
+- `monitoring/<date>_gsc-query-gap.json` — missing-content and intent-mismatch gaps plus rejected/recovery/cannibalization rows.
 - `monitoring/<date>_content-opportunity-audit.json` — optional ranked candidate ledger with separate real-loss and estimated-headroom signals.
 - `monitoring/<date>_content-opportunity-summary.md` — optional review queue with exact diffs, evidence, assumptions, and dispositions.
 - `monitoring/content-change-ledger.jsonl` — approved-write receipts, stale checks, and 28/56-day measurement enrollment.
