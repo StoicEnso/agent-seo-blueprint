@@ -11,6 +11,7 @@ First-party Google search performance for a property you own/verify:
 - `references/playbooks/maintenance/navigating-google-updates.md` — detect drops aligned with update dates.
 - `references/playbooks/maintenance/keyword-intent-evolution.md` — watch a keyword's clicks/position change as intent shifts.
 - `references/playbooks/maintenance/google-generative-ai-visibility.md` — Google AI impression collection, inclusion-control audit, limitations, and response matrix.
+- `references/playbooks/maintenance/gsc-query-gap-content-loop.md` — long-window query discovery joined to ranking pages; missing-content vs intent-mismatch vs cannibalization classification, hidden-row floor, and new-property window honesty.
 - Workflows: `monitoring.md`, `site-audit.md`.
 
 ## Auth — API path (documented; stub is dependency-free)

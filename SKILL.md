@@ -51,6 +51,7 @@ Do NOT read every playbook up front. Use the workflow runbook + course search to
 | Choose the cheapest/value press-release route, or draft a newsworthy distribution test | Load `references/playbooks/authority/press-release-distribution.md`, compare the current goal-based price path in `assets/press-release-distribution-registry.csv`, then run `workflows/authority-and-links.md`; checkout, payment, and submission remain approval-gated |
 | Find existing editorial link intent (listicle/citation gaps, broken or decayed resources, statistics needs, missing visuals/video, uncited owned assets) | Load `references/playbooks/authority/editorial-link-intent-and-assets.md`, then run `workflows/authority-and-links.md` |
 | Monitor rankings/traffic, GSC 4–20 opportunities, Google AI impressions, provider citation observations, updates, and ROI | `workflows/monitoring.md` |
+| Find queries the site ranks for but has no dedicated content for, and brief new pages | Load `references/playbooks/maintenance/gsc-query-gap-content-loop.md`, then run `workflows/monitoring.md`; classify missing-content vs intent-mismatch vs cannibalization/CTR, keep drafts only, and hold publication for explicit approval |
 | Rank recurring content opportunities, draft narrow fixes, and measure approved changes | Load `references/playbooks/maintenance/content-opportunity-audit-and-measurement.md`, copy `assets/content-opportunity-ledger.json`, then run `workflows/monitoring.md`; route approved briefs to `workflows/content-production.md` |
 | Ask "what does the course say about X" / look up a method | Course search (below) |
 | Ideate content angles / pressure-test a niche with customer personas | ICP personas (below) |
@@ -85,7 +86,7 @@ Distilled, original methodology grouped by area. Load the specific file a step n
   adversarial-agent-orchestration, and mechanic-first-growth-experiments
 - **maintenance/** — navigating-google-updates, keyword-intent-evolution, staying-ahead-with-backlinks,
   measuring-seo-results, evidence-backed operational SEO, technical maintenance, local Business Profile audits,
-  GSC 4–20 opportunity mining,
+  GSC 4–20 opportunity mining, the GSC query-gap content loop for missing-content opportunities,
   content opportunity audits with guarded writes and 28/56-day measurement,
   Google Generative AI visibility measurement, cross-platform AI citation loops, AI-search commerce readiness, and
   Cloudflare Agent Readiness/AEO evidence, and AI Overviews/SERP-feature interpretation
