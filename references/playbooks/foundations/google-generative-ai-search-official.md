@@ -20,6 +20,10 @@ Google says its generative-AI Search features remain rooted in core Search ranki
 
 Operationally, ordinary SEO eligibility comes first: indexed, snippet-eligible, crawlable pages; normal JavaScript SEO; useful page experience; and duplicate-content control.
 
+## Attribution and factuality
+
+[Google Search Central’s attribution guidance](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality) describes how web AI Overviews examine ranked results, how Google’s generative Search systems may run related searches, and how supporting links corroborate claims. This does not require every cited page to rank for the original wording or guarantee a link. Keep material facts visible in text, cite reliable sources, and update material facts when they change. A related search is not a mandate to create a new page. For drafting, see the [article writing guide](../content/search-console-first-article-writing.md). If a page is inaccurately represented, distinguish an issue in the owned page from an incorrect Google attribution; draft corrections or feedback for review before any external action.
+
 ## Content priorities
 
 Prioritize:
