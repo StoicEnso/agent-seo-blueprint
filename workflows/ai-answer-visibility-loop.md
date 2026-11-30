@@ -45,6 +45,8 @@ This is an intelligence and drafting workflow. It is not an automated engagement
 - Never convert answer counts or social observations into estimated impressions, clicks, CTR, conversions, or revenue.
 - A before/after change is observational. It does not prove that one content or outreach action caused the change.
 
+For an end-to-end AEO checklist or a first pilot, use the [AEO operations crosswalk](../references/aeo-operations.md). Keep branded checks separate from discovery and route each finding to the existing workflow that owns the fix.
+
 ## 1. Resolve the workspace and product truth
 
 Run:
