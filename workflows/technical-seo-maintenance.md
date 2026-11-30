@@ -34,6 +34,14 @@ outputs:
 - **Access:** PageSpeed works without setup; GSC is ideal if creds/browser access exists; otherwise use public checks + `site:`/SERP sampling.
 - **Safety:** This workflow is read-only by default. It may create reports and propose recurring scheduler jobs. It never edits the live site or creates/changes schedules without explicit user confirmation.
 
+## Recurring maintenance tasks
+
+Take incidents and due checks from [Monitoring](monitoring.md#daily-weekly-and-release-checks). Record results on the same board, not in a new queue.
+
+1. **Incident check:** Verify the affected URL and intended canonical, response status, index directives and sitemap state. Use Search Console URL Inspection when available. Record what failed and what remains unknown; a `site:` result alone is not indexing proof.
+2. **Priority-page rotation:** Recheck priority URLs every 30–90 days according to risk, or sooner after a relevant change. Review broken links, redirects, rendering, structured data, stale evidence, pricing and plan limits. Record keep, fix or defer with a dated source, owner and next check. Draft fixes through the existing owner workflow.
+3. **Approved release readback:** Verify the intended live page, status, canonical/index eligibility, changed content and affected conversion path. Check the exact revision and name the rollback owner. Record pass or a regression with evidence. Do not submit for indexing, change redirects or publish a correction from this checklist without exact approval.
+
 ## Steps
 
 1. **Load the maintenance playbook.** Read `references/playbooks/maintenance/technical-seo-maintenance.md`. Keep this focused: the output is a ranked fix list, not a sprawling SEO essay.

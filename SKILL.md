@@ -41,6 +41,7 @@ Do NOT read every playbook up front. Use the workflow runbook + course search to
 | Audit a live site (technical + on-page + content) with a prioritized fix list | `workflows/site-audit.md` |
 | Audit Google Business Profile and local SEO readiness without changing the listing | Load `references/playbooks/maintenance/local-business-profile-audit.md`, copy `assets/local-business-profile-audit.csv`, then route website fixes to `workflows/site-audit.md` and measurement to `workflows/monitoring.md` |
 | Run recurring technical SEO/schema/CWV/indexation maintenance | `workflows/technical-seo-maintenance.md` |
+| Run daily and weekly SEO/AEO checks or plan monthly and release maintenance | [Monitoring](workflows/monitoring.md#daily-weekly-and-release-checks) and [Technical SEO Maintenance](workflows/technical-seo-maintenance.md#recurring-maintenance-tasks); use the existing project board. |
 | Audit AI-search/GEO readiness, including current commerce/entity data when applicable | `workflows/geo-audit.md` |
 | Track buyer-question answers, citations, and public social opportunities with an approval queue | `workflows/ai-answer-visibility-loop.md`; use `assets/community-reply-review.json` for an evidence-led Reddit reply draft that stays non-executing until exact approval |
 | Build and monitor a truthful category/citation evidence loop | `workflows/category-citation-loop.md`; copy `assets/ai-citation-source-coverage.csv` when mapping observed versus candidate source classes |
