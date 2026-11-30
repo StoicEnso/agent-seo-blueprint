@@ -1,0 +1,73 @@
+# PRD: Ongoing SEO maintenance and AI search review
+
+**Status:** Proposed. This document does not implement or schedule work.
+**Users:** A site owner, SEO operator and reviewing agent.
+**Goal:** Turn search and site evidence into a small queue of worthwhile fixes. Measure what changed after shipping, and stop work that lacks evidence. Existing runbooks remain the implementation owners.
+
+## Scope and cadence
+
+| Trigger | Work | Output |
+|---|---|---|
+| Existing daily check or release | Verify collection freshness, investigate a material drop or indexing/availability regression, and inspect affected URLs before proposing changes. No content quota. | Incident or release note with evidence, affected URLs and next owner. No new job. |
+| Weekly review | Start with Search Console, check affected pages and highest-value refresh opportunities, inspect relevant internal links and run the agreed buyer-question sample. | One prioritized queue for one site. Pilot with zero or one approved page change per cycle; no suitable action is a valid result. |
+| Monthly review | Review shipped work, comparable outcome windows, unresolved incidents and evidence limits. Reconcile inaccurate pricing, limits and proof on important pages. | Outcome report per source, carry-forward rationale and owner. |
+| 30–90 day review window | Review each priority page on a risk-based interval. Recheck on a price, product or release change sooner. | Verified claim, approved change proposal, or reason to leave unchanged. No automatic edits or date changes. |
+
+## Requirements
+
+1. **Baseline.** Record exact property, host, dates, latest complete day, search type, country/device filters and data limitations. Export up to 16 months of Google Search Console (GSC) pages and queries if useful and available. Use a query–page export or filtered Pages view for real associations; separate totals cannot be joined to invent them. Distinguish measured zero, missing, partial, stale and failed data. Keep exports private; send minimized data only to an approved model/workspace.
+2. **Triage before writing.** Separate technical incidents, real traffic loss, CTR headroom, ranking opportunity, query-to-page gaps and unverified ideas. Compare similar dates and impression volumes. Use long-question and comparison filters for discovery, not intent labels. Check live search intent and whether a useful existing page answers the query before proposing a refresh or new page. Fix a verified crawl/index/serving incident before choosing speculative content work.
+3. **Propose one change.** Capture URL, buyer problem, evidence, exact draft diff, expected outcome, owner, approval state and readback date. Internal link proposals show source, anchor, target, supporting query/position window where available, and the reader's reason. An existing suitable link or no eligible target means no edit. Product claims, comparisons, benchmarks and testimonials need verifiable proof and suitable permissions.
+4. **Check AI search separately.** Version a fixed buyer-question panel. Start with a manageable sample (five prompts for the pilot); expand toward 30 only with a reason and an approved time/cost limit. Record provider, surface, prompt/version, date, locale, account state, named/cited/recommended flags and exact cited URLs independently. Unavailable answers are not missing mentions. Record branded factual errors and trace cited sources where visible; a prompt sample is not visibility share or causal evidence. Track Bing AI Performance independently and use only metrics/filters actually available in the inspected report. Keep ordinary search, AI citations, referrals, qualified leads and revenue separate. Record self-reported attribution separately.
+5. **Release and measurement.** Review draft, proof and changes against the approved revision. A named operator owns approval, apply/rollback, and live verification. Use URL Inspection to check eligibility; an indexing request is optional, approval-gated and not guaranteed to speed indexing. Record the release, readback and agreed follow-up windows (such as 28 and 56 days when volume supports them). Check confounders and comparable windows; do not claim success because a metric moved once.
+6. **No independent execution.** Use existing schedules only in their approved scope. A new schedule, paid provider, publication, redirect/deletion, crawler policy edit, external profile change, outreach or public submission needs separate approval. No production credentials, customer evidence or analytics exports in this repository. No automated engagement, bot-wall bypass, or quota evasion.
+
+## Source-to-work map (all 30 ideas)
+
+The [source post](https://x.com/ethanplusai/status/2127089459363520723) supplies leads, not platform rules. Numbers below refer to its numbered ideas.
+
+| # | How to use it |
+|---|---|
+| 1 | Start with GSC; verify linked query–page evidence before choosing gaps. Export only accessible history and compare like windows. |
+| 2 | Optional GSC filter `^(?:\S+\s+){7,}\S+$` finds eight-plus whitespace-delimited words. It does not reveal prompts or measure AI demand. |
+| 3 | Test a real buyer question and a short sourced answer on an appropriate page; no exact-match H2, sentence quota or citation guarantee. |
+| 4 | Flag commercial comparison phrases with a case-insensitive filter, then verify intent, impressions and the right page. Positions 4–20 are a review band, not revenue proof. |
+| 5 | Compare refresh versus new page and preserve useful intent and history. Propose title/H1 changes only when the evidence supports them. |
+| 6 | Review contextual internal links; no anchor or 3–5 link quota. Show source, proposed anchor, target and evidence before approval. |
+| 7 | Use available Bing AI Performance metrics and page/grounding data with limits. Do not assume exact prompts, filters or citation share exist for an account. |
+| 8 | Use a fixed, versioned panel with comparable settings and distinct named, cited and recommended outcomes. |
+| 9 | Record repeated citations and qualify editorial opportunities. A cited URL is not evidence of traffic, impact or outreach permission. |
+| 10 | Optional `llms.txt`/Markdown only for a defined consumer and tested need. Google requires no such file for AI features. No mirror rollout or lift claim. |
+| 11 | Audit robots, CDN/WAF and rendering. Map search/retrieval bots separately from training controls using provider docs; blocked training does not prove search invisibility. Do not bypass controls. |
+| 12 | Compare served and rendered content; make public proof accessible with semantic HTML. Mouse selection or raw HTML alone is not a crawler test. |
+| 13 | Maintain a sourced, consistent product description; adapt to each legitimate profile instead of enforcing literal repetition. |
+| 14 | State category, buyer, job and limits using verified product facts. |
+| 15 | Give honest, sourced comparisons and say when another option wins; no mandatory heading or word count. |
+| 16 | Create a narrow use-case page only for a distinct audience/intent with real evidence, not thin variants or fabricated customer results. |
+| 17 | Publish original data only with method, date, privacy/rights review and reproducible facts. |
+| 18 | Inspect traffic, links, conversions and canonical coverage before a consolidation or removal proposal. No automatic deletions. |
+| 19 | Programmatic pages need distinct value and template QA on samples; no mass publishing of near-duplicates. |
+| 20 | Treat public threads as research. Any approved contribution must follow community rules and disclose relevant affiliation; no stealth profile-link tactic. |
+| 21 | Compare products honestly in video when useful. Do not infer a ranking advantage or that video is inherently reliable. |
+| 22 | Review eligible entity profiles for factual consistency; claim or edit only the exact approved listing. |
+| 23 | Use URL Inspection on a meaningful release; consider an authorized request for an eligible URL, not every page by default. |
+| 24 | Keep AI referral rules, ordinary organic search and self-reported prompts separate; assisted or untagged traffic stays uncertain. |
+| 25 | For an installable product, test docs in a clean non-production environment with fixtures and least-privilege test access. No unreviewed install command, live secrets or production writes. |
+| 26 | Run the one-site weekly pilot with an exact review, changelog and matching follow-up observations; no schedule created. |
+| 27 | Use AI for evidence triage and drafts, and require factual and editorial review before publishing. |
+| 28 | Prepare tailored editorial outreach only after relevance, affiliation and evidence checks; no auto-send or paid followed-link exchange. |
+| 29 | Log inaccurate branded answers and source URLs; correct verified owned facts after approval, and treat third-party changes as requests. |
+| 30 | Review important pages for stale proof or pricing; change displayed modification dates only after a material edit. |
+
+## Pilot acceptance
+
+- A saved-data dry run produces one review packet (or an evidence-backed no-action result). Simulate both an SEO incident and a normal weekly cycle. Reuse the [monitoring](../workflows/monitoring.md), [technical maintenance](../workflows/technical-seo-maintenance.md), [content production](../workflows/content-production.md), [AI answer visibility](../workflows/ai-answer-visibility-loop.md) and [authority](../workflows/authority-and-links.md) routes; no parallel reporting system.
+- Fixtures cover partial/late GSC data, ambiguous page attribution, a false commercial match, unavailable provider, duplicate proposal, stale approval, and one valid comparison-page refresh. No fixture performs a write. An approved live pilot reports a release receipt, follow-up dates and measured outcomes separately; no uplift promise.
+- Review time, evidence coverage, duplicates rejected, approved changes verified, and qualified organic outcomes are reported separately. After four weekly reviews, keep, narrow or pause based on review cost, confirmed value and remaining evidence gaps. Pause a lane if required data is stale, access is unavailable, or approval changes.
+
+## Platform references
+
+- [Google: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
+- [Google: Request a recrawl](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl)
+- [Google: robots.txt and Google crawlers](https://developers.google.com/search/docs/crawling-indexing/robots/intro)
+- [OpenAI: bots and user agents](https://developers.openai.com/api/docs/bots)
