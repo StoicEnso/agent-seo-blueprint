@@ -58,6 +58,8 @@ Use this as a manual review loop. Reuse existing approved collection; this secti
 
 A review row records date and data window, target, evidence and its limits, action or no-change reason, owner and next check. For a proposal, include the exact draft revision, reviewer and approval state. For a release, add the receipt and live readback. See the [operating scope and pilot](../docs/seo-maintenance-prd.md#manual-operating-loop).
 
+**Optional query slices for the existing weekly review.** Use an optional Search Console RE2 query filter `^(?:\S+\s+){7,}\S+$` to discover whitespace-separated queries of eight or more words. Keep the unfiltered baseline; this misses phrasing without spaces and is not a demand measure. Treat how/what/why and positions 8–15 as optional slices, not new gates or quotas. Check actual query+page ownership, intent and SERP features before treating low clicks as a page gap. For a launch, compare a dated branded-query filter across complete like-for-like windows; timing alone does not establish lift. Use longer available history for seasonality, not to hide a stale signal. Do not request indexing or add a new cadence from these slices.
+
 **Steps.**
 
 1. **At setup, ASK the cadence and configure.** Load `references/playbooks/maintenance/measuring-seo-results.md` — it recommends: **inputs weekly, outputs reviewed monthly, full leading-vs-trailing analysis quarterly.** Recommend that rhythm, then ask the user to confirm a cadence. Record it in `project.json` (`monitoring.enabled`, `monitoring.cadence`, `monitoring.tracked_keywords`) via the workspace config.

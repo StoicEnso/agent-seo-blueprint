@@ -50,6 +50,8 @@ outputs:
 - **Product-quality precheck:** load `references/playbooks/authority/understanding-authority.md` and audit the page as a writer about to link to it — fix embarrassing flows / pop-ups / slow loads FIRST. Displacement tactics depend on `match-and-exceed` (you must be objectively better).
 - **Data sources:** Ahrefs (Site Explorer → Backlinks) via `ahrefs_client.py`; live SERP via `serp_capture.py`; contact-finding (e.g. Hunter.io) is a manual/user step the drafts reference. Browser fallbacks in `references/integrations/ahrefs.md` / `serp.md`.
 
+**Profile, platform, and cited-source intake.** A public profile or cited page is a lead, not a backlink or a ranking result. Require a real buyer or editorial reason, current destination-owned eligibility and terms, and a checked cost or `unknown`. A developer profile requires a genuine product use, not a registration just for a link. Use the same evidence row to distinguish `observed source`, `qualified candidate`, and `verified live link`. After exact approval and an authorized write, verify the live public page, correct destination, rendered link and `rel` attribute. Keep contextual internal links in Content Production. Reject link-only accounts, mass placements and promised lift from a domain rating.
+
 **Steps.**
 
 1. **Set strategy & map the landscape.** Load `understanding-authority.md`. Identify the top-ranking competitor for the money keyword (`serp_capture.py`), then Site-Explorer it in Ahrefs (`ahrefs_client.py`) → Backlinks. Note high-DR, dofollow, low-dilution, topically-relevant referring domains — this is the raw target pool. Weight by quality (DR is logarithmic; few outbound links = more value passed), not count.
