@@ -47,6 +47,8 @@ outputs:
 
    For a proposed “tiny avoided loop,” copy `assets/tiny-loop-opportunity-map.csv` to `research/<date>_tiny-loop-opportunity-map.csv`. Screen one named audience and one loop. Require evidence of recurrence, consented context access, a reviewable prepared output, explicit approval before consequential action, an observable closure receipt, a safe expiry/deletion path, and separate search-demand or first-party user evidence. A creator's opportunity forecast is not demand validation.
 
+   **Competitor evidence.** Sample several relevant search results and public buyer-facing pages. Record their observable offer, audience, primary action, page format and evidence gap with URL, locale and date. Match buyer intent, not the top result’s surface. Do not infer demand, private conversions or a complete funnel from tracking tags, event names or a vendor screenshot. Use public Reddit questions as signals, not copy or proof of demand.
+
 2. **Find candidate niches (new build).** Load `references/playbooks/research/finding-and-validating-niches.md` for the data-dump hunt method. Run the filtered Ahrefs Keyword Explorer dump via `scripts/ahrefs_client.py` (or the browser fallback): KD ≤ 20, volume > 100, target country, plus a buildable include-word (`generator`/`maker`/`free`/`tool`, optionally `AI`). Skim for buildable gems; write candidates to `research/<date>_niche-candidates.json` via `python3 scripts/report.py note --workspace <DIR> --subdir research --name niche-candidates --data <json>`.
 
 3. **(Optional) Summon ICP personas for divergent ideation.** When the niche is fuzzy or you want non-obvious angles/keyword seeds, dispatch persona subagents per `agents/icp-persona.md`:
