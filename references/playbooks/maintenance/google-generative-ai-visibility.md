@@ -2,9 +2,11 @@
 
 ## Purpose
 
-Use Google Search Console's **Generative AI performance report** to measure whether canonical pages receive impressions in Google AI Overviews and AI Mode, then route evidence-backed follow-up work. This is a Google-only visibility workflow; it does not measure ChatGPT, Claude, Perplexity, Grok, clicks, conversions, or revenue.
+Use Google Search Console's **Generative AI performance report** to measure how pages receive impressions and clicks in Google AI Overviews and AI Mode, then route evidence-backed follow-up work. This is a Google-only visibility workflow; it does not measure ChatGPT, Claude, Perplexity, Grok, conversions, or revenue.
 
 Official references (verify again at execution time because rollout and fields can change):
+
+- 1 December 2026 rollout: https://developers.google.com/search/blog/2026/12/search-generative-ai-insights
 
 - Google AI optimization guide: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
 - Generative AI performance report: https://support.google.com/webmasters/answer/16984139
@@ -15,50 +17,24 @@ Official references (verify again at execution time because rollout and fields c
 
 Record the property, retrieval date, report date range, dimension, filters, and whether the newest data is preliminary. Treat every export as a snapshot, not proof of causality.
 
-The report currently provides **impressions only** for AI Overviews and AI Mode. Available dimensions are:
+### Performance reports: Search and Discover
 
-- canonical/final page URL;
-- country;
-- date (Pacific Time; day/week/month granularity);
-- device (desktop/tablet/mobile).
+Google announced clicks and average click-through rate (CTR) alongside impressions for the dedicated Search and Discover generative AI reports on 1 December 2026. Capture only fields visible on the exact property. For Search, the report covers AI Overviews and AI Mode together; the documented dimensions are final linked page URL, country, date (Pacific Time), and device. Keep Discover in its separate report and use only its exposed dimensions. Use the report's CTR, or compute clicks divided by impressions only for the same scope with a nonzero denominator. Do not mix ordinary Search clicks with AI impressions or average row CTRs to create a chart total. Search totals and dedicated Search AI totals overlap; do not add them. Do not infer individual queries, position, feature-level splits, conversions, or revenue. Keep legacy impression-only captures valid; missing clicks or CTR are not zero.
 
-Do not invent unavailable fields. In particular:
+### Insights: query groups and impression-share bands
 
-- do not calculate AI CTR without an AI-click denominator;
-- do not report AI queries unless Google adds and documents that dimension;
-- do not claim a row identifies AI Overview versus AI Mode separately unless the live report exposes a documented feature filter;
-- do not combine this report with ordinary GSC clicks and call the ratio "AI CTR";
-- do not infer leads, revenue, or platform causality from impressions.
+In Search Console Insights, read the **Generative AI features** card separately from **All search results**. Record its window, group label, trend bucket, impressions, and exact share range if shown. Groups are semantic clusters, not exact queries or provider fan-out traces. Impression share is the fraction of Google Search generative AI responses for the group that included at least one link to the property. Google shows five ranges (`0–20%`, `20–40%`, `40–60%`, `60–80%`, `80–100%`) for groups with **more than 100 impressions**. Do not turn a band into a point estimate, search volume, or competitor market share. Do not attach report-wide clicks or CTR to a group. The card is rolling out to a subset of properties; do not treat a missing card or band as zero.
 
-Normal Search Console limitations apply: limited rollout, access only for eligible properties with sufficient impressions, a 1,000-row table limit, preliminary newest data, and chart/table discrepancies caused by property-versus-page aggregation.
+### Platform properties and grouped overview
+
+For already verified YouTube, Instagram, TikTok and X platform properties, check the Google AI performance reports and the rollout-dependent Insights card. This is Google discovery of platform content, not native platform analytics. Property groups are automatically created during the gradual rollout for at least two related verified properties, including at least one platform property. Record the actual group and member list. Keep the **Total performance on Google Search** panel (Search results, Discover and Google News) separate from the **Search generative AI features** panel (clicks, impressions and per-property contributions). Do not add a group total to member totals or assume missing properties contribute zero. Do not add properties or change ownership during a read-only check.
 
 ## Collection workflow
 
-1. Confirm the exact GSC property (Domain vs URL-prefix) and date range.
-2. Open the direct report. If absent, record `not available` and distinguish rollout/access from `zero visibility`; do not score the site as failed.
-3. Export or capture four views: pages, countries, dates, and devices.
-4. Preserve chart total separately from table rows because aggregation can differ.
-5. Save a raw snapshot with this minimum shape:
-
-```json
-{
-  "site": "sc-domain:example.com",
-  "retrieved_at": "2026-07-23T18:00:00Z",
-  "period": "2026-06-25..2026-07-22",
-  "surface": "google_search_generative_ai",
-  "included_features": ["AI Overviews", "AI Mode"],
-  "metrics": {"impressions": 1234},
-  "dimensions": {
-    "pages": [{"key": "https://example.com/page", "impressions": 200}],
-    "countries": [{"key": "GBR", "impressions": 500}],
-    "devices": [{"key": "MOBILE", "impressions": 800}],
-    "dates": [{"key": "2026-07-22", "impressions": 80}]
-  },
-  "limitations": ["impressions_only", "no_query_dimension", "limited_rollout"]
-}
-```
-
-6. Compare like-for-like periods and the same property/dimension. Annotate control changes, migrations, indexation incidents, or major content launches.
+1. Confirm the exact property (Domain vs URL-prefix vs platform), date range, report and filters. Check Search performance, Discover performance, Insights and property-group overview independently where relevant. Use the UI or a user-supplied export; the ordinary Search Analytics API contract does not document these new dedicated reports/cards as an API feed.
+2. Record `available`, `not_available`, `blocked` or `not_checked` per view. Capture only what is shown, note truncation/preliminary data and keep chart totals separate from dimension rows (property vs page aggregation can differ; up to 1,000 table rows). Keep a raw screenshot/export locator internally and note retrieval time.
+3. Save the existing `monitoring/<date>_google-ai-visibility.json` snapshot. The legacy `site`, `retrieved_at`, `period`, `surface`, `metrics`, `dimensions` and `limitations` fields stay valid. For newer data, add separate optional view records; label `status` and include exact period, property or group, surface, filters, evidence locator and limitations per record. Put Search/Discover clicks, impressions and report CTR under each performance view's `metrics`; keep query-group rows and group-member contributions in their own views. Omit unexposed metrics rather than filling zero. Do not change the ordinary GSC query/rank contract.
+4. Compare matching property, surface, filters and complete periods; annotate launches or eligibility changes. Prioritize a valuable page with a verified visibility or click opportunity. Compare referrals and qualified outcomes separately; no causal or revenue claims from Search Console alone.
 
 ## Inclusion-control check
 
@@ -95,7 +71,7 @@ Report coverage as observed—not as a quota. A missing role becomes a content o
 - **Impressions rising** → identify which canonical pages/countries/devices gained; correlate separately with ordinary GSC, analytics referrals, leads, and revenue.
 - **Impressions concentrated on a few informational pages** → inspect whether valuable product/pricing/proof pages are indexable, useful, internally linked, and supported by genuine evidence.
 - **Impressions low across the site** → check index/snippet eligibility, crawlability, content quality, entity clarity, authority, and whether priority pages satisfy real questions.
-- **Impressions high but site traffic weak** → do not call this an AI CTR problem. Assess whether pages offer a compelling reason to visit and use ordinary click/referral/conversion evidence separately.
+- **Impressions high but site traffic weak** → inspect reported AI clicks and CTR only if available on the same view. Otherwise leave AI CTR unknown. Check buyer usefulness and preserve separate ordinary Search, referral and conversion evidence.
 - **Country/device gap** → verify localization, canonical/hreflang, mobile experience, and actual market demand before creating content.
 
 ## Official Google doctrine to preserve

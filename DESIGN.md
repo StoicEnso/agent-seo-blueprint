@@ -129,7 +129,7 @@ points → artifacts to emit (into the workspace). The five:
 3. **site-audit** — technical + on-page + content audit of a live site → prioritized, severity-ranked fix list.
 4. **authority-and-links** — link stealing, HARO, affiliate, manual outreach, content rings, and one-site hosted-publishing
    pilots → opportunity lists + drafted outreach/pages (never sent or published without confirmation).
-5. **monitoring** — ordinary rank/traffic snapshots, optional impression-only Google AI visibility snapshots,
+5. **monitoring** — ordinary rank/traffic snapshots, optional Google AI report snapshots scoped by property and surface,
    optional separated Cloudflare readiness/synthetic-panel/operator-activity evidence, optional provider-specific
    citation observations, Google-update detection/response, and "is it paying off" measurement; on-demand plus optional
    scheduled (via the `schedule`/`loop` skills) with a recommended cadence chosen at setup.

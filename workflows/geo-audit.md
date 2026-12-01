@@ -108,10 +108,10 @@ Load `references/playbooks/maintenance/google-generative-ai-visibility.md`. Chec
 - property and retrieval date;
 - report date range;
 - availability/access state;
-- impressions by the dimensions the live report exposes;
+- impressions, clicks and CTR by the dimensions the live report exposes;
 - newest-data/aggregation/row-limit caveats.
 
-At the 2026-07-10 source version the report is impression-only. Do not invent AI clicks, queries, CTR, conversions, or AI Overview-versus-AI Mode attribution. If the report is absent, record `not_available` or `blocked`; absence is not proof of zero visibility.
+From 1 December 2026, Google reports AI impressions, clicks and CTR where exposed. Check the Search and Discover reports separately. Insights query-group impressions and share bands, verified platform-property reporting and grouped views each need their own availability check. Do not infer individual queries, separate AI Overviews/AI Mode attribution or conversions. If absent, record `not_available` or `blocked`, not zero visibility.
 
 ### 5. Add optional Cloudflare and provider citation lanes when they are in scope
 
@@ -225,7 +225,7 @@ Use this optional-rich input shape. `report.py audit` remains backward compatibl
     "status": "available|not_available|blocked|not_checked",
     "date_range": null,
     "evidence": null,
-    "limitations": ["impressions_only", "no_query_dimension"]
+    "limitations": ["no_individual_ai_queries", "no_feature_level_attribution"]
   },
   "agentic_readiness": "assessed|not_applicable|not_checked",
   "dimension_notes": {},

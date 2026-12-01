@@ -292,7 +292,7 @@ Ask the agent things like:
 - *"Find link opportunities for mysite.com."* → `authority-and-links` → opportunity list + drafted outreach (you approve before sending).
 - *"Can Telegra.ph give all my sites dofollow links?"* → `hosted-publishing-experiments` + `authority-and-links` → evidence-led fit rows and one held pilot; no dofollow/indexing promise and no automatic page creation.
 - *"Set up weekly rank/traffic monitoring."* → `monitoring` → snapshots + optional schedule.
-- *"Which pages appear in Google AI Overviews or AI Mode?"* → `monitoring` + `google-generative-ai-visibility` → impression-only page/country/date/device evidence with limitations.
+- *"Which pages appear in Google AI Overviews or AI Mode?"* → `monitoring` + `google-generative-ai-visibility` → Google AI impressions, clicks and CTR when exposed; Insights query groups and property-group data stay in separate views.
 - *"What does Cloudflare show about agent access, AI citations, and operator traffic?"* → `geo-audit` or `monitoring` + `cloudflare-agent-readiness-and-aeo` → three separate evidence lanes with access state and limitations.
 - *"Show me how ChatGPT/Copilot/Perplexity/Claude cite us for buyer questions."* → `geo-audit` or `category-citation-loop` + `cross-platform-ai-citation-loop` → provider-specific observation sets with separated metrics.
 - *"Track AI answers and find relevant Reddit discussions without posting."* → `ai-answer-visibility-loop` → a versioned question panel, public social evidence, separated metrics, ranked research candidates, and a non-executing approval queue. Optional reply packets require verifiable authority, a useful answer, mechanism detail, respectful correction, value-led follow-up, clear affiliation, and exact approval before posting.
@@ -320,7 +320,7 @@ extra setup. What's *not* shipped is the paid-course **transcripts** — they ar
 
 - **Irreversible actions** (publishing content, sending outreach/email, submitting forms, disavow uploads) are **drafted
   only** and require explicit user confirmation. Nothing is auto-sent or auto-published.
-- **AI-search evidence** stays provider-specific: Google AI impressions remain separate from cross-platform citation observations, and neither dataset implies clicks, CTR, conversions, revenue, or a universal GEO score.
+- **AI-search evidence** stays provider-specific: Google-reported AI clicks, impressions and CTR stay separate from cross-platform citation observations. Neither dataset implies conversions, revenue, or a universal GEO score.
 - **Cross-platform citation tactics** must stay truthful: no fabricated mentions, spam, fake discussion, or undisclosed influence. The vendor-authored 14.7K Copilot-citation field claim is treated only as unverified input, never as a benchmark or causal proof.
 - **Topic architecture** maps distinct user jobs and contextual links; it never fabricates a topical-authority score or creates thin pages to inflate depth.
 - **Hosted-publishing/API experiments** use one original, useful, site-specific pilot. Telegra.ph submission is technically possible through its official API, but inspected external links were `nofollow`; `index, follow` is crawl eligibility, not guaranteed indexing. Verify rendered public HTML and business outcomes. Reject unlimited, duplicated, spun, doorway, or exact-match-anchor batches, and require exact-write approval.
