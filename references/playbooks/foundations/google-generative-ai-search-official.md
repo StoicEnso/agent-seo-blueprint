@@ -54,7 +54,7 @@ Human-friendly structure, authentic third-party reputation, and valid structured
 
 ## Measurement
 
-Use the Search Console Generative AI performance report when available. At the source date it is impression-only: pages, countries, dates, and devices are available, while AI clicks, queries, CTR, conversions, and feature-level attribution are not. Record the property, date range, dimensions, limitations, and retrieval date. If access/reporting is unavailable, say so; do not substitute an invented GEO score.
+Use the Search Console Generative AI performance report when available. Google added dedicated Search and Discover AI clicks and CTR on 1 December 2026. Capture only exposed fields. Insights query groups and impression-share bands are a separate rollout, not individual queries or feature-level attribution. Record the property, date range, dimensions, limitations, and retrieval date. If access/reporting is unavailable, say so; do not substitute an invented GEO score.
 
 ## Agentic experiences
 

@@ -28,8 +28,26 @@ class GoogleGeoGuardrailsTest(unittest.TestCase):
         self.assertIn("Generative AI performance report", workflow)
         self.assertIn("Google myth-busting guardrails", workflow)
         self.assertIn("Do not generalize that source to other providers", workflow)
-        self.assertIn("the report is impression-only", workflow)
-        self.assertIn("Do not invent AI clicks, queries, CTR, conversions", workflow)
+        self.assertIn("AI impressions, clicks and CTR where exposed", workflow)
+        self.assertIn("Do not infer individual queries", workflow)
+
+    def test_december_rollout_keeps_search_console_views_separate(self):
+        playbook = (ROOT / 'references/playbooks/maintenance/google-generative-ai-visibility.md').read_text(encoding='utf-8')
+        for required in ('more than 100 impressions', '0–20%', '80–100%',
+                         'at least one platform property', 'not native platform analytics',
+                         'missing clicks or CTR are not zero', 'does not document these new dedicated reports',
+                         'Do not add a group total to member totals', 'Do not attach report-wide clicks or CTR to a group'):
+            self.assertIn(required, playbook)
+
+    def test_current_and_legacy_evidence_render_without_inventing_metrics(self):
+        report = load_report_module()
+        for metrics in ({'impressions': 200}, {'impressions': 200, 'clicks': 5, 'ctr': 0.025}):
+            with tempfile.TemporaryDirectory() as tmp:
+                output = report.render_audit(tmp, 'AI snapshot', {'google_ai_performance': metrics})
+                rendered = output.read_text(encoding='utf-8')
+            self.assertIn('200', rendered)
+            self.assertEqual('clicks' in rendered, 'clicks' in metrics)
+            self.assertEqual('ctr' in rendered, 'ctr' in metrics)
 
     def test_google_hacks_are_explicitly_rejected(self):
         combined = "\n".join(

@@ -52,7 +52,7 @@ Do NOT read every playbook up front. Use the workflow runbook + course search to
 | Test Telegra.ph or another hosted-publishing/API backlink claim | Load `references/playbooks/authority/hosted-publishing-experiments.md`, copy `assets/hosted-publishing-experiment.csv`, then run `workflows/authority-and-links.md`; draft and verify one site-specific pilot before any expansion, and never treat API access, `index, follow`, or a domain metric as proof of a dofollow link |
 | Choose the cheapest/value press-release route, or draft a newsworthy distribution test | Load `references/playbooks/authority/press-release-distribution.md`, compare the current goal-based price path in `assets/press-release-distribution-registry.csv`, then run `workflows/authority-and-links.md`; checkout, payment, and submission remain approval-gated |
 | Find existing editorial link intent (listicle/citation gaps, broken or decayed resources, statistics needs, missing visuals/video, uncited owned assets) | Load `references/playbooks/authority/editorial-link-intent-and-assets.md`, then run `workflows/authority-and-links.md` |
-| Monitor rankings/traffic, GSC 4–20 opportunities, Google AI impressions, provider citation observations, updates, and ROI | `workflows/monitoring.md` |
+| Monitor rankings/traffic, GSC 4–20 opportunities, Google AI reporting, provider citation observations, updates, and ROI | `workflows/monitoring.md` |
 | Diagnose a sharp fall in Search Console impressions and prepare the daily incident check | `workflows/search-impression-drop.md`; copy `assets/search-impression-drop-snapshot.md` |
 | Rank recurring content opportunities, draft narrow fixes, and measure approved changes | Load `references/playbooks/maintenance/content-opportunity-audit-and-measurement.md`, copy `assets/content-opportunity-ledger.json`, then run `workflows/monitoring.md`; route approved briefs to `workflows/content-production.md` |
 | Ask "what does the course say about X" / look up a method | Course search (below) |
@@ -182,8 +182,7 @@ written by `scripts/report.py` ⇄ templates in `assets/`.
   and independent demand evidence. The safe default is prepare, not commit.
 - **Operational SEO checklists** are coverage ledgers, not ranking formulas: preserve conditional guidance, use GSC over
   `site:` counts for indexation, and require URL/template-level evidence before marking a check complete.
-- **Google AI visibility** stays evidence-bound: its Search Console report is Google-only and impression-only. Never invent
-  AI clicks, queries, CTR, conversions, or cross-platform coverage; keep ordinary Search and AI snapshots separate.
+- **Google AI visibility** stays evidence-bound: its Search Console reports are Google-only. Record reported impressions, clicks and CTR when exposed. Keep Insights query-group share bands and property-group views separate; never infer exact queries, conversions, or cross-platform coverage.
 - **Cloudflare AI evidence** stays three-lane: vendor readiness checks, a precomputed synthetic AEO category panel, and
   first-party operator traffic/errors. Never merge them into a universal score, user-query impressions, or causal proof;
   verify early-access and pricing state from first-party evidence before asserting availability or cost.
