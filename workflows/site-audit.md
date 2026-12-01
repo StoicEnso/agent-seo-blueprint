@@ -30,6 +30,8 @@ outputs:
 
 # Site Audit
 
+If the trigger is a sharp fall in Search Console impressions, first use [Search impression drop diagnosis](search-impression-drop.md) to verify the data and triage indexing, crawling, enforcement, demand, and ranking. Then use this audit where the evidence warrants it.
+
 **When to run this.** The user has a live site and asks "why isn't this ranking / converting", wants a health check before investing in content or links, or a page that used to rank has slipped. Read-only and safe — it inspects and reports; it changes nothing on the site.
 
 **Prerequisites.**

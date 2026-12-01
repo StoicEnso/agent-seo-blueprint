@@ -39,6 +39,8 @@ outputs:
 
 # Monitoring
 
+For a sharp impression drop or apparent zero, start with [Search impression drop diagnosis](search-impression-drop.md) before attributing it to a Google update, intent shift, or content quality. Use its one snapshot per check for the incident cadence without creating a schedule.
+
 **When to run this.** A site has live, ranking (or settling) content and the user wants ongoing maintenance: periodic rank/traffic snapshots, a quick read after a Google update, or a "did our work pay off" review. Stage 4 of the loop — it never ends. Runs **on-demand** OR on a **schedule** the user chooses at setup.
 
 **Prerequisites.**
