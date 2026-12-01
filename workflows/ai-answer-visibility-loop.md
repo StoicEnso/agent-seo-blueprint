@@ -45,6 +45,8 @@ This is an intelligence and drafting workflow. It is not an automated engagement
 - Never convert answer counts or social observations into estimated impressions, clicks, CTR, conversions, or revenue.
 - A before/after change is observational. It does not prove that one content or outreach action caused the change.
 
+For an end-to-end AEO checklist or a first pilot, use the [AEO operations crosswalk](../references/aeo-operations.md). Keep branded checks separate from discovery and route each finding to the existing workflow that owns the fix.
+
 ## 1. Resolve the workspace and product truth
 
 Run:
@@ -207,7 +209,7 @@ The exact final draft, destination, identity, affiliation disclosure, product cl
 
 ## 10. Retest and interpret honestly
 
-Run the same question versions, provider/surface, locale, and sample plan for four baseline weeks before changing cadence. Track social opportunity changes as discovery evidence only.
+Run the same question versions, provider/surface, locale, and sample plan for four baseline weeks before changing cadence. Track social opportunity changes as discovery evidence only. The bounded [AEO pilot](../references/aeo-operations.md#start-here) uses one baseline and at most one matched retest instead; it does not start the four-week run.
 
 After approved content or outreach has had time to be discovered:
 
@@ -217,6 +219,14 @@ After approved content or outreach has had time to be discovered:
 - label sequence and timing, not causality.
 
 Do not automate a schedule until the manual workflow passes, parser precision is acceptable, costs are known, and the approval queue stays manageable.
+
+## 11. Daily triage, weekly review and maintenance
+
+This is a manual review loop. Reuse the existing [Monitoring](monitoring.md) review and project board. Do not create another tracker, schedule or automatic fix.
+
+- **Daily — triage existing evidence only.** Check for broken or stale inputs, failed captures and material errors already reported in answers (for example outdated pricing, plan limits or eligibility). Verify claims against dated product truth and route confirmed issues. Do not run new AI prompts daily. Mark missing evidence as unknown, not zero.
+- **Weekly — review open items and decide whether to retest.** Read completed results by provider and surface. Keep branded accuracy separate from unbranded discovery. Check changed citations and buyer questions, then record no change or propose one well-supported fix during the pilot. Run a matched panel only when it is due under the approved plan or when a material change warrants it within that plan. Log the data window, evidence link, owner, approval state and next check on the existing board.
+- **Monthly and after an approved release — maintain the sources.** Recheck priority pricing, feature, comparison and help pages for stale facts, broken links, rendering and index eligibility. Route URL and release checks to [Technical SEO Maintenance](technical-seo-maintenance.md); route copy to [Content Production](content-production.md) and independent source corrections to [Authority and Links](authority-and-links.md) as drafts only. After a release, verify the exact live change before a matched retest, and report answer observations separately from search, referrals and qualified outcomes.
 
 ## Stop conditions
 
@@ -233,5 +243,7 @@ Stop and mark the lane blocked when:
 - provider/model drift makes a before/after comparison invalid.
 
 ## Done condition
+
+For the bounded AEO pilot, close with the eight-question panel, linked evidence for collected slots, explicit blocked/unknown slots, and one approved next check or a no-change reason. Social collection is not required for the pilot. For the full loop, use the closeout below.
 
 The workspace contains validated product truth, a versioned ten-question panel, raw provider-specific answer runs, deterministic separated metrics, raw public social captures, a ranked research-only opportunity file, and an approval queue with no externally executed action. Findings state sample sizes and limitations. Every proposed page or draft maps to a real observed gap and preserves human approval.
