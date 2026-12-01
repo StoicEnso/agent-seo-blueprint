@@ -48,6 +48,16 @@ For a sharp impression drop or apparent zero, start with [Search impression drop
 - **From the user (asked at setup):** the cadence (see step 1), the most important keywords/pages to track, and the top 3–5 competitors to benchmark against.
 - **Data sources:** Google Search Console (`gsc_pull.py`) for impressions/clicks/avg-position/per-keyword movement; GA4 (`ga4_pull.py`) for organic sessions/engagement/conversions; Ahrefs (`ahrefs_client.py`) for competitor backlink pace; live SERP (`serp_capture.py`) for intent/format checks. Browser fallbacks in `references/integrations/<src>.md`. GSC/GA4 OAuth is done by the user; the skill guides, never auto-auths.
 
+## Daily, weekly and release checks
+
+Use this as a manual review loop. Reuse existing approved collection; this section does not add or change a schedule. Use one project board or existing ledger, with stable issue IDs and links to evidence.
+
+- **Daily:** Record the latest complete Search Console day and status of expected inputs. Flag material traffic or conversion-path regressions only with comparable evidence. Inspect affected priority URLs when a real alert appears. Mark stale, partial and missing inputs separately; never count them as zero. Record pass, input gap or incident with an owner and next check. No daily AI panel run.
+- **Weekly:** Reconcile open items and release readbacks. Compare complete periods with the same scope, then inspect the best evidenced opportunity, including the page, buyer intent and relevant internal links. Use [AI Answer Visibility](ai-answer-visibility-loop.md) only when an existing panel is due or a material change justifies a matched retest. Keep branded accuracy separate from discovery. Put zero or one proposed page change into review during a pilot; no change is valid.
+- **Monthly and after a release:** Review due follow-ups and qualified outcomes. Send page checks and approved-release readbacks to [Technical SEO Maintenance](technical-seo-maintenance.md#recurring-maintenance-tasks). Keep release receipt, verification and outcome separate. Use comparable 28- and 56-day reads when enough data exists; keep organic search, AI answers, referrals and qualified outcomes separate.
+
+A review row records date and data window, target, evidence and its limits, action or no-change reason, owner and next check. For a proposal, include the exact draft revision, reviewer and approval state. For a release, add the receipt and live readback. See the [operating scope and pilot](../docs/seo-maintenance-prd.md#manual-operating-loop).
+
 **Steps.**
 
 1. **At setup, ASK the cadence and configure.** Load `references/playbooks/maintenance/measuring-seo-results.md` — it recommends: **inputs weekly, outputs reviewed monthly, full leading-vs-trailing analysis quarterly.** Recommend that rhythm, then ask the user to confirm a cadence. Record it in `project.json` (`monitoring.enabled`, `monitoring.cadence`, `monitoring.tracked_keywords`) via the workspace config.

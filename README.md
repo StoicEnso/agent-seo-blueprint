@@ -28,6 +28,7 @@ Think of it as two planes that reference each other:
 - [Repository layout](#repository-layout)
 - [The knowledge layer](#the-knowledge-layer-66-playbooks)
 - [The workflows](#the-workflows-11-runbooks)
+- [Proposed requirements for ongoing SEO maintenance](docs/seo-maintenance-prd.md)
 - [Data integrations](#data-integrations)
 - [ICP persona subagents](#icp-persona-subagents)
 - [Scripts reference](#scripts-reference)
