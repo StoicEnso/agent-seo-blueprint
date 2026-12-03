@@ -34,6 +34,8 @@ outputs:
 
 ## Step 1 — Pick a date'd output dir + resolve scope
 
+Use the [tactical audit intake](../references/tactical-audit-checklist.md#first-audit-choose-what-actually-fits) for one buyer-task baseline and a dated GSC/marketplace fit check where applicable. Route justified checks to GEO Audit and Monitoring; do not create an additional schedule.
+
 Create `docs/seo-research/<date>/{data,raw}` (or use a workspace via `scripts/workspace.py`). Confirm with the user: brand, product one-liner, the main/seed keyword, target geos (note spelling variants like personalized/personalised), and whether the site is pre-launch (technical = build spec) or live (technical = audit; add PageSpeed/GSC).
 
 **Define the niche STRICTLY.** "AI X" is not "X" — write down what's in-niche vs off-niche (adjacent verticals, generic-tool terms, competitor brands, service-hire intent) before pulling data; you'll commit this as the off-niche prune in `recompute.py`. See [number-reconciliation](../references/playbooks/research/number-reconciliation.md) §7–8.
