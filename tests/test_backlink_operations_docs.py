@@ -62,6 +62,14 @@ class BacklinkOperationsDocs(unittest.TestCase):
         for label in ("actual sends", "unlinked mentions", "editorial links", "actual spend", "stop rule"):
             self.assertIn(label, contents(TRACKER).lower())
 
+    def test_article_refresh_gates_and_routes(self):
+        doc = ROOT / "references/article-refresh-dates.md"
+        text = contents(doc)
+        for phrase in ("2128344358516892057", "`article-refresh`", "`dateModified`", "`datePublished` intact", "<time datetime=", "no receipt", "28 and, where useful, 56", "observational", "No external announcement"):
+            self.assertIn(phrase, text)
+        self.assertIn("(article-refresh-dates.md)", contents(CADENCE))
+        self.assertIn("(../references/article-refresh-dates.md)", contents(ROOT / "workflows/content-production.md"))
+
     def test_search_deltas_keep_evidence_and_schedule_boundaries(self):
         text = contents(CADENCE).lower()
         for phrase in ("first review", "daily:", "weekly:", "monthly:", "fixed comparison cohort", "inspection source", "one next action", "first comparable 28-day result", "more than four clicks", "depth unknown", "only when visible for the same property and window", "no new routine or url submission", "for this google workflow", "do **not** copy or run"):
