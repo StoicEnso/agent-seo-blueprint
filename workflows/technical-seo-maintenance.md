@@ -36,6 +36,8 @@ outputs:
 
 ## Recurring maintenance tasks
 
+Use [Search Review Cadence](../references/search-review-cadence.md) for a fixed weekly indexing sample and a monthly homepage-to-priority-page click-depth review. Four clicks is a review flag, not a rule.
+
 Take incidents and due checks from [Monitoring](monitoring.md#daily-weekly-and-release-checks). Record results on the same board, not in a new queue.
 
 1. **Incident check:** Verify the affected URL and intended canonical, response status, index directives and sitemap state. Use Search Console URL Inspection when available. Record what failed and what remains unknown; a `site:` result alone is not indexing proof.

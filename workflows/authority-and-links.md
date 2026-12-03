@@ -50,9 +50,11 @@ outputs:
 - **Product-quality precheck:** load `references/playbooks/authority/understanding-authority.md` and audit the page as a writer about to link to it — fix embarrassing flows / pop-ups / slow loads FIRST. Displacement tactics depend on `match-and-exceed` (you must be objectively better).
 - **Data sources:** Ahrefs (Site Explorer → Backlinks) via `ahrefs_client.py`; live SERP via `serp_capture.py`; contact-finding (e.g. Hunter.io) is a manual/user step the drafts reference. Browser fallbacks in `references/integrations/ahrefs.md` / `serp.md`.
 
+**Default for backlink requests:** Follow [Backlink Operations](../references/backlink-operations.md) for setup, the first audit, the 30-day pilot, and recurring review. A narrow tactic request can go straight to its owning method after the runbook’s scope and qualification checks. Use Monitoring for verification and outcomes; default to no new spend and no new timer.
+
 **Steps.**
 
-1. **Set strategy & map the landscape.** Load `understanding-authority.md`. Identify the top-ranking competitor for the money keyword (`serp_capture.py`), then Site-Explorer it in Ahrefs (`ahrefs_client.py`) → Backlinks. Note high-DR, dofollow, low-dilution, topically-relevant referring domains — this is the raw target pool. Weight by quality (DR is logarithmic; few outbound links = more value passed), not count.
+1. **Set strategy & map the landscape.** Load `understanding-authority.md`. Identify the top-ranking competitor for the money keyword (`serp_capture.py`), then Site-Explorer it in Ahrefs (`ahrefs_client.py`) → Backlinks. Use referring pages as leads. Verify each page and prioritise reader fit, editorial usefulness and audience evidence over DR, followed-link counts or a presumed authority multiplier.
 
 2. **Pick tactics for this project.** Choose from the menu based on fit (you can run several):
    - **Link stealing** (`link-stealing.md`) — find roundups/listicles linking a weaker competitor but not you; pitch "add me" or "swap the weak link." Needs you to be genuinely better.

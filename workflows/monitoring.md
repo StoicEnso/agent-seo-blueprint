@@ -50,11 +50,15 @@ For a sharp impression drop or apparent zero, start with [Search impression drop
 
 ## Daily, weekly and release checks
 
+For a scoped first, daily, weekly or monthly review, use [Search Review Cadence](../references/search-review-cadence.md) with the existing board: first pick one action, then compare fixed cohorts and recheck priority internal paths. Do not start a parallel job.
+
 Use this as a manual review loop. Reuse existing approved collection; this section does not add or change a schedule. Use one project board or existing ledger, with stable issue IDs and links to evidence.
 
 - **Daily:** Record the latest complete Search Console day and status of expected inputs. Flag material traffic or conversion-path regressions only with comparable evidence. Inspect affected priority URLs when a real alert appears. Mark stale, partial and missing inputs separately; never count them as zero. Record pass, input gap or incident with an owner and next check. No daily AI panel run.
 - **Weekly:** Reconcile open items and release readbacks. Compare complete periods with the same scope, then inspect the best evidenced opportunity, including the page, buyer intent and relevant internal links. Use [AI Answer Visibility](ai-answer-visibility-loop.md) only when an existing panel is due or a material change justifies a matched retest. Keep branded accuracy separate from discovery. Put zero or one proposed page change into review during a pilot; no change is valid.
 - **Monthly and after a release:** Review due follow-ups and qualified outcomes. Send page checks and approved-release readbacks to [Technical SEO Maintenance](technical-seo-maintenance.md#recurring-maintenance-tasks). Keep release receipt, verification and outcome separate. Use comparable 28- and 56-day reads when enough data exists; keep organic search, AI answers, referrals and qualified outcomes separate.
+
+**Backlink review (when in scope):** Use the [backlink cadence and scorecard](../references/backlink-operations.md#7-cadence-what-the-agent-checks-and-when). Reuse the approved review to reconcile new or lost links, mentions, owned 404s, competitor changes and due placement checks. Keep drafts, sent receipts, verified editorial links, and first-party results separate. No separate timer, sends or other external writes from this review.
 
 A review row records date and data window, target, evidence and its limits, action or no-change reason, owner and next check. For a proposal, include the exact draft revision, reviewer and approval state. For a release, add the receipt and live readback. See the [operating scope and pilot](../docs/seo-maintenance-prd.md#manual-operating-loop).
 
