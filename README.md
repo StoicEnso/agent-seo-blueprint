@@ -350,3 +350,8 @@ endorsed by the course author.
 
 **License:** MIT — see [`LICENSE`](LICENSE). Covers the original work in this repo (playbooks, course index, workflows,
 scripts, templates). Course transcripts are not included and are not covered.
+
+## Field notes
+
+- [Tibo GTM Playbook](references/field-notes/tibo-gtm-playbook.md): pick a SaaS acquisition test for the revenue stage.
+- [The Boring Marketer: AEO evidence](references/field-notes/boring-marketer-aeo-evidence.md): check which sources appear repeatedly in AI answers without treating citation counts as outcomes.
