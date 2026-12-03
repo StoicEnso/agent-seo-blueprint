@@ -23,6 +23,10 @@ Directory Finder is registered as a structured discovery source because it expos
 5. Check that the source exposes enough provenance to revisit the entry. A screenshot, copied DR table, or anonymous list with no destination route is a weaker lead.
 6. Do not crawl or import an entire changing source merely to inflate the queue. Start with the niche/region/product filters that match the project.
 
+## Acadictive directory shortlist — December 2026
+
+Read [the 11-route review](../../../assets/acadictive-directory-review-20261203.csv) before using this source. Only three new routes enter the candidate inventory. Existing research rows are not duplicated. Hold reciprocal offers, paid followed links and unresolved badge terms; route genuine news to press-release review. No claimed DR, turnaround or followed-link result is accepted as evidence. Verify the destination, exact tier and resulting public link separately.
+
 ## Verification pipeline
 
 1. Resolve the current domain and confirm it is the same entity named by the source.
