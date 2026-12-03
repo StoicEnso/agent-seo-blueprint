@@ -51,6 +51,20 @@ Inspect the exact referring page, not only the domain. Record its topic/audience
 
 **Draft shape (use only verified facts):** `Subject: [specific resource or beat]` → `Your [article] covers [specific topic].` → `Our [descriptive asset link] shows [defensible fact] for [their reader].` → `Would [one specific addition/correction] help?` A journalist reply should answer the question before mentioning your product. No forced anchor text or misleading click targets.
 
+## Guest articles and editorial collaborations
+
+Use this lane when the reader would benefit from the article even if it contained no link to either participant. Start with one buyer question, a named practitioner and evidence the publisher does not already have. Search a small set of niche terms with `"contributor guidelines"`, `"pitch us"`, `"write for us"`, or a relevant author's name plus `"contributor"`. Also inspect trade titles, associations, specialist newsletters and editors who already cover the topic. Record search and date. Check publisher-owned guidelines, a live relevant example, the real editor or intake route, author rules, disclosure, rights, fees and link policy. A contact page without evidence of outside contributions stays conditional. Unknown cost is not free.
+
+| Offer | Agent decision |
+|---|---|
+| Original guest article, expert quote or case study | Draft one narrow offer with the real author and affiliation, new evidence or a useful example, and one editorial ask. The publisher can edit or decline and choose whether a link belongs. |
+| Co-authored article, interview or research partnership | Record audience benefit on each side, editorial control, rights and any material relationship. Agree on disclosure before publication. Each piece must stand alone; neither publication nor links may be a condition for a backlink. If sharing already published work, clarify permission and duplicate content handling rather than republishing by default. |
+| Reciprocal link or article swap for ranking credit | Decline or offer a no-link-condition alternative. Reject followed-link quid pro quo, required reciprocal placements, link credits, hidden sponsorship and bulk swaps. Route paid promotion separately; disclose it and require appropriate link qualification, such as `rel="sponsored"` or `nofollow`. |
+
+Log the publisher, proposed angle, public evidence, relationship, consideration and link conditions, status and next action in the existing tracker. For inbound requests, preserve the original thread privately; do not assume past interest or a current offer. Ask upfront about fees, any publication/link requirement, author credit, reuse and disclosure. Draft only. Approval must name the recipient, content and any commitments; nothing here authorises a send or publication. Record live coverage, actual rendered link attributes, referrals and leads separately.
+
+**Draft reply:** “Thanks for reaching out. We’re open to an original contribution that helps both audiences. What topic did you have in mind? Please let me know about any fee, required link or publication, and how you handle author credit, disclosure and reuse. We don’t trade backlinks. Each editor should decide what to publish and what to cite.”
+
 ## 6. Revid case study: how all 13 ideas fit
 
 The numbers in [Tibo’s Revid article](https://x.com/i/article/2128113094702370816) are reported first-source/first-referrer traffic, not controlled evidence or revenue. Keep buyer search, provider visibility, referrals and money separate.

@@ -62,6 +62,11 @@ class BacklinkOperationsDocs(unittest.TestCase):
         for label in ("actual sends", "unlinked mentions", "editorial links", "actual spend", "stop rule"):
             self.assertIn(label, contents(TRACKER).lower())
 
+    def test_guest_article_collaboration_requires_editorial_independence(self):
+        section = contents(BACKLINK).split("## Guest articles and editorial collaborations", 1)[1].split("## 6.", 1)[0]
+        for phrase in ('contributor guidelines', 'Unknown cost is not free', 'neither publication nor links', 'followed-link quid pro quo', 'rel="sponsored"', 'original thread privately', 'nothing here authorises a send'):
+            self.assertIn(phrase, section)
+
     def test_article_refresh_gates_and_routes(self):
         doc = ROOT / "references/article-refresh-dates.md"
         text = contents(doc)

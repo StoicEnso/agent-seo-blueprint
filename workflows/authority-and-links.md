@@ -52,6 +52,8 @@ outputs:
 
 **Default for backlink requests:** Follow [Backlink Operations](../references/backlink-operations.md) for setup, the first audit, the 30-day pilot, and recurring review. A narrow tactic request can go straight to its owning method after the runbook’s scope and qualification checks. Use Monitoring for verification and outcomes; default to no new spend and no new timer.
 
+**Guest posts and inbound collaborations:** use the [editorial collaboration checklist](../references/backlink-operations.md#guest-articles-and-editorial-collaborations). Keep a true editorial contribution separate from an article or link swap.
+
 **Steps.**
 
 1. **Set strategy & map the landscape.** Load `understanding-authority.md`. Identify the top-ranking competitor for the money keyword (`serp_capture.py`), then Site-Explorer it in Ahrefs (`ahrefs_client.py`) → Backlinks. Use referring pages as leads. Verify each page and prioritise reader fit, editorial usefulness and audience evidence over DR, followed-link counts or a presumed authority multiplier.
