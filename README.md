@@ -141,7 +141,7 @@ heuristics · Example · Pitfalls · Related**. Frontmatter tags the `source_les
 `keyword-research-tools` · `finding-and-validating-niches` · `competitor-research` · `keyword-to-sitemap` ·
 `research-for-existing-sites` · `number-reconciliation` · `winnability-and-serp-regimes`
 
-**content/** — `content-fundamentals` · `content-types-overview` · `cross-platform-commercial-intent-distribution` ·
+**content/** — `content-fundamentals` · `youtube-aeo-and-editorial-links` · `content-types-overview` · `cross-platform-commercial-intent-distribution` ·
 `programmatic-seo` · `free-tools-strategy` · `content-pages` · `landing-pages` · `articles` · `content-rings` ·
 `on-page-optimization` · `content-what-not-to-do` · `image-search-optimization` · `agent-article-production-qa` ·
 `programmatic-pattern-library` · `topic-architecture-and-internal-link-ledger` · `full-funnel-rollout` ·
