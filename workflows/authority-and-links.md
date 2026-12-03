@@ -40,6 +40,8 @@ outputs:
 
 # Authority & Links
 
+For agent marketplaces or cited editorial lists, use the [tactical audit checks](../references/tactical-audit-checklist.md). Confirm eligibility and a genuine user task first. Keep marketplace listings, self-placed links, earned editorial links and referrals separate. Research is not an approval to submit, contact or pay.
+
 **When to run this.** Content is live but won't climb (great content with no links rarely ranks), `match-and-exceed`/`site-audit` flagged "needs authority first," or the user wants an ongoing link-acquisition motion. This is stage 3 of the loop.
 
 > **IRREVERSIBLE-ACTION GATE.** This workflow **drafts** outreach and assembles target lists. It NEVER sends email, posts, submits forms, or runs an affiliate/disavow action. Every message is written for the user to review and send; every disavow file is handed to the user to submit. Do not send anything without explicit, per-batch user confirmation.
