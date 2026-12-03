@@ -55,6 +55,7 @@ Do NOT read every playbook up front. Use the workflow runbook + course search to
 | Monitor rankings/traffic, GSC 4–20 opportunities, Google AI impressions, provider citation observations, updates, and ROI | `workflows/monitoring.md` |
 | Diagnose a sharp fall in Search Console impressions and prepare the daily incident check | `workflows/search-impression-drop.md`; copy `assets/search-impression-drop-snapshot.md` |
 | Rank recurring content opportunities, draft narrow fixes, and measure approved changes | Load `references/playbooks/maintenance/content-opportunity-audit-and-measurement.md`, copy `assets/content-opportunity-ledger.json`, then run `workflows/monitoring.md`; route approved briefs to `workflows/content-production.md` |
+| Export eight-plus-word GSC queries and prepare evidence-backed existing-page PRs | Load `references/gsc-long-query-review.md`, use `scripts/gsc_long_query_review.py` for saved rows, then run `workflows/monitoring.md` and `workflows/content-production.md`; no automatic publication |
 | Ask "what does the course say about X" / look up a method | Course search (below) |
 | Ideate content angles / pressure-test a niche with customer personas | ICP personas (below) |
 
