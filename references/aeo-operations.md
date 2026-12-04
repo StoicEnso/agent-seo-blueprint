@@ -100,6 +100,10 @@ These are treatments, not new queues or quotas. Each number matches a line in th
 | 62 | Store the minimized versioned evidence in the existing per-project workspace with access, retention and deletion rules. Never commit raw private evidence. |
 | 63 | Name one project owner, a factual/editorial reviewer and a technical reviewer where applicable. No staffing or spend implied. |
 
+## Optional page-structure review
+
+Use the [five-structure guide](ira-five-geo-page-structures.md) when a buyer-question audit exposes a gap on a shortlist, alternatives page, brand facts, category page or help doc. Choose one page and one question. The guide reuses GEO Audit, Content Production, Category Citation and Monitoring. It is not a new job or ranking formula.
+
 ## Review acceptance
 
 - Draft a single packet with scope, versions, sample coverage, separate discovery and brand-fact findings, cited evidence, one ranked action or evidence-backed no-action, approval state, and a retest plan.
