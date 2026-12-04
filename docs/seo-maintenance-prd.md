@@ -26,6 +26,46 @@ Reuse the project's existing SEO board. In the Full edition, use `workflows/recu
 
 For an AI-search pilot, use the existing versioned panel if it can answer the question. If no suitable panel exists, the five-question starter below and the eight-question AEO pilot are alternative scopes, not additive runs. Agree on one size, owner and cost limit before collecting. No new timer, provider, tracker, deployment or spend is authorized by this PRD.
 
+## Weekly operator checklist
+
+Run this from [Monitoring](../workflows/monitoring.md#daily-weekly-and-release-checks), by hand or in an already approved review. Start with one site, **£0 in new spend**, and at most one page proposal. Do not start a parallel collection job or ledger.
+
+1. **Check the inputs and carry-over.** Record the target site, last complete GSC day, current and prior non-overlapping 28-day windows, and matching search type, country and device. Log late or missing inputs. Reuse an existing item ID for the same target and change; check open incidents, approvals, and due release verifications first. A real indexability or conversion-path regression takes precedence over a content opportunity.
+2. **Find a buyer question and verify the actual page.** In GSC **Performance → Search results → + New → Query → Custom (regex)**, try the optional filters below separately. Open **Pages** after selecting the exact query or use a saved query–page export. Inspect the live result and candidate page. Separate falling clicks, low click-through at comparable position, and lack of an appropriate page. For average positions 4–20, use the [opportunity triage](../references/playbooks/maintenance/gsc-position-4-20-opportunity-mining.md); this band is a starting point, not a threshold for action. If two pages show up, check intent and canonical before declaring overlap. Keep the existing page if it fits. Create a brief for a new page only if the buyer need is distinct and the site has proof to support it.
+3. **Choose the smallest useful change.** For a refresh, propose one verifiable buyer-facing improvement: a direct answer, current pricing or limits, an honest trade-off, first-hand proof, or a contextual internal link. For links, show source URL, natural anchor, target URL, and why the link helps the reader. Include the supporting query, position and window if observed; never add a link just to meet a count. Record the old and proposed claims and the product source valid on that date. Route the exact draft through [Content production](../workflows/content-production.md).
+4. **Read any AI-search evidence that is due.** Keep Bing AI Performance report pages/grounding phrases separate from the [matched buyer-question panel](../workflows/ai-answer-visibility-loop.md) and from analytics. Keep unbranded discovery and branded price, limits or feature checks separate. Capture provider/surface, locale, date, exact prompt version, response state, cited URL and the claim it supports. Trace wrong facts before assigning an owner. A repeated third-party citation can go to [Authority and links](../workflows/authority-and-links.md) for qualification, not automatic contact. If no approved sample is due, log `not due`, not `missing` or zero.
+5. **Leave a review decision.** Use the existing row or weekly report. Record a proposal, deferred item, or explicit no-change reason. Include the exact revision and rollback path with any proposal. If evidence or the revision changes, return it for review. After separately approved implementation, attach the receipt and live readback. Keep the 28-day and, if useful, 56-day outcome reviews separate from that readback. Use complete same-scope windows, note releases/seasonality, and record qualified outcomes only when measured. Leave the effect inconclusive if volume or attribution is weak.
+
+Optional GSC filters. Use one at a time; confirm intent manually. A search phrase is not a log of an AI prompt.
+
+- Eight or more whitespace-delimited tokens: `^(?:\S+\s+){7,}\S+$`
+- Comparison and switching vocabulary: `(?i)\b(vs|versus|compare|compared|comparing|comparisons?|alternatives?|competitors?|instead of|replacements?|better than|difference between|switch from|switching from)\b`
+
+### Route exceptions and maintenance
+
+| Trigger | Action in the existing workflow |
+|---|---|
+| Material drop, broken conversion path, or priority URL loses eligibility | Use [Search impression drop diagnosis](../workflows/search-impression-drop.md) and [Technical SEO Maintenance](../workflows/technical-seo-maintenance.md#recurring-maintenance-tasks). Compare served HTML, rendered content and the relevant provider's crawler controls only as applicable. Separate training choices from search access. No crawler policy change, Markdown mirror or `llms.txt` rollout by default. |
+| Monthly rotation, or a change to pricing, limits, proof or setup | Recheck affected claims on the site and eligible public profiles. Verify samples for repeated templates. Check a public setup guide only in an already authorized clean test environment with test credentials; otherwise draft the reproduction checklist. A consolidation, programmatic expansion, original-data publication, or comparison video requires a supported brief and its own review. Update a visible modification date only after a material edit. |
+| Buyer quotes a wrong fact or repeatedly cites an outside discussion or roundup | Capture the exact claim and source. Propose a named factual correction on an owned page or prepare an editorial draft if the cited page is relevant. Use forum threads as research by default; no disguised promotion, bulk send, claim or listing change. |
+| Approved release | Verify the precise live URL, changed claim or feature, response, canonical, indexing eligibility and affected conversion path. Compare the live result against the approved change and record rollback ownership. URL Inspection is evidence; sending an indexing request is a separate action. Retest only affected AI questions when in scope. |
+
+### Review row and dry-run examples
+
+Paste these fields into the existing row or weekly report; do not make a new tracker:
+
+- **ID / target / owner / next check**; **evidence** (source, scope, complete windows, access/coverage limits); **decision** (observed fact, hypothesis, alternatives, priority, no-change reason if applicable).
+- **Proposed change** (exact draft revision, expected user or business benefit, reviewer, approval state, rollback path); **execution** (receipt and live readback, if any); **outcome** (baseline and follow-up window, measured results or unknowns by channel).
+
+Use these synthetic cases to rehearse the handoff without touching a site:
+
+| Input | Expected decision and output |
+|---|---|
+| Priority page has a new unintended `noindex`; latest GSC day is partial | Route the verified directive to Technical SEO Maintenance with the last complete day, evidence, owner and next check. Defer traffic-loss attribution and do not fill the content slot. |
+| One real query–page pair in both final windows, average position 11; existing comparison omits a current plan limit confirmed in product docs | Draft one factual update to the existing page. Record revision, reviewer and rollback. Wait for approval; schedule nothing. Admit the draft into the queue only once. |
+| Query contains “better than” but is not a product comparison; an answer provider was unavailable | Reject the false match; record the provider as unavailable. No change and no AI visibility conclusion. |
+| Approved page diff changed after review | Return for review. No apply, receipt, readback or success claim. |
+
 ## Requirements
 
 1. **Baseline.** Record exact property, host, dates, latest complete day, search type, country/device filters and data limitations. Export up to 16 months of Google Search Console (GSC) pages and queries if useful and available. Use a query–page export or filtered Pages view for real associations; separate totals cannot be joined to invent them. Distinguish measured zero, missing, partial, stale and failed data. Keep exports private; send minimized data only to an approved model/workspace.
