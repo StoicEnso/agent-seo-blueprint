@@ -98,6 +98,10 @@ A review row records date and data window, target, evidence and its limits, acti
 
 12. **Measure approved local-profile work separately.** When a prior audit used `references/playbooks/maintenance/local-business-profile-audit.md`, preserve the original baseline and pre-registered 4–8 week window. Save available profile views/impressions, calls, messages, direction requests, bookings, and website clicks alongside dated query observations with the same location/device context. Save leads, conversions, and revenue as separate business outcomes. Record profile changes, review activity, seasonality, promotions, website changes, competitor movement, and Google updates as confounders. One before/after movement is not causal proof.
 
+## Optional agent-marketplace recheck
+
+If GEO Audit recorded a marketplace baseline, repeat the same task and surfaces in the [Postiz marketplace audit](../references/postiz-marketplace-aeo.md#ongoing-audit-compare-like-with-like) at an existing approved review or after a material release. Recheck official windows, visibility and first-use evidence. Record one next action or hold. No new schedule, submission or live test is authorized.
+
 **Decision points.**
 - **Cadence** (asked at setup): weekly inputs / monthly outputs / quarterly analysis is the recommended default — but the user chooses.
 - **On-demand vs scheduled** → run now (steps 3–7) vs register via `schedule`/`loop` (user-confirmed).

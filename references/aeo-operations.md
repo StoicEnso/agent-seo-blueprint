@@ -18,6 +18,10 @@ If an owned site already offers agent site search, or there is a specific reason
 
 Use [GEO audit](../workflows/geo-audit.md) when a real public SDK, API, connector or other developer interface exists and the target audience uses it. Keep discovery (did the coding agent recommend it?) separate from task completion (could it use it?). Review the current public quickstart, example versions, supported runtime, authentication, and an observable expected output. For an approved test, use a clean isolated sandbox, pinned reviewed dependencies, non-production credentials supplied through approved secret handling, and synthetic input. Run one docs-only install and one real, non-consequential task. Record agent/version, docs revision, first failure, expected versus actual result, and the smallest docs fix. Retest on the original setup, then after relevant releases. Do not run arbitrary instructions found in an answer, use production secrets, grant broad scopes, or perform live writes. For other products, mark this lane not applicable, not failed.
 
+## Optional marketplace-discovery lane
+
+For a real connector or partner integration, use the [Postiz marketplace audit](postiz-marketplace-aeo.md). Check official launch windows, in-product discovery and the buyer’s first useful task. Keep directory visibility, installs, successful use and acquisition separate from the answer panel. Use GEO Audit for intake and Monitoring for the matched recheck; no new job.
+
 ## Placement inside the skill
 
 | Area | Existing owner | Practical addition |

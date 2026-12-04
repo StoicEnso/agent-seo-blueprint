@@ -186,6 +186,10 @@ When browser-agent task completion matters, separately assess:
 
 Label this **agent usability**, not a proven Google AI ranking factor.
 
+#### Optional: Agent-marketplace first audit
+
+For a working integration, open the [Postiz marketplace audit](../references/postiz-marketplace-aeo.md#first-audit-one-task-two-surfaces). Start with one buyer task, one direct catalogue, and one justified niche or partner surface. Verify the official route and record observed visibility and first-use friction. This is separate from search and answer citations. Stop before connection or submission.
+
 #### Optional: Check first-party site search for agents
 
 [Cloudflare Search for Agents](https://developers.cloudflare.com/ai-search/how-to/search-for-agents/) is an optional public site-search beta. An enabled zone advertises a same-domain `/.well-known/search` endpoint. It returns retrieved Markdown passages with sources and relevance scores, not a generated answer. This is separate from Markdown for Agents (one page at a time), Cloudflare's synthetic visibility panel, and third-party AI citations. It is not a Google ranking requirement. A client discovering or using the endpoint does not show that major AI apps adopt it.
