@@ -26,6 +26,10 @@ Use when the user wants to own a defensible category phrase and become easier to
 6. **Create one memorable proof-led distribution asset.** Demonstrate the actual job-to-be-done and repeat the category phrase naturally. Any social publishing or launch is a separate approval-gated action.
 7. **Monitor and compound.** Re-run the same question versions and ordinary GSC/analytics evidence over 4–8 weeks. Save dated provider observations into `monitoring/<date>_ai-citation-observations.json` when this loop continues in `monitoring.md`. Track platform-specific mentions/citations separately from clicks, leads, assisted conversions, revenue, and Google AI impressions.
 
+## Optional alternatives-page source check
+
+For a real switch query, use the [five-structure guide](../references/ira-five-geo-page-structures.md#02--alternatives-page-switching-question). Log actual cited URLs, source ownership and brand coverage separately from recommendations. A cited page may justify one editorial draft, not contact, a backlink claim or a minimum mentions target.
+
 ## Evidence and spam guardrails
 
 - Owned pages must help a buyer even if the brand were removed.

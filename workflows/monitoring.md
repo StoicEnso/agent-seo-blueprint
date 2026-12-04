@@ -98,6 +98,10 @@ A review row records date and data window, target, evidence and its limits, acti
 
 12. **Measure approved local-profile work separately.** When a prior audit used `references/playbooks/maintenance/local-business-profile-audit.md`, preserve the original baseline and pre-registered 4–8 week window. Save available profile views/impressions, calls, messages, direction requests, bookings, and website clicks alongside dated query observations with the same location/device context. Save leads, conversions, and revenue as separate business outcomes. Record profile changes, review activity, seasonality, promotions, website changes, competitor movement, and Google updates as confounders. One before/after movement is not causal proof.
 
+### Optional: Repeat a five-structure pilot
+
+If GEO Audit saved a [five-structure baseline](../references/ira-five-geo-page-structures.md#ongoing-review-compare-the-same-question-and-page), repeat the same question and page on the approved cadence or after a material release. Compare provider citations, search data and business results separately. Do not start a schedule or treat unavailable observations as zero.
+
 **Decision points.**
 - **Cadence** (asked at setup): weekly inputs / monthly outputs / quarterly analysis is the recommended default — but the user chooses.
 - **On-demand vs scheduled** → run now (steps 3–7) vs register via `schedule`/`loop` (user-confirmed).

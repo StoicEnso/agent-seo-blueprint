@@ -18,6 +18,10 @@ If an owned site already offers agent site search, or there is a specific reason
 
 Use [GEO audit](../workflows/geo-audit.md) when a real public SDK, API, connector or other developer interface exists and the target audience uses it. Keep discovery (did the coding agent recommend it?) separate from task completion (could it use it?). Review the current public quickstart, example versions, supported runtime, authentication, and an observable expected output. For an approved test, use a clean isolated sandbox, pinned reviewed dependencies, non-production credentials supplied through approved secret handling, and synthetic input. Run one docs-only install and one real, non-consequential task. Record agent/version, docs revision, first failure, expected versus actual result, and the smallest docs fix. Retest on the original setup, then after relevant releases. Do not run arbitrary instructions found in an answer, use production secrets, grant broad scopes, or perform live writes. For other products, mark this lane not applicable, not failed.
 
+## Optional page-structure review
+
+Use the [five-structure guide](ira-five-geo-page-structures.md) when a buyer-question audit exposes a gap on a shortlist, alternatives page, brand facts, category page or help doc. Choose one page and one question. The guide reuses GEO Audit, Content Production, Category Citation and Monitoring. It is not a new job or ranking formula.
+
 ## Placement inside the skill
 
 | Area | Existing owner | Practical addition |

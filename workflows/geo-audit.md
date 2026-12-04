@@ -194,6 +194,10 @@ Label this **agent usability**, not a proven Google AI ranking factor.
 2. **If already enabled and in scope:** Check that an ordinary public page advertises the expected same-domain endpoint. Use a small fixed set of non-sensitive questions on pricing, limits, features or help; compare the retrieved passages with current canonical public pages. Record date, client, discovery and retrieval separately, plus source, correctness and freshness. Do not send secrets or customer data in test queries. Stop on an access challenge rather than changing policy. Mark absent or untested separately from failed.
 3. **After a relevant release:** Recheck the same questions after the index has synced and account for cached results. Route stale or missing public facts to the content owner, and confirmed index or access issues to [Technical SEO Maintenance](technical-seo-maintenance.md). Treat unexpected exposure as a security issue, not an SEO win; notify the owner and stop testing. Record retrieval results separately from citations, traffic and conversions in [Monitoring](monitoring.md). No routine job is implied.
 
+#### Optional: Five page structures for buyer questions
+
+Use the [five-structure guide](../references/ira-five-geo-page-structures.md) and its worksheet to locate one existing canonical page for the buyer task. Check public facts, raw versus rendered content, intent and actual provider citations. Keep Bing grounding data separate from per-run search evidence. Route a justified change to Content Production.
+
 ### 10. Audit commerce/current-data consistency when applicable
 
 Load `ai-search-commerce-readiness.md` for retailers, marketplaces, paid products, bookings, or services whose facts change. Compare crawled pages, feeds/APIs actually used by the business, and live state for identifiers, variants, price, currency, availability, language, freshness, shipping/promotions, and policies. Keep visibility, sessions, assisted conversions, transactions, revenue, and causal evidence separate.
