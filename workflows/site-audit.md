@@ -39,6 +39,8 @@ If the trigger is a sharp fall in Search Console impressions, first use [Search 
 - **From the user:** the domain + the key pages/keywords that matter most; ideally GSC property access.
 - **Data sources:** PageSpeed/Lighthouse (`pagespeed_run.py`), live SERP + page scraping (`serp_capture.py`), Google Search Console (`gsc_pull.py`), Ahrefs (`ahrefs_client.py`). Each has a browser-MCP fallback in `references/integrations/<src>.md` when no API key/credentials are present. GSC/GA4 OAuth must be done by the user — the skill guides, never auto-auths.
 
+**First review:** Use the [search baseline checklist](../references/search-review-cadence.md#first-review-choose-the-next-action) for the buyer task, priority URL sample, and one next action. For large templates, check useful unique evidence and representative edge cases before recommending expansion.
+
 **Steps.**
 
 1. **Scope the audit.** List the URLs to inspect (priority pages from the user; or pull the top traffic pages via `ahrefs_client.py` Top Pages / `gsc_pull.py`). Decide how deep (single page, key templates, or whole site sample). Load `references/playbooks/maintenance/seo-operational-checklist.md`, create a 37-row coverage ledger, and record which URLs/templates represent each applicable check. Do not infer whole-site coverage from the homepage.

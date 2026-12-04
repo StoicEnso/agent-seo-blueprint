@@ -49,6 +49,8 @@ outputs:
 - **Inputs:** the target keyword(s) and intent from the keyword map / sitemap plan (or an explicit user-selected topic); the target country/locale; the operator's build strength (developer vs writer); the product/offer to upsell; and, when product claims appear, a product-truth contract or a conservative claim boundary.
 - **Data sources:** live SERP (`serp_capture.py`, browser fallback in `references/integrations/serp.md`) and Ahrefs for cluster sizing (`ahrefs_client.py`).
 
+**Refreshing a live article?** Use [Ongoing Article Refreshes](../references/article-refresh-dates.md) for the visible Updated date, date metadata, owner approval and follow-up.
+
 **Steps.**
 
 1. **Re-read the live SERP for the exact keyword.** Load `references/playbooks/content/content-fundamentals.md` and `references/playbooks/research/match-and-exceed.md`. Run `scripts/serp_capture.py` on the keyword (target country). Classify the format Google rewards in the top 3 and confirm intent with `references/playbooks/research/search-intent.md`. The SERP is the source of truth — `"X generator"` and `"best X generator"` resolve to opposite formats, so test the exact phrasing.
