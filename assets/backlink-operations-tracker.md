@@ -16,6 +16,8 @@ Copy into the existing project workspace only if there is no equivalent. Link ex
 
 ## Page-level candidate and verification records
 
+For the Natia pilot, refer to the [seven tactics and nine-slide source map](../references/backlink-operations.md#9-natia-source-map-all-nine-slides). Record the tactic, source evidence and decision in this same queue. A service name or example pitch is not a qualified lead.
+
 Copy these fields for each candidate. Match canonical referring page + owned target + action; also match the real submission route and entity for listings. For a candidate use a private evidence reference rather than a guessed URL.
 
 - Stable ID / carry-forward ID / tactic (new editorial, recovery, mention, directory, owned, paid, internal):

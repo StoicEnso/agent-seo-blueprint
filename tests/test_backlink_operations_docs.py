@@ -62,6 +62,15 @@ class BacklinkOperationsDocs(unittest.TestCase):
         for label in ("actual sends", "unlinked mentions", "editorial links", "actual spend", "stop rule"):
             self.assertIn(label, contents(TRACKER).lower())
 
+    def test_natia_source_map_accounts_for_each_slide_and_preserves_review_gates(self):
+        section = contents(BACKLINK).split("## 9. Natia source map", 1)[1]
+        order = re.findall(r"^\| \[(0[1-9])\]\(https://pbs\.twimg\.com/media/", section, re.M)
+        self.assertEqual(order, [f"{n:02}" for n in range(1, 10)])
+        for phrase in ("£0 in new spend", "Do not enforce DR 30+", "Do not bulk-import",
+                       "No minimum prospect", "not an earned editorial backlink", "Do not send these examples"):
+            self.assertIn(phrase, section)
+        self.assertIn("#9-natia-source-map-all-nine-slides", contents(TRACKER))
+
     def test_guest_article_collaboration_requires_editorial_independence(self):
         section = contents(BACKLINK).split("## Guest articles and editorial collaborations", 1)[1].split("## 6.", 1)[0]
         for phrase in ('contributor guidelines', 'Unknown cost is not free', 'neither publication nor links', 'followed-link quid pro quo', 'rel="sponsored"', 'original thread privately', 'nothing here authorises a send'):
