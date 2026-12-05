@@ -70,6 +70,23 @@ Promotion from `UNVERIFIED_SOURCE_LEAD` to `VERIFIED` requires destination-first
 
 If the destination's evidence conflicts with the discovery source, the destination wins and the discrepancy is recorded. If no destination-owned route or public listing can be verified, keep the row unverified or reject it.
 
+## Founder.page and Fandom: two different decisions
+
+Reviewed 2026-12-05. Creator posts are leads, not approval or proof of ranking value.
+
+### Founder.page — conditional founder-profile candidate
+
+- **Source:** [Jesper Nissen’s post](https://x.com/jespernissenseo/status/2129126260479500305) quotes [the original DR 40 / free followed-link claim](https://x.com/RatheeJaisal/status/2128854823135248555). The claimed DR and universal followed-link outcome are unverified.
+- **First-party route:** [Founder.page Projects](https://founder.page/projects) says projects are free to list and links to the [owner-operated signup route](https://founder.page/start). The public site is built around founders on X. Confirm current account requirements, terms, eligibility and any fee or upsell before proceeding. No account or payment was tested. The signup page itself was `noindex, nofollow`; it is not the public link destination.
+- **Observed public output:** Two profiles returned HTTP 200 with self-referencing canonicals. The [AdCar project link on Dan’s profile](https://founder.page/d4m1n) used `rel="noopener nofollow"`; the [Adamlead project link on Stanley’s profile](https://founder.page/nocodeworks) used `rel="noopener"` with no `nofollow`, `ugc` or `sponsored` token. These are sample project links, not a promise for a new listing or proof of indexing, referrals or ranking impact.
+- **First pass (£0, read-only):** Check for an existing profile/project and whether the audience fits a real founder and product. Draft one accurate listing only if it fits. Stop at an unexpected charge, reciprocal-link requirement or unresolved eligibility. Obtain exact approval for any account connection or listing write. After approved publication, record the actual public URL, canonical, robots directives, rendered link `href` and `rel`, then measure referrals separately if analytics are available. No indexing request is included.
+
+### Fandom — exclude from backlink submission queues
+
+- **Source:** [Hridoy Reh’s Fandom post](https://x.com/hridoyreh/status/2128859369995420015) proposes adding your own link to a wiki and claims DR 92 and 939M+ monthly visitors. The metrics and referral outcome are unverified. Network traffic would not establish page-level clicks or link value.
+- **Policy evidence:** Fandom’s [Community Guidelines](https://community.fandom.com/wiki/Fandom_Community_Guidelines), [Help:Spam](https://community.fandom.com/wiki/Help:Spam) and [What Fandom is not](https://community.fandom.com/wiki/What_Fandom_is_not) distinguish useful sources from advertising. The indexed official guidance was readable at review; direct policy-page access returned HTTP 403. Do not treat this as approval from any specific wiki or claim a verified link attribute.
+- **Decision:** Preserve the old discovery row as historical source evidence only. Do not add Fandom to an opportunity list for link acquisition. Do not create an account, insert a link, or contact a moderator for this tactic. A genuine non-promotional citation belongs to a separate editorial review: check the exact wiki’s rules, prefer neutral independent sources, disclose any affiliation where relevant, and obtain separate approval before contact or edits.
+
 ## Verification checklist
 
 For every candidate, capture:
