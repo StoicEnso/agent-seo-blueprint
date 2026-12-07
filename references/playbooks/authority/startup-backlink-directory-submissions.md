@@ -23,6 +23,14 @@ Directory Finder is registered as a structured discovery source because it expos
 5. Check that the source exposes enough provenance to revisit the entry. A screenshot, copied DR table, or anonymous list with no destination route is a weaker lead.
 6. Do not crawl or import an entire changing source merely to inflate the queue. Start with the niche/region/product filters that match the project.
 
+## Launch Llama checklist — December 2026
+
+The [source post](https://x.com/launch_llama/status/2129601740525715742) calls the 50 entries free backlinks for Google, Bing and AI search. The [50-row review](../../../assets/launch-llama-directory-review-20261207.csv) keeps source order and separates existing records, new research routes, holds, and non-directory surfaces. The publisher lists its own platform first; its submission page describes a sign-in and a badge or community-action requirement. A free listing is not necessarily a followed link, and neither guarantees rankings or AI citations.
+
+Six documented routes merit separate research, not submission: MCP Shelf, TopSAAS, the AI Directories **own catalog** (not its paid submission service), Random SaaS, Stackboo, and ShipNLaunch. Random SaaS, Stackboo and ShipNLaunch redirect to sign-in; keep them out of an open-form queue. For MCP Shelf, review the real server and understand that submitting can publish it. Do not send dummy entries to test a route. Check `research` rows for current product fit, terms, exact route and duplicates before any project shortlisting.
+
+Use `reuse` to find the prior catalog record, including pending PRs where noted. `hold` and `defer` are not new candidates. `separate` is for real developer, content, identity or marketplace work and not directory submission. No row enters a live submission tracker or grants permission for accounts, connector installs, votes, reviews, badges, payments or publication. Public listing, link attributes, indexing, referrals and AI citations are unverified.
+
 ## Verification pipeline
 
 1. Resolve the current domain and confirm it is the same entity named by the source.
