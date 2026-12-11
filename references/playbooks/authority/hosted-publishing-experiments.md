@@ -30,6 +30,19 @@ Keep creator claims separate from live facts.
 
 A third-party `DA` or `DR` score is a vendor metric at domain level. It does not prove that a page is indexed, that an outbound link is followed, or that ranking credit reaches the destination.
 
+## Claude Explore and public profile links (11 December 2026)
+
+**Decision: `REJECT_FOR_LINK_EQUITY`.** A public profile website field is not a link on the Explore landing page. Screen the `/u/<username>` profile, the shared artifact URL, the curated Explore **Everyone** collection, and the organization’s **Your org** collection separately.
+
+| Evidence | Observation |
+|---|---|
+| [Creator post and screenshot](https://x.com/aarondelasy/status/2130967612334956742) | The screenshot shows a domain on the author's own `/u/` profile, not on Explore itself. |
+| [Public example profile](https://claude.ai/u/delasy) | Signed-out HTTP `200`; `X-Robots-Tag: none`; HTML meta robots `noindex, nofollow`. The destination domain was absent from returned HTML. The live rendered `href` and `rel` were not verified. Do not claim a followed link or count an acquired backlink. |
+| [Claude profile help](https://support.claude.com/en/articles/18519800) | Claude documents one website field. Recheck availability for the account, plan, organization and region. Editing links requires a paid plan. Choosing a username is not reversible and requires agreement to the displayed terms. |
+| [Claude Explore help](https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts) and [sharing help](https://support.claude.com/en/articles/9547008-share-artifacts) | Anthropic picks the Everyone collection and asks search engines not to list Claude profiles or artifacts shown on Explore and profiles. A public share or an organization Explore entry does not guarantee inclusion in Everyone. |
+
+**Referral test only.** Stop if the only justification is link equity. Check existing account eligibility read-only. No upgrade, username reservation, terms acceptance, public profile edit, or artifact publication follows from this evidence. If the audience has a real need, draft one original artifact that remains useful without the link, clearly discloses affiliation, and uses no private data or connectors. Hold the exact account, content, destination, and visibility for review. After separate publication approval, verify signed-out visibility, final URL, robots headers and meta, and the actual rendered `href` and `rel` if present. Measure qualified referrals separately from indexing and rankings. Do not claim Explore placement without live proof.
+
 ## Decision: can this be used for every site?
 
 **No blanket rollout.** Screen every site separately. A site is eligible only when all of these are true:
