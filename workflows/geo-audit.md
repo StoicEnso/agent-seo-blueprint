@@ -78,6 +78,8 @@ There is no public universal GEO score. Use a qualitative verdict (`strong | mod
 
 Identify the homepage, product/service pages, pricing/proof pages, and high-value informational pages. Record whether each is static/SSR, hybrid, or client-rendered. Capture the exact platform scope; do not run one blended “AI visibility” formula.
 
+For an explicit OpenAEO or Jam 14-step audit request, load the [OpenAEO buyer-question audit](../references/openaeo-buyer-audit.md). Reuse the same panel and any saved answers; this does not add a collection job.
+
 ### 2. Run the Google lane when Google AI Overviews or AI Mode is in scope
 
 Load `google-generative-ai-search-official.md` and verify:
