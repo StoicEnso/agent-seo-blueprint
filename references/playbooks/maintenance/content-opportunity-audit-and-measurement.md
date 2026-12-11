@@ -150,6 +150,15 @@ The executor must:
 
 A failed receipt or enrollment does not justify a blind retry. Reconcile the live state first.
 
+### Optional staged verification for an exact proposed change
+
+Use this branch when an approved preview route exists and the proposed change can affect what visitors or crawlers see. Start with one URL or one representative template instance. See the [Uber Vibe case study and evidence limits](../../audit-log/2026-12-11-uber-vibe-staged-seo-workflows.md).
+
+1. **Specify:** Record the target URL, current revision, exact diff, intended outcome, and acceptance checks. Use sanitized fixtures if the test needs data. Keep preview access scoped to authorized users; give the agent no production write credentials.
+2. **Verify:** On the exact staged revision, capture rendered evidence for the changed elements and check for relevant regressions in status, canonical, robots directives, internal links, and structured data. Check a representative unchanged page for template changes. Keep the preview private and out of production sitemaps. Check that preview-only controls cannot leak into the live release.
+3. **Request review:** Provide the exact diff, staged revision, evidence, and rollback target. A passing test is not permission to publish. The existing deterministic executor may apply only the exact separately approved change. A stale revision or unresolved regression sends it back to staging and review. If no approved preview is available and the acceptance checks depend on it, record the gap and stop at draft.
+4. **Verify live:** Record the live revision and check the same expected result after release. Record a failure and route the rollback through the approved path if needed. Add the verified defect to future regression checks. Continue the existing +28-day and +56-day measurement; do not treat successful staging as evidence of search impact.
+
 ## Phase 6 — measure approved changes
 
 At the live-change timestamp, save:
