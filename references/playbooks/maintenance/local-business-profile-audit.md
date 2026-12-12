@@ -88,6 +88,15 @@ Draft a practical calendar only when the business has real updates and can maint
 
 Verify that the website supports the profile's business facts, service areas, services, contact details, policies, and conversion path. Use truthful local landing pages only where distinct demand and real service coverage exist. Reject doorway pages, fake offices, duplicated city pages, and fabricated `LocalBusiness` ratings or locations.
 
+#### Service-area footers and location pages
+
+Check the **purpose**, not the position or length of the list. [Google’s keyword stuffing policy](https://developers.google.com/search/docs/essentials/spam-policies#keyword-stuffing) identifies blocks of cities or regions added to rank for those places. It does not ban service areas in footers. The [December 2026 spam update](https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z) ran globally on December 8–9. It did not name footers. The [source post](https://x.com/DylanOlivaGrows/status/2131358353779495098) illustrates a risk with a fictional business, not a confirmed penalty.
+
+1. Sample a homepage, a service page and representative local pages. Check the rendered footer and linked destinations on mobile and desktop. Record the URL, template, exact example, date and coverage evidence. Mark uncertain service claims `needs verification`; do not infer coverage from a keyword list.
+2. **Keep** useful, truthful coverage information. For example, “We serve Bristol and nearby towns. Check your postcode” can help a customer. **Flag** repetitive service × town combinations, unhelpful lists of phone numbers or links without a customer purpose. There is no safe city-count threshold. Moving the same block into an accordion does not fix manipulation; accessible controls and genuine navigation are not inherently hidden spam.
+3. Check [doorway abuse](https://developers.google.com/search/docs/essentials/spam-policies#doorway-abuse) separately. Look for interchangeable town pages that funnel to the same destination without distinct local value. A shared enquiry form alone is not proof. Look for evidence such as real availability, local restrictions, delivery boundaries or first-hand work. Do not generate mass location variants to manipulate rankings or AI answers.
+4. Recommend a concise coverage summary, a useful service-area hub or a factual local page as appropriate. Record what to keep, what to change and why. Preserve useful navigation. No automatic deletion, redirect, publication or profile change. Get approval for the exact change. After an approved change, check the rendered template and compare matched Search Console periods, enquiries and other possible causes. Timing alone does not establish a penalty or recovery.
+
 ### 8. Prioritize the recommendation ledger
 
 For every row record the source, evidence grade, observed state, business impact, proposed change, truth basis, approval state, and verification method. Prioritize:
