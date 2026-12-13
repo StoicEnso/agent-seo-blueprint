@@ -28,6 +28,8 @@ A directory link is worth pursuing only when the destination is relevant, public
 
 ## Discovery-source intake
 
+Check the [Aayan and Kanisshka review](../../../assets/aayan-kanisshka-directory-review-20261213.csv) before adding a site from either list. It records 66 distinct destinations, including one redirect and two unusable addresses. See the [matching rules and evidence](../../aayan-kanisshka-directory-review.md). Do not queue these rows as submissions.
+
 Directory aggregators and crowd-sourced lists are useful queue builders, not evidence that a destination is suitable or that their metrics are current. Record the source in `assets/directory-discovery-sources.csv`, then preserve candidate-level provenance in `assets/startup-backlink-candidates.csv` or the project tracker.
 
 For every imported claim:
