@@ -40,6 +40,8 @@ outputs:
 
 # Authority & Links
 
+For directory submissions, use the [MacPip P0 procedure](../references/macpip.md) and [12-site queue](../assets/macpip-priority.csv) first. Preserve existing holds.
+
 **When to run this.** Content is live but won't climb (great content with no links rarely ranks), `match-and-exceed`/`site-audit` flagged "needs authority first," or the user wants an ongoing link-acquisition motion. This is stage 3 of the loop.
 
 > **IRREVERSIBLE-ACTION GATE.** This workflow **drafts** outreach and assembles target lists. It NEVER sends email, posts, submits forms, or runs an affiliate/disavow action. Every message is written for the user to review and send; every disavow file is handed to the user to submit. Do not send anything without explicit, per-batch user confirmation.

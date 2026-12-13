@@ -9,6 +9,8 @@ additional_discovery_source: "https://directoryfinder.com/"
 
 # Directory & Entity Submissions
 
+Start with [DIR-2026-12-13-01](../../macpip.md). Check the [12 P0 sites](../../../assets/macpip-priority.csv) before the broader pool. Priority never overrides evidence or approval.
+
 ## Purpose
 
 Use legitimate directories, product indexes, launch platforms, review profiles, and public entity profiles to improve discoverability and earn a small base of relevant links. Treat these as **entity-discovery and citation work**, not a shortcut to authority.
