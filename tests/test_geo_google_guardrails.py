@@ -35,7 +35,7 @@ class GoogleGeoGuardrailsTest(unittest.TestCase):
         playbook = (ROOT / 'references/playbooks/maintenance/google-generative-ai-visibility.md').read_text(encoding='utf-8')
         for required in ('more than 100 impressions', '0–20%', '80–100%',
                          'at least one platform property', 'not native platform analytics',
-                         'missing clicks or CTR are not zero', 'does not document these new dedicated reports',
+                         'missing clicks or CTR are not zero', 'generativeAi', 'Keep Insights cards separate from API results',
                          'Do not add a group total to member totals', 'Do not attach report-wide clicks or CTR to a group'):
             self.assertIn(required, playbook)
 
