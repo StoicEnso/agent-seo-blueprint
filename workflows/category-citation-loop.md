@@ -26,6 +26,11 @@ Use when the user wants to own a defensible category phrase and become easier to
 6. **Create one memorable proof-led distribution asset.** Demonstrate the actual job-to-be-done and repeat the category phrase naturally. Any social publishing or launch is a separate approval-gated action.
 7. **Monitor and compound.** Re-run the same question versions and ordinary GSC/analytics evidence over 4–8 weeks. Save dated provider observations into `monitoring/<date>_ai-citation-observations.json` when this loop continues in `monitoring.md`. Track platform-specific mentions/citations separately from clicks, leads, assisted conversions, revenue, and Google AI impressions.
 
+
+## Optional cited-page and brand-fact review
+
+When the buyer-question baseline exposes repeated citations or wrong brand facts, use [Triage recurring cited pages and incorrect brand facts](../references/playbooks/maintenance/cross-platform-ai-citation-loop.md#3b-triage-recurring-cited-pages-and-incorrect-brand-facts). Count citations only within comparable runs with observable evidence. Verify facts before drafting a correction. The result is a review queue, not permission to contact an editor or publish changes.
+
 ## Evidence and spam guardrails
 
 - Owned pages must help a buyer even if the brand were removed.
