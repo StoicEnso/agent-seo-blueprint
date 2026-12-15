@@ -30,6 +30,8 @@ A directory link is worth pursuing only when the destination is relevant, public
 
 Directory aggregators and crowd-sourced lists are useful queue builders, not evidence that a destination is suitable or that their metrics are current. Record the source in `assets/directory-discovery-sources.csv`, then preserve candidate-level provenance in `assets/startup-backlink-candidates.csv` or the project tracker.
 
+Kanisshka’s [15 December follow-up](https://x.com/kanisshka12/status/2132811629415002455) names 38 claimed followed hosts. Use the [38-row crosswalk](../../../assets/kanisshka-dofollow-shortlist-20261215.csv): 35 hosts are covered by the inventory and its open PRs #98 and #101, two are only in the Full edition intake, and one (WebProjectList) is a new lead. See [the matching decisions and limits](../../kanisshka-dofollow-shortlist.md). Do not queue these rows as submissions.
+
 For every imported claim:
 
 - record the source name, source entry URL, and `source_observed_at` date;
