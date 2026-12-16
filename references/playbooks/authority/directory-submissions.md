@@ -30,6 +30,8 @@ A directory link is worth pursuing only when the destination is relevant, public
 
 Directory aggregators and crowd-sourced lists are useful queue builders, not evidence that a destination is suitable or that their metrics are current. Record the source in `assets/directory-discovery-sources.csv`, then preserve candidate-level provenance in `assets/startup-backlink-candidates.csv` or the project tracker.
 
+CrowdReply’s [15 December offsite list](https://x.com/CrowdReply_io/status/2132893426584895911) names 30 hosts. Use the [30-row crosswalk](../../../assets/crowdreply-offsite-shortlist-20261215.csv): 24 are covered by the existing inventory PR #98, one redirects to PitchWall, one is a name-only candidate, and four are new leads (techreviewer.co, superbcompanies.com, designernews.co, appvizer.com). See [the matching decisions and limits](../../crowdreply-offsite-shortlist.md). Do not queue these rows as submissions.
+
 For every imported claim:
 
 - record the source name, source entry URL, and `source_observed_at` date;
