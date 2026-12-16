@@ -45,3 +45,5 @@ Treat directory submissions as a separate verification-led lane, not a bulk back
 Do not cite directory DR screenshots as proof of value; verify relevance, public indexability, eligibility, and the actual listing first.
 
 **Related.** [[link-stealing]] (broken-link & skyscraper are variants), [[manual-outreach]] (podcast missing-link asks), [[directory-submissions]], [[linkbuilding-what-not-to-do]] (ABC boosting / swap-overuse risk), [[understanding-authority]]. Course ref: 04-13.
+
+For packaged backlink bots or agent kits, use [[backlink-automation-offers]] and keep their claims unverified.
