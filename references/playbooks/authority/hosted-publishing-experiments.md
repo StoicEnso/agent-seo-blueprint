@@ -30,6 +30,10 @@ Keep creator claims separate from live facts.
 
 A third-party `DA` or `DR` score is a vendor metric at domain level. It does not prove that a page is indexed, that an outbound link is followed, or that ranking credit reaches the destination.
 
+## LinkedIn Pulse and X long-form: fast-ranking claim (14 December 2026)
+
+[Jake Ward's post](https://x.com/jakezward/status/2132467392533926090) claims page-1 Google ranking “in a few hours” from a long-form LinkedIn Pulse article with the keyword in its title and URL, plus a condensed X long-form post, a strong featured image and post hook. He reports a #1 result and AI Overview citations in under six hours for “2027 SEO predictions” (200 searches per month) and 42,000 LinkedIn impressions. The [source review](../../../audit-log/2026-12-14-linkedin-pulse-x-long-form.md) records the saved screenshot: it shows the LinkedIn article, an X post and an AI Overview for `seo predictions`, but not the timing, locale, volume or citation history. Treat it as one testable hosted-publishing hypothesis, not a guarantee. Use the same one-article, separately approved pilot in this playbook; LinkedIn and X control the URL, formatting and link attributes. Do not post duplicate or thin pages to multiple hosts for rank. See [cross-platform distribution](../content/cross-platform-commercial-intent-distribution.md).
+
 ## Decision: can this be used for every site?
 
 **No blanket rollout.** Screen every site separately. A site is eligible only when all of these are true:
