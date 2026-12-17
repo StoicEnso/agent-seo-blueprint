@@ -2,11 +2,12 @@
 
 ## Purpose
 
-Use Google Search Console's **Generative AI performance report** to measure whether canonical pages receive impressions in Google AI Overviews and AI Mode, then route evidence-backed follow-up work. This is a Google-only visibility workflow; it does not measure ChatGPT, Claude, Perplexity, Grok, clicks, conversions, or revenue.
+Use Google Search Console's **Generative AI performance report** to measure how canonical pages perform (impressions and clicks) in Google AI Overviews and AI Mode, then route evidence-backed follow-up work. This is a Google-only visibility workflow; it does not measure ChatGPT, Claude, Perplexity, Grok, conversions, or revenue.
 
 Official references (verify again at execution time because rollout and fields can change):
 
 - Google AI optimization guide: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+- Search Console API generative AI data (9 December 2026): https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms
 - Generative AI performance report: https://support.google.com/webmasters/answer/16984139
 - Search generative AI inclusion control: https://support.google.com/webmasters/answer/16908024
 - Direct report: https://search.google.com/search-console/performance/search-analytics/ai
@@ -15,7 +16,7 @@ Official references (verify again at execution time because rollout and fields c
 
 Record the property, retrieval date, report date range, dimension, filters, and whether the newest data is preliminary. Treat every export as a snapshot, not proof of causality.
 
-The report currently provides **impressions only** for AI Overviews and AI Mode. Available dimensions are:
+The report provides **impressions, clicks and CTR** where exposed (the December 2026 rollout; older impression-only captures remain valid snapshots). Available dimensions are:
 
 - canonical/final page URL;
 - country;
@@ -24,13 +25,15 @@ The report currently provides **impressions only** for AI Overviews and AI Mode.
 
 Do not invent unavailable fields. In particular:
 
-- do not calculate AI CTR without an AI-click denominator;
+- calculate AI CTR only from the report's own clicks and impressions; never use ordinary Search clicks as the numerator;
 - do not report AI queries unless Google adds and documents that dimension;
 - do not claim a row identifies AI Overview versus AI Mode separately unless the live report exposes a documented feature filter;
 - do not combine this report with ordinary GSC clicks and call the ratio "AI CTR";
 - do not infer leads, revenue, or platform causality from impressions.
 
 Normal Search Console limitations apply: limited rollout, access only for eligible properties with sufficient impressions, a 1,000-row table limit, preliminary newest data, and chart/table discrepancies caused by property-versus-page aggregation.
+
+For approved programmatic collection, use the Search Analytics API with `"scope": "generativeAi"` (web, webMultimodal or discover). History starts 18 May 2026; query and average-position breakdowns are unavailable. Keep each search type separate. The API does not expose Insights query groups or impression-share bands.
 
 ## Collection workflow
 
@@ -95,7 +98,7 @@ Report coverage as observed—not as a quota. A missing role becomes a content o
 - **Impressions rising** → identify which canonical pages/countries/devices gained; correlate separately with ordinary GSC, analytics referrals, leads, and revenue.
 - **Impressions concentrated on a few informational pages** → inspect whether valuable product/pricing/proof pages are indexable, useful, internally linked, and supported by genuine evidence.
 - **Impressions low across the site** → check index/snippet eligibility, crawlability, content quality, entity clarity, authority, and whether priority pages satisfy real questions.
-- **Impressions high but site traffic weak** → do not call this an AI CTR problem. Assess whether pages offer a compelling reason to visit and use ordinary click/referral/conversion evidence separately.
+- **Impressions high but site traffic weak** → inspect reported AI clicks and CTR if present; otherwise leave AI CTR unknown. Assess whether pages offer a compelling reason to visit and use ordinary click/referral/conversion evidence separately.
 - **Country/device gap** → verify localization, canonical/hreflang, mobile experience, and actual market demand before creating content.
 
 ## Official Google doctrine to preserve

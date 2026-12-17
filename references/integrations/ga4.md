@@ -48,6 +48,14 @@ The user must already be logged into the Google account with GA4 access. The ski
 
 If a login/consent screen appears, STOP and ask the user to sign in. GA4 UI loads asynchronously — wait for tables to render before reading.
 
+## Generative AI report (Search Console collection)
+
+When the GA4 web data stream is linked to a Google Search Console property, GA4 exposes a **Generative AI** report under **Reports → Search Console** (publish the Search Console collection from the Library if it is not yet visible). It shows Search Console impressions, clicks and CTR from AI Overviews and AI Mode, by **Page**, **Country** and **Device**.
+
+These are Search Console figures, not GA4 sessions or conversions. They start no earlier than 18 May 2026, can arrive up to 48 hours after Search Console collects them, and are shown separately from GA4 engagement and conversion metrics. Do not add them to GA4 session/conversion totals or call them cross-platform AI visibility.
+
+The same data is available in Search Console's Generative AI performance report and through the Search Console API with `"scope": "generativeAi"` (see `references/integrations/gsc.md`). Official help: https://support.google.com/analytics/answer/19061024
+
 ## Rate limits / gotchas
 - **Property id is numeric** (e.g. `123456789`), not the "G-XXXX" measurement id — use the numeric one for the API.
 - GA4 applies **thresholding/sampling** on some reports (especially with demographics or large ranges); large date spans may be sampled. Note when a report shows a sampling indicator.
