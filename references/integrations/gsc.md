@@ -3,7 +3,7 @@
 ## What it provides
 First-party Google search performance for a property you own/verify:
 - **Search results:** clicks, impressions, CTR, average position, with query/page/date/country/device breakdowns.
-- **Generative AI report (limited rollout):** impressions from Google AI Overviews and AI Mode, grouped by canonical page, country, date, or device.
+- **Generative AI report (where available):** impressions, clicks and CTR from Google AI Overviews and AI Mode, grouped by canonical page, country, date, or device.
 - Used to spot per-keyword position switches, intent shifts, Google-update impact, and Google AI-search visibility changes.
 
 **Consumed by:**
@@ -57,7 +57,7 @@ Official report: `https://search.google.com/search-console/performance/search-an
 
 ### Evidence limits
 
-- The report currently contains **impressions only** for AI Overviews and AI Mode. Do not invent AI clicks, queries, position, CTR, leads, or revenue.
+- Capture reported AI clicks, impressions and CTR when exposed. Read Insights query groups and share bands separately from performance data, and check verified platform properties/property groups only when in scope. Use the UI for Insights cards and an approved report or API read for performance data. Do not invent exact AI queries, position, leads, or revenue.
 - Do not divide ordinary Search clicks by Generative AI impressions and label the result `AI CTR`.
 - Do not claim the report measures ChatGPT, Claude, Perplexity, Grok, or Google Discover. Discover has a separate report.
 - Do not claim separate AI Overview versus AI Mode performance unless the live report exposes a documented feature filter.
@@ -67,7 +67,7 @@ Official report: `https://search.google.com/search-console/performance/search-an
 
 Audit `Settings → Search generative AI` (direct: `https://search.google.com/search-console/settings/search-gen-ai`) and record `included`, `excluded`, or `inherited`. This control governs eligibility for Google Search generative AI links/content. It is distinct from `Google-Extended` (training control) and `noindex` (Search exclusion). Changing it requires explicit owner approval; do not toggle it during a read-only audit.
 
-The standard Search Console API endpoint documented above is for Search Analytics. Do not assume the new Generative AI report/control has API parity until Google publishes it; use browser/export evidence meanwhile.
+For an approved [Search Analytics read](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms), use `"scope": "generativeAi"` with the appropriate type (for example `"type": "web"`). History starts no earlier than 18 May 2026. Query and average position are unavailable. Keep each type separate. This does not expose Insights share bands or change inclusion settings. Check client support before relying on a local helper.
 
 ## Rate limits / gotchas
 - **Property type matters:** URL-prefix (`https://example.com/`) vs Domain (`sc-domain:example.com`) report differently — match what the user verified.
@@ -91,4 +91,4 @@ Produce this (API or browser) so it feeds `scripts/report.py monitoring` and the
 ```
 For `scripts/report.py monitoring`, map `metrics` → its `metrics` block and the top `rows` → its `keywords` list (`{keyword, position, change}` after diffing against the previous snapshot).
 
-For the Generative AI report, use the separate snapshot contract in `references/playbooks/maintenance/google-generative-ai-visibility.md`; do not force impression-only data into the ordinary query/rank schema.
+For the Generative AI report, use the separate snapshot contract in `references/playbooks/maintenance/google-generative-ai-visibility.md`; do not force AI report data into the ordinary query/rank schema.
