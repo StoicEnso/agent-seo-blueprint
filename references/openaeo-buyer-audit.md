@@ -1,10 +1,52 @@
 # OpenAEO buyer-question audit
 
-Sources: [Jam’s 14-step X post](https://x.com/spreadjam/status/2131520587038367938), [author’s reply linking the skill](https://x.com/spreadjam/status/2131520713278492689), and [OpenAEO 1.2.1, pinned MIT source](https://github.com/wespreadjam/openaeo/tree/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659). The requested X URL is the reply, not the long post. The post’s model praise, autopilot language and two-week #1 claim are promotional, not independently verified or a forecast. The upstream method and case studies are useful source material, not platform rules.
+Sources: [Jam’s 14-step X post](https://x.com/spreadjam/status/2131520587038367938), [author’s reply linking the skill](https://x.com/spreadjam/status/2131520713278492689), and [OpenAEO 1.2.1, pinned MIT source](https://github.com/wespreadjam/openaeo/tree/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659). The requested X URL is the reply, not the long post. The post’s model praise, autopilot language and two-week #1 claim are promotional, not independently verified or a forecast. The upstream method and case studies are useful source material, not platform rules. A later post, [the AEO strategist prompt](https://x.com/spreadjam/status/2133683661899960731), wraps the same skill in an 11-step brief; see the next section.
 
 ## When to use it
 
 Use this optional reference within [GEO Audit](../workflows/geo-audit.md) for a request about buying questions, competitor recommendations, wrong product facts, or OpenAEO itself. Reuse the [buyer-question panel](../assets/ai-answer-panel.csv), saved answers and GEO findings. Start with supplied answers and read-only public evidence. If collection is not authorized or available, supply the paste pack and mark visibility `not collected`; readiness can still be checked in scope. This is not a second panel, a new paid dependency, or a recurring job.
+
+## The AEO strategist prompt and the current flow
+
+A second Jam post on 17 December 2026 gives an [AEO strategist wrapper prompt](https://x.com/spreadjam/status/2133683661899960731) and points to the OpenAEO skill. The prompt is a role and instruction block; it does not add a new method. Its headline claim ("rank #1 on ChatGPT") and its 50-question count are promotional. Follow the 14-step evidence table below, and call out its own rules where they conflict with the Blueprint sample sizes.
+
+The prompt asks the agent to:
+
+1. Understand the product, buyers, competitors, pricing and advantages.
+2. Generate 50 realistic buying questions.
+3. Research them with OpenAEO; never invent answers, rankings or citations.
+4. Build a competitor leaderboard: recommendation frequency, positioning, sources and recurring reasons.
+5. Find the sources that repeatedly influence recommendations across questions and engines.
+6. Reverse-engineer competitors' content and distribution.
+7. Audit the site for exact pages and facts to create, improve or correct.
+8. Sort each opportunity as OWN (you control it), CLAIM (a directory or profile you can update), EARN (editorial or a review you can earn) or CORRECT (wrong facts you can fix).
+9. Rank by commercial impact, number of questions affected, strength of evidence, difficulty and time.
+10. Build a 60-day execution plan with URLs, briefs, targets, technical work and objectives.
+11. Set up repeatable testing with the same questions in fresh sessions.
+
+Its response rules: lead with the biggest weakness, cite real evidence, explain the mechanics, give instructions the user can execute, challenge the strategy when the evidence disagrees, separate confirmed findings from hypotheses, and end with three highest-impact actions.
+
+The skill's own flow runs: 0 inputs → 1 prompt set → 2 collect answers → 3 score → 4 branded accuracy → 5 why competitors win → 6 site checks → 7 developer checks (only for developer products) → 8 report and ranked fix list → 9 draft fixes → 10 measurement → 11 rerun → 12 wrap up. Use the table below for what counts as evidence at each point.
+
+### Prompt angles (question mix)
+
+The OpenAEO prompt guide, for 24 discovery prompts, mixes seven question angles:
+
+| Angle | Count | Example (invented brand) |
+|---|---:|---|
+| best / category, in category words | 3 | "best authentication API for B2B SaaS" |
+| best / category, in buyer words | 3 | "what should i use for login and SSO in my saas app" |
+| persona, size, budget, country or use case | 4 | "auth for a 10 person startup that needs enterprise SSO" |
+| alternatives to a competitor | 4 | "alternatives to Keystone" |
+| competitor vs competitor | 3 | "Keystone vs Gatehouse for a next.js app" |
+| price or value | 3 | "cheapest auth provider with SAML" |
+| problem or how-to | 4 | "how do i add SAML SSO to a next.js app" |
+
+Keep at least one prompt per angle and at least two in category words; tag each with `type` and `words` (category or buyer) so scoring can split them. Branded prompts (`b01`–`b05`) are for the accuracy check, not the visibility score.
+
+### One-shot pass
+
+When the user asks for a single GEO audit pass, use the smallest useful panel: one brand file with real aliases and 3–6 competitors; about 20–25 discovery prompts across the angles plus 5 branded prompts; one day of fresh-chat answers from the scoped engines; `score_answers.py` then manual recommended lists; branded fact check; cited-source check; `site_check.py`; and `report.md` with the ranked fix list. One sample is directional. A one-shot run is a snapshot, not a rank or forecast, and a rerun must reuse the same prompts the same way after fixes have time to take effect.
 
 ## The 14 steps, adapted to Blueprint
 
