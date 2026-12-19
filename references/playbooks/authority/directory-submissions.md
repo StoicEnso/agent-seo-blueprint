@@ -30,6 +30,8 @@ A directory link is worth pursuing only when the destination is relevant, public
 
 ## Discovery-source intake
 
+For the [ProductsFarm directory review](../../productsfarm.md), use the three held research leads only. The 134-row comparison is not a submission queue.
+
 Directory aggregators and crowd-sourced lists are useful queue builders, not evidence that a destination is suitable or that their metrics are current. Record the source in `assets/directory-discovery-sources.csv`, then preserve candidate-level provenance in `assets/startup-backlink-candidates.csv` or the project tracker.
 
 For every imported claim:
