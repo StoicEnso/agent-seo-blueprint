@@ -47,7 +47,7 @@ Do **not** present these as Google weights or a ranking formula. Use them as an 
 
 **Signals to check:**
 - [ ] HTTPS with valid, non-expired certificate.
-- [ ] Clear business or publisher identity: About, Contact, privacy policy, terms where appropriate.
+- [ ] Clear business or publisher identity: About, Contact, privacy policy, terms where appropriate. Use [About page for AI answers](about-page-for-ai.md) for the entity detail: history, people, principles, offer, proof and contact.
 - [ ] Clear authorship or editorial ownership where users would expect it.
 - [ ] Claims are supported by citations, evidence, examples, or transparent methodology.
 - [ ] Commercial pages include pricing, refund/cancellation terms, shipping/availability where relevant.

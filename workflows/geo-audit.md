@@ -5,6 +5,7 @@ playbooks:
   - references/playbooks/foundations/seo-and-ai-future.md
   - references/playbooks/foundations/google-generative-ai-search-official.md
   - references/playbooks/content/eeat-framework.md
+  - references/playbooks/content/about-page-for-ai.md
   - references/playbooks/content/on-page-optimization.md
   - references/playbooks/content/content-fundamentals.md
   - references/playbooks/authority/understanding-authority.md
@@ -153,7 +154,7 @@ Treat “citability” as a local clarity/evidence heuristic, not a Google requi
 
 Compare the canonical entity name, product/service description, authorship, organization/person schema, social profiles, directories, reviews, and earned coverage. Search the priority topics and inspect which sources are actually cited or ranked.
 
-Flag contradictory names, claims, pricing, or identity details. Recommend only legitimate third-party coverage, reviews, partnerships, references, and links. Never recommend fabricated mentions, paid spam placements, fake discussion, or undisclosed influence.
+Flag contradictory names, claims, pricing, or identity details. Recommend only legitimate third-party coverage, reviews, partnerships, references, and links. Never recommend fabricated mentions, paid spam placements, fake discussion, or undisclosed influence. For a brand or organisation site, also review the [About page for AI answers](../references/playbooks/content/about-page-for-ai.md): it should state the company, its history, people, principles, offer and proof in plain language. Treat that guide as a checklist, not a ranking rule.
 
 ### 8. Run provider-specific access checks for non-Google platforms
 
