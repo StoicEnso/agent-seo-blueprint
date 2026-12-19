@@ -54,6 +54,7 @@ For research, ongoing SEO, backlinks, content and AI visibility, open [Choose on
 | Review an end-to-end AEO checklist, separate branded accuracy from discovery, or plan an AI buying-question pilot | Open `workflows/ai-answer-visibility-loop.md` and load `references/aeo-operations.md`; route fixes to existing owners. Developer quickstart testing applies only to products with a developer interface. |
 | Build and monitor a truthful category/citation evidence loop | `workflows/category-citation-loop.md`; copy `assets/ai-citation-source-coverage.csv` when mapping observed versus candidate source classes |
 | Check AI query fan-out or map related searches to content gaps | Load `references/query-fanout-checking.md`, copy `assets/query-fanout-ledger.json`, then use `workflows/geo-audit.md` and `workflows/category-citation-loop.md`; capture only exposed queries, keep inferred ideas separate, and validate with `python3 scripts/query_fanout_check.py <ledger.json>` |
+| Find the forum and community threads Google surfaces for buyer prompts (Forums tab or `&udm=18`) | Load `references/playbooks/maintenance/google-forum-results-for-ai-visibility.md`, then use `workflows/geo-audit.md`; record the SERP snapshot as a research lead, not as AI citation proof |
 | Get backlinks / build authority (link stealing, HARO, affiliate, outreach, directories/entity profiles, content rings) | `workflows/authority-and-links.md` |
 | Evaluate a backlink bot, agent kit or automated outreach offer | Load `references/playbooks/authority/backlink-automation-offers.md`; keep vendor claims unverified, require draft-only use and exact per-action approval |
 | Evaluate a `.gov` backlink claim from SAM.gov, SBA Small Business Search, a vendor portal, or another procurement registry | Load `references/playbooks/authority/government-supplier-registry-profiles.md`, copy `assets/government-supplier-registry-opportunities.csv`, then run `workflows/authority-and-links.md`; require a real procurement purpose, official eligibility proof, exact-write approval, and a verified public website link |
@@ -100,7 +101,7 @@ Distilled, original methodology grouped by area. Load the specific file a step n
   GSC 4–20 opportunity mining,
   content opportunity audits with guarded writes and 28/56-day measurement,
   Google Generative AI visibility measurement, cross-platform AI citation loops, AI-search commerce readiness, and
-  Cloudflare Agent Readiness/AEO evidence, and AI Overviews/SERP-feature interpretation
+  Cloudflare Agent Readiness/AEO evidence, and Google Forums results research, and AI Overviews/SERP-feature interpretation
 
 ## Data integrations (`references/integrations/` + `scripts/`)
 

@@ -12,6 +12,7 @@ playbooks:
   - references/playbooks/maintenance/ai-search-commerce-readiness.md
   - references/playbooks/maintenance/cloudflare-agent-readiness-and-aeo.md
   - references/playbooks/maintenance/cross-platform-ai-citation-loop.md
+  - references/playbooks/maintenance/google-forum-results-for-ai-visibility.md
 references:
   - references/playbooks/content/schema-types-reference.md
   - references/playbooks/maintenance/google-generative-ai-visibility.md
@@ -135,6 +136,8 @@ Do not call the product free without a current first-party pricing or entitlemen
 - write the raw observation set to `audits/<date>_provider-citation-observations.json`, or state why no provider citation baseline was collected.
 
 Keep each provider in its own dataset. These observations are not interchangeable with ordinary Search data, the Google Search Console Generative AI performance report, or Cloudflare's synthetic AEO panel. Do not invent clicks, queries, CTR, conversions, attribution, or a universal GEO score/formula from citation observations.
+
+**Forum and community discovery.** When the audit needs the forum threads Google shows for a buyer prompt, load `references/playbooks/maintenance/google-forum-results-for-ai-visibility.md`. Run the bounded prompt set through Google's Forums tab (or append `&udm=18` to the search URL), record the dated results, and open the threads to check brand or competitor mentions. Treat threads as research leads for genuine participation: a forum result or a mention in a thread is not proof of an AI citation.
 Source counts are not quotas or causal weights. Never infer that a fixed number of comparison pages, directory listings, repository stars, reviews, or community mentions creates a recommendation rank.
 
 ### 6. Audit human usefulness, clarity, and evidence
