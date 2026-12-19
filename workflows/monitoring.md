@@ -50,6 +50,8 @@ For a sharp impression drop or apparent zero, start with [Search impression drop
 
 ## Daily, weekly and release checks
 
+Add the [tactical review](../references/tactical-audit-checklist.md#ongoing-or-release-review-use-the-cadence-already-approved) to an existing approved review or use it on demand. Check changed evidence before selecting one new draft. Use the same buyer question and GSC windows where comparable.
+
 Use this as a manual review loop. Reuse existing approved collection; this section does not add or change a schedule. Use one project board or existing ledger, with stable issue IDs and links to evidence.
 
 - **Daily:** Record the latest complete Search Console day and status of expected inputs. Flag material traffic or conversion-path regressions only with comparable evidence. Inspect affected priority URLs when a real alert appears. Mark stale, partial and missing inputs separately; never count them as zero. Record pass, input gap or incident with an owner and next check. No daily AI panel run.

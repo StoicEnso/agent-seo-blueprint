@@ -76,6 +76,8 @@ There is no public universal GEO score. Use a qualitative verdict (`strong | mod
 
 ### 1. Scope and baseline
 
+For the first audit, apply the [tactical audit intake](../references/tactical-audit-checklist.md#first-audit-choose-what-actually-fits): map one buyer task, fix the question baseline, and check marketplace readiness only when a real integration exists. Keep marketplace outcomes separate from answer citations.
+
 Identify the homepage, product/service pages, pricing/proof pages, and high-value informational pages. Record whether each is static/SSR, hybrid, or client-rendered. Capture the exact platform scope; do not run one blended “AI visibility” formula.
 
 ### 2. Run the Google lane when Google AI Overviews or AI Mode is in scope
