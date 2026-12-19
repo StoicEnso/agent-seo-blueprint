@@ -15,6 +15,8 @@ Use legitimate directories, product indexes, launch platforms, review profiles, 
 
 A directory link is worth pursuing only when the destination is relevant, public, indexable, accurate, and useful to a real visitor. Domain Rating screenshots are leads, not evidence.
 
+**Not a directory:** GitBook publishes documentation you control. Do not put it in the directory registry or tracker. For one useful guide, use the [GitBook draft, publish and verification instructions](hosted-publishing-experiments.md#gitbook-public-documentation-not-a-directory).
+
 ## Hard rules
 
 1. **Verify live before recommending or submitting.** Confirm the site resolves, accepts the business/product category, exposes a public listing, and has a working submission or claim route.
