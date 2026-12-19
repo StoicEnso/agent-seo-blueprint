@@ -20,6 +20,7 @@ playbooks:
   - references/playbooks/research/match-and-exceed.md
   - references/playbooks/research/search-intent.md
   - references/playbooks/maintenance/seo-operational-checklist.md
+  - references/playbooks/maintenance/google-quality-signals-and-content-scaling.md
   - references/playbooks/maintenance/content-opportunity-audit-and-measurement.md
 scripts:
   - scripts/workspace.py
@@ -86,6 +87,8 @@ outputs:
 5. **Apply on-page optimization to the brief.** Load `references/playbooks/content/on-page-optimization.md`. Specify: meta title (main keyword, intent-matched, natural) and description (synonyms/variants); contextual internal links to/from related pages, each with a reader reason and planned ledger row when the topic branch is active; a page-speed plan (prefer static generation); and canonicals for any parameterized/duplicate URLs. When the live SERP has meaningful visual intent or the page relies on original/product/diagram imagery, also load `references/playbooks/content/image-search-optimization.md` and add an evidence-backed image plan: image purpose, landing-page context, stable descriptive filename, accessible alt behavior, responsive delivery/performance, discovery route, and only the structured metadata that fits the real page and rights use case.
 
 6. **Run the what-not-to-do guardrail.** Load `references/playbooks/content/content-what-not-to-do.md` as a pre-brief checklist: no AI content spam, respect crawl budget (batch large publishes), no keyword stuffing, no duplicate/cannibalizing pages, no thin content. Flag any risk in the brief.
+
+   **Content-scaling guardrail.** Before increasing publish volume or launching an AI-assisted/programmatic batch, load `references/playbooks/maintenance/google-quality-signals-and-content-scaling.md`. If the domain is new or low-authority, or content growth is outrunning brand and links, hold scale until the evidence gaps are fixed. The conditions are dated practitioner heuristics, not proof of a penalty.
 
 7. **Emit the content brief.** Assemble a brief object: `{keyword, intent, content_type, sub_pattern, serp_summary, outline (H1/H2s), meta_title, meta_description, target_keywords[], internal_links[], data_sources (pSEO), upsell/offer, on_page_checklist, guardrail_notes, persona_angles?}`. Write it with `python3 scripts/report.py note --workspace <DIR> --subdir briefs --name <keyword-slug>-brief --data <brief.json>` → `briefs/<date>_<keyword-slug>-brief.json`. Repeat steps 1–7 per page when briefing a whole sitemap.
 
