@@ -28,6 +28,8 @@ outputs:
 
 # AI Search Readiness Audit
 
+Record current visibility before recommending changes with the [eight AI reporting checks](../references/playbooks/maintenance/aeo-baseline.md) and [private worksheet](../assets/aeo-baseline.csv). Keep citations, visits and sales separate.
+
 **When to run this.** Use when the user asks whether a site appears in ChatGPT, Perplexity, Claude, Google AI Overviews/AI Mode, or another named AI-search experience; asks why a brand is not cited; or wants current product/entity data and conversion paths assessed for agent use.
 
 This is a read-only, evidence-led audit. It does not change robots controls, publish `llms.txt`, alter Search Console inclusion, submit feeds, or edit the site. Direct platform checks may require an account/browser. Report observations with retrieval dates; never turn them into universal ranking laws.

@@ -1,0 +1,9 @@
+check_id,source,report,metric,status,value,unit_or_denominator,property_or_profile,page_group_or_filter,start_date,end_date,time_zone,captured_at,evidence_ref,limitation,change_ref
+1,chatgpt,Business Hub,Mentions,not_checked,,,,,,,,,,,
+2,gsc_search,Generative AI,impressions,not_checked,,,,,,,,,,,
+3,gsc_insights,Generative AI features,impression share band,not_checked,,,,,,,,,,,
+4,bing,AI Performance,citations,not_checked,,,,,,,,,,,
+5,bing_topics,Opportunity Queries,citation range,not_checked,,,,,,,,,,,
+6,clarity,Citations,Share of Authority,not_checked,,,,,,,,,,,
+7,ga4,AI Assistant,sessions,not_checked,,,,,,,,,,,
+8,gsc_archive,Search Performance,oldest available date,not_checked,,,,,,,,,,,
