@@ -174,6 +174,8 @@ Compare raw HTML with the rendered page where relevant. Flag JS-only key content
 
 ### 9. Audit evidence formats and agent usability
 
+For a scoped [YouTube pilot](../references/playbooks/content/youtube-aeo-and-editorial-links.md), capture whether the exact video or owned page URL is cited in a Google AI Overview. Record dated query and locale evidence, separately from mentions, referrals and earned links.
+
 Inspect whether useful images, screenshots, video, demos, tables, charts, or original data strengthen understanding and proof.
 
 When browser-agent task completion matters, separately assess:
