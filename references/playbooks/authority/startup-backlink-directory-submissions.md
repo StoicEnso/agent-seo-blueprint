@@ -23,6 +23,17 @@ Directory Finder is registered as a structured discovery source because it expos
 5. Check that the source exposes enough provenance to revisit the entry. A screenshot, copied DR table, or anonymous list with no destination route is a weaker lead.
 6. Do not crawl or import an entire changing source merely to inflate the queue. Start with the niche/region/product filters that match the project.
 
+## LinkDR directory catalog — December 2026
+
+The [LinkDR directory catalog](https://linkdr.com/resources/directories) showed 861 rows when signed in on 2026-12-02. It is a discovery source, not a list of verified backlinks. Keep its full signed-in inventory and agent prompt private. Use first-party destination evidence for any individual lead retained in the [LinkDR route supplement](../../../assets/linkdr-directory-route-supplement.csv).
+
+The supplement contains six distinct routes documented by their owners. `ROUTE_DOCUMENTED_ONLY` confirms how to apply, not product eligibility, approval, a live backlink, or its link attributes.
+
+- Filter for product fit first, then check the current price, eligibility, and submission requirements on the destination. LinkDR’s pricing, DR, traffic, and link attributes are not proof. A registry or integration marketplace needs a real compatible server, app, or integration.
+- Match the canonical listing surface and the submit route. Strip tracking parameters, keep meaningful paths and query parameters, and review aliases and shared vendor forms before calling a row new. Check pending intakes as well as `main`. Keep overlaps on the existing record.
+- LinkDR’s guide suggests preparing product facts, descriptions, screenshots, and a business contact, then using forms or repository contributions. Use the destination’s documented process and check its requirements. Do not copy or run the vendor’s automation prompt. No bulk submissions, badge or reciprocal-link obligations, access-control workarounds, or direct calls to undocumented form endpoints.
+- Draft only until the exact submission is approved. Record the route, eligibility, and approval before any write. After a later approved submission, check the public listing, exact target link and its attributes; a submission receipt or aggregator label is not a backlink.
+
 ## Verification pipeline
 
 1. Resolve the current domain and confirm it is the same entity named by the source.
