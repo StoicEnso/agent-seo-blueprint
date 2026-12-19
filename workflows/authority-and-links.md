@@ -11,6 +11,7 @@ playbooks:
   - references/playbooks/authority/building-an-audience.md
   - references/playbooks/authority/acquiring-domain-authority.md
   - references/playbooks/authority/other-link-building.md
+  - references/playbooks/authority/backlink-automation-offers.md
   - references/playbooks/authority/directory-submissions.md
   - references/playbooks/authority/startup-backlink-directory-submissions.md
   - references/playbooks/authority/government-supplier-registry-profiles.md

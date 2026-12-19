@@ -9,6 +9,8 @@ tools: [haro, help-a-b2b-writer-out, loom]
 
 **What it is.** Responding to journalist/writer source requests (HARO — Help a Reporter Out — and successors like Help a B2B Writer Out) with expert quotes, to earn very high-DR editorial backlinks from publications that are otherwise almost impossible to reach.
 
+**Current boards.** Offers and bots may name HARO, Help a B2B Writer Out, Qwoted, Featured, SourceBottle and Journo Requests. Treat every name as a lead: check the current official site, terms, access and deadlines before joining. A bot that says it monitors these boards still needs a request that fits your real expertise.
+
 **When to use.**
 - You want a handful of elite (DR 90+) editorial links that competitors can't easily replicate.
 - You or a teammate can credibly speak as an industry expert in your niche.
