@@ -64,6 +64,7 @@ For research, ongoing SEO, backlinks, content and AI visibility, open [Choose on
 | Measure AI visibility before a site change | Use `references/playbooks/maintenance/aeo-baseline.md` and copy `assets/aeo-baseline.csv` into private monitoring notes. |
 | Monitor rankings/traffic, GSC 4–20 opportunities, Google AI reporting, provider citation observations, updates, and ROI | `workflows/monitoring.md` |
 | Diagnose a sharp fall in Search Console impressions and prepare the daily incident check | `workflows/search-impression-drop.md`; copy `assets/search-impression-drop-snapshot.md` |
+| Review Google quality signals before scaling AI or programmatic content, or alongside a sitewide visibility drop | Load `references/playbooks/maintenance/google-quality-signals-and-content-scaling.md`, record `audits/<date>_quality-signals-review.csv`, then use `workflows/site-audit.md`, `workflows/content-production.md` or `workflows/search-impression-drop.md`; the conditions are dated practitioner heuristics, not published Google ranking factors |
 | Rank recurring content opportunities, draft narrow fixes, and measure approved changes | Load `references/playbooks/maintenance/content-opportunity-audit-and-measurement.md`, copy `assets/content-opportunity-ledger.json`, then run `workflows/monitoring.md`; route approved briefs to `workflows/content-production.md` |
 | Ask "what does the course say about X" / look up a method | Course search (below) |
 | Ideate content angles / pressure-test a niche with customer personas | ICP personas (below) |
@@ -101,7 +102,7 @@ Distilled, original methodology grouped by area. Load the specific file a step n
   GSC 4–20 opportunity mining,
   content opportunity audits with guarded writes and 28/56-day measurement,
   Google Generative AI visibility measurement, cross-platform AI citation loops, AI-search commerce readiness, and
-  Cloudflare Agent Readiness/AEO evidence, and Google Forums results research, and AI Overviews/SERP-feature interpretation
+  Cloudflare Agent Readiness/AEO evidence, and Google Forums results research, Google quality signals and content-scaling guardrails, and AI Overviews/SERP-feature interpretation
 
 ## Data integrations (`references/integrations/` + `scripts/`)
 

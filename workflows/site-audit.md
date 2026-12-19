@@ -11,6 +11,7 @@ playbooks:
   - references/playbooks/research/research-for-existing-sites.md
   - references/playbooks/maintenance/keyword-intent-evolution.md
   - references/playbooks/maintenance/seo-operational-checklist.md
+  - references/playbooks/maintenance/google-quality-signals-and-content-scaling.md
   - references/playbooks/maintenance/local-business-profile-audit.md
   - references/playbooks/authority/understanding-authority.md
   - references/playbooks/authority/linkbuilding-what-not-to-do.md
@@ -46,6 +47,8 @@ If the trigger is a sharp fall in Search Console impressions, first use [Search 
 2. **Technical audit — speed & Core Web Vitals.** Load `references/playbooks/content/on-page-optimization.md` (page-speed section). Run `python3 scripts/pagespeed_run.py <url>` for each priority URL (browser-Lighthouse fallback in `references/integrations/pagespeed.md`). Flag slow loads (5–10s), poor CWV, and non-static pages that should be statically generated. Severity by impact on rankings/conversion.
 
 3. **Technical audit — indexation & duplication.** From `on-page-optimization.md` (canonicals) and `references/playbooks/content/content-what-not-to-do.md` (duplicate content, crawl budget): check for parameterized/near-duplicate URLs without canonicals, duplicate meta titles/descriptions across templated pages, and mass-published pages straining crawl budget. Use `gsc_pull.py` coverage/indexation signals where available. A `site:` query via `serp_capture.py` is directional discovery evidence only, never an authoritative indexed-page count.
+
+   If pages are excluded or not indexed, or publishing volume is high relative to authority and brand, load `references/playbooks/maintenance/google-quality-signals-and-content-scaling.md` and record `audits/<date>_quality-signals-review.csv`. The conditions are dated practitioner heuristics, not Google-published ranking factors.
 
 4. **On-page audit.** Per priority page, scrape it with `serp_capture.py` and check against `on-page-optimization.md`: meta title contains the main keyword AND matches search intent (no obscure titles that cause bounces); meta description uses variants; internal links present and pointing at related pages; H1/H2 structure sane. When the page or SERP is meaningfully visual, load `image-search-optimization.md` and sample priority images for HTML discovery, contextual/accessible alt behavior, stable URLs, responsive sizing, transfer cost/CWV impact, image-sitemap need, and truthful conditional metadata. Record each gap as a finding; do not infer image indexation or traffic from markup alone.
 

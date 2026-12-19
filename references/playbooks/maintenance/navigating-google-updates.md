@@ -37,4 +37,4 @@ tools: [gsc, ga4]
 - Building on tactics that game Google — short-term wins, eventual deranking when an update closes the loophole.
 - Relying solely on organic Google traffic with no backup channel.
 
-**Related.** [[keyword-intent-evolution]], [[staying-ahead-with-backlinks]], [[measuring-seo-results]], [[seo-philosophy]]. Course refs: 05-01 (intro to maintenance / patience & settling), 05-02 (keyword volatility & Google updates).
+**Related.** [[keyword-intent-evolution]], [[google-quality-signals-and-content-scaling]], [[staying-ahead-with-backlinks]], [[measuring-seo-results]], [[seo-philosophy]]. Course refs: 05-01 (intro to maintenance / patience & settling), 05-02 (keyword volatility & Google updates).
