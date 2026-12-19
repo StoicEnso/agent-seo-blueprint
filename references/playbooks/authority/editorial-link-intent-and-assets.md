@@ -77,6 +77,14 @@ Record the HTTP/redirect state, archive/original subject where available, exact 
 
 For decayed resources, valid evidence includes a discontinued product, acquired/rebranded entity, abandoned report, generic-homepage redirect, obsolete policy/specification, or advice invalidated by material changes. “Old date” alone is not enough.
 
+#### A recovery-first editorial pass
+
+[Borja’s December field notes](https://x.com/borjafat/status/2129584284885303637) collect 14 named workflows and 83 checklist bullets. They overlap with the opportunity classes here; use the following checks rather than creating a second prospect list. The reported 202,000 AI mentions do not establish which tactic caused them, or any sales impact.
+
+1. **Check a link you already earned first.** Confirm the live publisher page still contains the original anchor. Follow the exact target and note the final URL and status. Separate `removed_at_source`, `broken_owned_target`, `irrelevant_redirect`, and `unlinked_mention`. If an equivalent owned page exists, draft a relevant redirect; otherwise restore only if the page still serves a reader need. A real publisher-side correction is a separate draft. Do not blanket-redirect to the homepage or treat a one-off block or timeout as a dead page.
+2. **Check the reader's job before proposing a replacement.** For a defunct third-party tool, verify a dated first-party shutdown or migration and inspect the old purpose. An acquisition or stale date alone is not proof the resource failed. For resource pages, listicles, or competitor link intersections, inspect why the editor linked. Offer an existing page, tool, statistic or demo only if it meets that need. Skip cases that depend on a commercial relationship or an exchange.
+3. **Prove and count the outcome.** After a separately approved fix, read the publisher page and verify its anchor, rendered link and final destination. Count a repaired previously earned link as `recovered`; count a first link from a formerly unlinked mention as `new_editorial` and retain `unlinked_mention` as its origin. Keep distinct referring pages and domains, unanswered drafts, live links, referrals, and provider metrics separate. A Hub mention is not a link receipt. Do not auto-send, enroll in reciprocal networks, or turn the suggested weekly check into an unapproved schedule.
+
 ### 4. Build a source-led statistics/research asset when justified
 
 Route production to `workflows/content-production.md`. Require:
