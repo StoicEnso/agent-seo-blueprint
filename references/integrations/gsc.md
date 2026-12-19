@@ -57,7 +57,7 @@ Official report: `https://search.google.com/search-console/performance/search-an
 
 ### Evidence limits
 
-- The report currently contains **impressions only** for AI Overviews and AI Mode. Do not invent AI clicks, queries, position, CTR, leads, or revenue.
+- Capture reported AI clicks, impressions and CTR when exposed. Read Insights query groups and share bands separately from performance data, and check verified platform properties/property groups only when in scope. Use the UI or approved export; ordinary Search Analytics does not document a dedicated API route for these views. Do not invent exact AI queries, position, leads, or revenue.
 - Do not divide ordinary Search clicks by Generative AI impressions and label the result `AI CTR`.
 - Do not claim the report measures ChatGPT, Claude, Perplexity, Grok, or Google Discover. Discover has a separate report.
 - Do not claim separate AI Overview versus AI Mode performance unless the live report exposes a documented feature filter.
@@ -91,4 +91,4 @@ Produce this (API or browser) so it feeds `scripts/report.py monitoring` and the
 ```
 For `scripts/report.py monitoring`, map `metrics` → its `metrics` block and the top `rows` → its `keywords` list (`{keyword, position, change}` after diffing against the previous snapshot).
 
-For the Generative AI report, use the separate snapshot contract in `references/playbooks/maintenance/google-generative-ai-visibility.md`; do not force impression-only data into the ordinary query/rank schema.
+For the Generative AI report, use the separate snapshot contract in `references/playbooks/maintenance/google-generative-ai-visibility.md`; do not force AI report data into the ordinary query/rank schema.
