@@ -42,6 +42,10 @@ A third-party `DA` or `DR` score is a vendor metric at domain level. It does not
 4. **Verify the live page without signing in.** Record the final URL and HTTP status, canonical, `robots` meta and `X-Robots-Tag`, and the actual visible anchor's destination `href`, `rel` tokens and redirect target. Check `robots.txt` and the published site's `/sitemap-pages.xml` where applicable. If there is no qualifying `rel` token, record that literal observation, not ranking credit. A preview, login-only page, redirect to an editor, or missing link is not a verified public placement.
 5. **Keep outcomes separate.** Put the receipt and dated observations in the hosted-publishing worksheet. Record public availability, crawl eligibility, observed indexation, link survival, referral visits and qualified outcomes separately. Review in the existing cadence; no new timer. A search result is a dated observation, and no search result does not prove exclusion. Do not send indexing requests, pay an indexer or expand the pilot based on the source post. Unavailable outcomes stay unknown.
 
+## Launch Llama high-DR platform list (19 December 2026)
+
+[Tom Otto's post](https://x.com/launch_llama/status/2134408724286750930) calls a "VERY simple SEO trick that almost nobody uses" and lists 22 domains with DR values (chromewebstore.google.com 99 down to indepage/indiepa.ge 67). The [source review](../../../audit-log/2026-12-19-launch-llama-high-dr-platforms.md) records what the list actually contains: link-in-bio pages, portfolios, directories, hosted blogs, a storefront and a few non-general pages. No method, example page, link HTML, index data or ranking outcome is supplied. Treat the list as discovery leads only; screen each destination live under this playbook and [directory submissions](directory-submissions.md), keep claimed DR unverified, and require explicit approval for any account, page or post. No blanket "high DR" shortcut is endorsed.
+
 ## Decision: can this be used for every site?
 
 **No blanket rollout.** Screen every site separately. A site is eligible only when all of these are true:
