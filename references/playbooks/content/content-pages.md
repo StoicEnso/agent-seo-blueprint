@@ -46,4 +46,6 @@ tools: [serp, ahrefs]
 - Assuming the format is fixed — these SERPs flip between blog posts and content pages; re-check.
 - Building a thin page; content pages must be genuinely content-rich.
 
+**Source case (19 December 2026).** jam's [Hedra AEO case](https://x.com/spreadjam/status/2134406261747929591) maps the same page families into a buyer-led library: use-case pages (`hedra.com/uses/...`), alternatives pages (`hedra.com/alternatives/...`) and model pages. The figures are agency self-reported and the cited pages returned HTTP 410 on 20 December 2026; see the [source audit](../../../audit-log/2026-12-19-jam-hedra-aeo.md). Use as an example of page-family coverage, not as a page quota or a promised uplift.
+
 **Related.** [[content-types-overview]], [[content-fundamentals]], [[landing-pages]], [[on-page-optimization]], [[content-what-not-to-do]] · course refs 03-11 (concept), 03-12 (comparison), 03-13 (success stories), 03-14 (niche hubs), 03-15 (examples), 03-16 (integrations).
