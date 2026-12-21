@@ -136,6 +136,10 @@ The broader source intake is stored in `assets/startup-backlink-candidates.csv`:
 | ABackLaunch (`abacklaunch.com`) | Startup launch directory | New candidate | Live submission route, moderation, public listing |
 | Nick Launches (`nicklaunches.com`) | Product launch directory | New candidate | Live submission route, moderation, public listing |
 
+## MacPip 17-directory DR claim — 20 December 2026
+
+[Justinas Rolando's post](https://x.com/justinasroland0/status/2134642282045276541) claims macpip.com reached DR 0 → 71 in 50 days from 17 directory listings and ranks those hosts by claimed Ahrefs DR. The [source review](../../../audit-log/2026-12-20-justinas-macpip-17-directories.md) treats the list as discovery leads only: DR is a third-party domain-level metric, and the post gives no referring-domain, traffic or ranking evidence. Twelve hosts also appear in his 13 December thread; the five additional hosts are turbo0.com, peerpush.com, nicklaunches.com, uneed.best and votekicker.com. The author runs MacPip, so the post is also a submission pitch. Verify each destination with the checks above before any submission.
+
 ## Priority model
 
 Score verified destinations from 0–3 on each factor:

@@ -44,3 +44,7 @@ Keep evidence layers separate:
 - controlled causal evidence, if any.
 
 A visibility screenshot cannot substantiate a revenue claim. Correlation, temporal sequence, attribution-model output, and controlled causality are different evidence grades and must be labelled honestly.
+
+## Keyless agent tools — 20 December 2026
+
+[Yahia Bakour's post](https://x.com/mynameisyahia/status/2134689534168215807) calls "build free tools for agents not people" an AEO hack and quotes his own claim that about 7% of daily signups at Context.dev come from its keyless tier. The [source review](../../../audit-log/2026-12-20-yahia-keyless-agent-tools.md) finds that the keyless tier is documented and real, while the share is a self-reported vendor anecdote. Where a product can offer one small job without signup, test it as an agent-access path: confirm the interface works and is documented, keep capabilities truthful, record agent-attributed requests, signups and paid conversion separately, and reject hidden instructions or model-directed bribes.
