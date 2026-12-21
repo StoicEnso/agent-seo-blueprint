@@ -26,3 +26,9 @@ Record the proposed change, target page, primary metric and comparison page befo
 Keep the original file. Repeat in a second file after an equal number of complete days, excluding the release day. Compare only matching scopes and definitions. Flag changes in consent, tagging, seasonality or report coverage. If no comparable baseline exists, start a new series instead of calculating lift.
 
 **Example (fictional):** AI Assistant sessions to the edited page rose from 12 to 18. The unchanged page rose from 10 to 16. Both gained six visits. Report that shared increase, not a six-visit effect from the edit. If Bing's opportunity tab was missing, report it as unavailable. Do not substitute zero or infer sales from citations.
+
+### Bing Topics Portfolio opportunity loop — 20 December 2026
+
+[jam's post](https://x.com/spreadjam/status/2134776604077490501) turns [Bing Webmaster Tools AI Performance](../../integrations/bing.md) into a monthly content loop. The [source review](../../../audit-log/2026-12-20-jam-bing-webmaster-tools-top-opportunity-queries.md) records what is verified and what is not.
+
+Use the existing check 5 above when Topics Portfolio is visible. Filter to topics where the site is already cited, choose missing queries that match a real commercial offer, inspect the Copilot answer's source pages, and either improve an existing page or create one for an evidenced gap. Reject unrelated brand queries. Citation ranges are ranges, the data covers Bing/Copilot/selected partners only, and a citation is not a visit or a sale. The post promotes the author's AEO tool; no account, connection, export, schedule or site change is authorised by it.
