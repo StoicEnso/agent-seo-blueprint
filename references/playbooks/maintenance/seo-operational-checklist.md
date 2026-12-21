@@ -61,7 +61,7 @@ Sample representative URLs from every important template. Use GSC/indexing repor
 | MON-01 | Monitor pages losing traffic or rankings | Compare periods in GSC/GA4, segment by query/page/device/country, annotate updates/releases, and diagnose before changing content. | `monitoring.md` |
 | SERP-02 | Validate schema | Current Rich Results Test/schema validation passes where applicable; warnings are interpreted, and no rich-result appearance is promised. | `site-audit.md` |
 | CON-07 | Create feature/use-case pages where demand exists | Each page has distinct audience/problem/intent, real product truth, proof, and a conversion path; avoid doorway pages. | `content-production.md` |
-| FRESH-01 | Maintain truthful `dateModified` | Update only when the visible main content changes materially; retain update notes/evidence where useful. | `content-production.md` / `monitoring.md` |
+| FRESH-01 | Maintain truthful `dateModified` | Update only when the visible main content changes materially; show a prominent visible "Last updated" date and keep it equal to structured `dateModified`; retain update notes/evidence where useful. | `content-production.md` / `monitoring.md` |
 | MON-02 | Improve page-two opportunities | Use GSC query/page evidence (roughly positions 11–20), inspect intent and competitors, then improve substance/internal links rather than blindly refreshing. | `monitoring.md` → content/authority |
 | IDX-04 | Submit and monitor sitemaps | Submit valid canonical-only sitemaps to GSC and Bing Webmaster Tools when properties exist; monitor processing/errors. | `site-audit.md` / maintenance |
 | IDX-05 | Audit robots.txt and noindex | Important URLs are not unintentionally blocked; blocked/noindexed pages match an explicit policy. | `site-audit.md` |

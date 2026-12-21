@@ -38,3 +38,14 @@ tools: [gsc, ga4]
 - Relying solely on organic Google traffic with no backup channel.
 
 **Related.** [[keyword-intent-evolution]], [[staying-ahead-with-backlinks]], [[measuring-seo-results]], [[seo-philosophy]]. Course refs: 05-01 (intro to maintenance / patience & settling), 05-02 (keyword volatility & Google updates).
+
+## Pre-announced January 2027 core update and article date updates — 21 December 2026
+
+The [Google Search Status Dashboard incident](https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp) pre-announced the January 2027 core update on 16 December 2026 (ranking incident began 10:00 PST; notice posted 14:51 PST). The notice says the update "focuses on improving how our systems evaluate content, including freshness, especially when people ask longer, more complex questions", applies to all locations and languages where Google Search is available, and is scheduled to be released in January 2027. [The source review](../../../audit-log/2026-12-20-dylan-oliva-google-january-2027-core-update-dates.md) maps Dylan Oliva's post to these rules.
+
+For a page that shows a date:
+
+- Change the visible date only after a meaningful revision of the main content. A date-only edit does not qualify ([FRESH-01](seo-operational-checklist.md)).
+- Label the visible date "Last updated" (or "Published") and feature it prominently.
+- Keep the visible date and `dateModified` in Article/BlogPosting structured data consistent, and do not use a future date.
+- Google does not set a fixed refresh interval. "Update every three months" is the author's advice, not a Google rule; choose refreshes from page evidence (see [[content-opportunity-audit-and-measurement]] and [[measuring-seo-results]]).
