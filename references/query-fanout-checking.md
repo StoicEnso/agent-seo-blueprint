@@ -27,6 +27,12 @@ Accepted evidence methods for actual query text:
 
 For an observed query save the verbatim text, its evidence method, and an evidence locator to the relevant screenshot/export/response field. A source title, result URL, answer heading, URL parameter of unclear meaning, progress message, or model's retrospective explanation is not query evidence. Asking a model what it would search produces hypotheses, not observations.
 
+### Browser network-response lead (not an accepted method)
+
+A 20 December 2026 Empresa 1P lesson showed a manual check in the ChatGPT web app: copy the session ID from the URL, open the browser developer tools Network panel, reload, open the conversation response and search it for `queries`. The response displayed query strings and result URLs for that session.
+
+That is a provider-internal response, not the visible UI, a documented API or an approved export. Do not record it as `visible_query_ui`, `official_api_query_metadata` or `approved_export`. If an owner authorises a bounded manual trial, record the date, provider, surface, locale, account state, exact prompt, response locator, the literal field text and the URLs. Do not automate collection, do not treat the fields as stable, and do not present the list as a complete query log.
+
 If only citations are visible, record `citation_only`. If a completed run exposes neither query text nor usable citation evidence, record `not_exposed`. Use `no_search_observed` only with explicit evidence that this run did not call search, not merely an empty source list. Use `blocked` with the actual failure and `untested` for unrun cases. Unknown is not zero; never fabricate rows to fill a provider panel.
 
 ## 3. Capture a bounded ledger
