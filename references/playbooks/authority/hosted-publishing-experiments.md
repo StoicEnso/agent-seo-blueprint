@@ -186,3 +186,7 @@ A design software company has original before/after research and a public method
 - Declaring success from one indexed URL without referral or business evidence.
 
 **Related.** [[directory-submissions]] (destination verification), [[press-release-distribution]] (hosted distribution and link qualification), [[editorial-link-intent-and-assets]] (reader-first reasons to link), [[linkbuilding-what-not-to-do]] (scaled manipulation guardrails), [[measuring-seo-results]] (outcome separation). Official API: `https://telegra.ph/api`. Google spam policy: `https://developers.google.com/search/docs/essentials/spam-policies`.
+
+### Reused high-DR platform list — 20 December 2026
+
+[Sami | SEO AI's post](https://x.com/samigrows/status/2134638946428829926) repeats eight entries from Tom Otto's 19 December list with the same DR values and no new evidence. The [source review](../../../audit-log/2026-12-20-sami-copied-high-dr-platform-list.md) treats it as the same unverified list. The post also quotes the author's own paid backlink offer; do not contact, buy or accept it, as buying links for ranking is link spam under Google's policy. No account, page or link was created.

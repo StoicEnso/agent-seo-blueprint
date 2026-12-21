@@ -31,3 +31,7 @@ tools: [serp, ahrefs]
 - Two landing pages chasing the same keyword (cannibalization → both bounce around and drop).
 
 **Related.** [[content-fundamentals]], [[content-types-overview]], [[on-page-optimization]], [[content-what-not-to-do]] · course ref 03-18. Intent classification builds on research user-intent (02-05).
+
+## Quiz funnels: conversion notes — 20 December 2026
+
+[Carl Weische's post](https://x.com/CarlWeische/status/2134725280727969996) and its two images outline a quiz-funnel build and claim "2-3% CVR on ice cold traffic". The [source review](../../../audit-log/2026-12-20-carl-weische-quiz-funnels.md) treats that as a conversion hypothesis, not SEO or AEO evidence: no data is shown and the target is cold traffic, not confirmed transactional intent. The reusable point is matching the page message to the visitor's answers (pain, desired state, cause, a trust screen, a diagnosis, a dated plan) and keeping the offer aligned with the diagnosis. Do not present generated copy as a real diagnosis, invent proof or urgency, or collect health answers without consent. No quiz, page or workflow was created.
