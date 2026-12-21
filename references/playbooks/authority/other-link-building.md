@@ -47,3 +47,7 @@ Do not cite directory DR screenshots as proof of value; verify relevance, public
 **Related.** [[link-stealing]] (broken-link & skyscraper are variants), [[manual-outreach]] (podcast missing-link asks), [[directory-submissions]], [[linkbuilding-what-not-to-do]] (ABC boosting / swap-overuse risk), [[understanding-authority]]. Course ref: 04-13.
 
 For packaged backlink bots or agent kits, use [[backlink-automation-offers]] and keep their claims unverified.
+
+## Organic client acquisition playbook — 20 December 2026
+
+[Natia Kurdadze's post](https://x.com/seonatia/status/2134670805326045412) and its four-image carousel list six tactics: AI-written articles (CopyRank AI), Product Hunt alternatives, AnswerThePublic question clusters, competitor content gaps (Viral SEO), profiles on 17 high-DA sites, and expired-domain 301 redirects. The [source review](../../../audit-log/2026-12-20-seonatia-organic-client-acquisition-playbook.md) treats all six as unverified candidates, not results. CopyRank AI and Viral SEO are the author's own tools. DA is a third-party domain metric; verify each profile destination with the directory gate and never create empty profiles. Buying an expired domain for a ranking 301 is expired-domain abuse — do not buy or redirect one.
