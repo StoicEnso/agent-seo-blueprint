@@ -37,9 +37,19 @@ Each completed run needs a dated evidence locator. An `observed` run needs at le
 
 Run `python3 scripts/query_fanout_check.py <ledger.json>`. Fix rejected records before planning from them. Keep source artifacts in the private project; publish only the empty template and synthetic tests. The validator makes no network calls, spends no credits, writes no site files, and cannot certify source authenticity.
 
+### OpenAI Responses API: use only exposed search queries
+
+[Jam’s query fan-out example](https://x.com/spreadjam/status/2135202414160388280) suggests a 20-question panel. Keep the smaller pilot above unless a larger sample is justified. Use an existing *permitted* response export first. A new Responses API run with `web_search` may incur tool charges; get scope and cost approval before running it. Log this as the Responses API surface, not the ChatGPT app.
+
+1. In the saved response, inspect `output[]` items whose `type` is `web_search_call`. Only a completed call with `action.type` set to `search` and explicit query text supplies query evidence. In the [official web search guide](https://developers.openai.com/api/docs/guides/tools-web-search), query text is not always returned. The [official Python SDK schema](https://github.com/openai/openai-python/blob/main/src/openai/types/responses/response_function_web_search.py) lists `action.queries` (list) and `action.query` (single string). Keep non-empty strings verbatim. If both fields repeat the same text, count it only once for that call.
+2. Record each exposed string with `official_api_query_metadata`, the call ID in the private source record, and a field locator such as `research/example-response.json#/output/0/action/queries/0`. Treat `open_page` and `find_in_page` as separate actions, not web search queries. A tool call without query text is evidence of a call, not evidence that zero queries ran. Apply `citation_only` or `not_exposed` as appropriate when no query strings are exposed.
+3. Keep answer `url_citation` annotations, tool-reported source URLs (`web_search_call.action.sources`, where included), and separately researched search results distinct. Tool sources are not necessarily cited or an ordered search results page. Do not assign a URL to a specific query without an explicit mapping. Save only redacted, approved evidence in the private project; do not commit real response exports to the skill repo.
+
 ## 4. Map evidence to buyer needs and pages
 
 Group observed queries by genuine intent while retaining observation/query IDs and verbatim strings. Deduplicate planning ideas, not source evidence. Build a coverage table with: intent cluster; observation IDs; observed queries or explicitly inferred candidate; existing URL/section; cited URLs; source/page role; gap; business relevance; first-party proof required; independent demand evidence; decision (`keep`, `update`, `new_brief`, `retest`, `reject`); draft brief locator.
+
+For each theme, count **distinct versioned buyer questions**, not raw search strings, tool calls, or retries. Report both the number of comparable completed questions and how many exposed query text. For example (synthetic): of 10 completed questions, 7 exposed query text and 4 exposed a pricing query. Report 4 of 7 with visible queries, with visibility coverage of 7 of 10. The other 3 are unknown for the pricing theme. Keep repeat-run counts separately and use the same sampling rule when comparing panels.
 
 Inspect the existing page and site architecture first. A useful section update is preferable to another page for the same intent. If query data is unavailable, continue normal buyer-question/citation research but label that basis. Never pretend a citation-derived content gap is an observed fan-out gap.
 
