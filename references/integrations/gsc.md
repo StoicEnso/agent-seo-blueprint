@@ -69,6 +69,10 @@ Audit `Settings → Search generative AI` (direct: `https://search.google.com/se
 
 For an approved [Search Analytics read](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms), use `"scope": "generativeAi"` with the appropriate type (for example `"type": "web"`). History starts no earlier than 18 May 2026. Query and average position are unavailable. Keep each type separate. This does not expose Insights share bands or change inclusion settings. Check client support before relying on a local helper.
 
+## Reported remote MCP (not a default collection path)
+
+See the [Search Console MCP field note](../field-notes/gsc-mcp-field-note.md) for the community report, a read-only evaluation checklist and SEO review examples. Use the documented API, UI or an authorized export by default.
+
 ## Rate limits / gotchas
 - **Property type matters:** URL-prefix (`https://example.com/`) vs Domain (`sc-domain:example.com`) report differently — match what the user verified.
 - GSC data lags ~2-3 days and the per-query table is **sampled/limited** to ~1,000 rows in the UI (more via API). Average position is an average — a small move can hide big per-query swings.
