@@ -83,6 +83,8 @@ If trust is weak, raise that finding directly. Do not hide it behind a numeric a
 - [ ] Backlinks/mentions come from relevant sources, not obvious link schemes.
 - [ ] Reviews, testimonials, case studies, awards, certifications, or media mentions are visible where relevant.
 
+**Dated evidence note — 23 December 2026.** [The Social & SEO Study](https://x.com/illyism/status/2135582853371248691) (Ilias Ism) reports observational associations from 1.2M Google Top-100 rows, the 2026 Common Crawl link graph, 2,786 homepages and 1,193 YouTube channels: 2–3 live social profiles vs none (about +3 positions, stronger for smaller sites); posting frequency, follower count and subscriber count added little after authority controls; dead 404 profile links were about 10 positions worse; and verified two-way profile links beat one-way footer links while visible links beat `sameAs` stuffing. Treat this as a dated, self-reported lead, not a ranking factor: the study publishes no dataset and the author sells SEO services. Source note: [Ilias Ism: The Social & SEO Study](../../source-notes/2026-12-23-ilias-ism-social-seo-study.md).
+
 ---
 
 ## AI-Assisted Content Quality Tiers
