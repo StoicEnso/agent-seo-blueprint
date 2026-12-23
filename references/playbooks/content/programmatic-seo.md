@@ -95,6 +95,10 @@ Structured, answerable pages can improve extractability for answer engines, but 
 
 Do not repeat vendor traffic, revenue, or citation percentages as guarantees. Treat them as case-study leads to verify independently.
 
+### Reported AI-search location-page claim — 23 December 2026
+
+A [23 December 2026 post](https://x.com/searchforryan/status/2135659596396011969) reported two unnamed location-page sites built on `state/city/neighborhood` URLs, 500+ pages each and a 48-hour refresh loop, with 1,400+ "queries" and 10 leads from ChatGPT. Two "AI prompts" dashboard screenshots show 1,645 prompts and 554 pages in total; they name no site, tool or date range. Treat the figures as a self-reported lead. An LLM-generated fan-out list is a content-planning hypothesis, not an observed query (see [query fan-out checking](../../query-fanout-checking.md)); the demand, unique-data, cohort and owner gates above still apply.
+
 ## Worked lessons
 
 - **TattoosAI:** first-party/user-generated visual data can sustain many category leaves when taxonomy and page-depth thresholds are real.
