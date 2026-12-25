@@ -36,6 +36,7 @@ For research, ongoing SEO, backlinks, content and AI visibility, open [Choose on
 | Produce a complete SEO master plan from live data, with an optional exhaustive adversarial pass | `workflows/full-master-plan.md` |
 | Extend an existing plan into a gated BOFU→MOFU→TOFU rollout | `workflows/full-funnel-rollout.md` |
 | Find/validate a niche, do keyword research, plan a sitemap, find competitor gaps | `workflows/research-and-ideation.md` |
+| Study a competitor's product, feature, content formats or funnel with an AI-agent teardown | Load `references/ai-agent-teardown.md`, then run `workflows/research-and-ideation.md`; use public or paying-customer evidence only, label findings, and keep copy/outreach approval-gated |
 | Analyze a creator/competitor growth tactic without copying the surface feature | Load `references/playbooks/foundations/mechanic-first-growth-experiments.md`, then route the bounded test to the owning workflow |
 | Screen a repeated avoided chore as one approval-gated product/search wedge | Load `references/playbooks/foundations/mechanic-first-growth-experiments.md`, copy `assets/tiny-loop-opportunity-map.csv`, then run `workflows/research-and-ideation.md` |
 | Run a no-new-spend YouTube pilot for buyer questions, answer visibility, or editorial links | Use `workflows/content-production.md` with `references/playbooks/content/youtube-aeo-and-editorial-links.md`; use `workflows/geo-audit.md` for citation evidence and `workflows/authority-and-links.md` for independently earned links. No upload or outreach without exact approval. |
