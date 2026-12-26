@@ -52,6 +52,8 @@ For a sharp impression drop or apparent zero, start with [Search impression drop
 
 ## Daily, weekly and release checks
 
+**Material impression spike or vendor case study:** Use the [impression-spike evidence check](../references/field-notes/gsc-impression-spike-attribution.md) in the existing review. Verify scope and data finality, compare matched dates and slices, and keep impressions, clicks and outcomes separate. Timing alone does not establish a backlink effect. No new schedule or live write.
+
 Add the [tactical review](../references/tactical-audit-checklist.md#ongoing-or-release-review-use-the-cadence-already-approved) to an existing approved review or use it on demand. Check changed evidence before selecting one new draft. Use the same buyer question and GSC windows where comparable.
 
 Use this as a manual review loop. Reuse existing approved collection; this section does not add or change a schedule. Use one project board or existing ledger, with stable issue IDs and links to evidence.
