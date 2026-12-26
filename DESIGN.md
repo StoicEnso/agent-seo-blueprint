@@ -99,8 +99,7 @@ while keeping the paid source material private and the distilled methodology sha
 │   ├── startup-backlink-candidates.csv # directory leads + one hosted-publishing intake
 │   ├── hosted-publishing-experiment.csv # site fit → exact approval → rendered-link/index/outcome evidence
 │   ├── topic-architecture-map.csv  internal-link-ledger.csv
-│   ├── press-release-distribution-registry.csv # creator claims vs destination-owned evidence
-│   └── tiny-loop-opportunity-map.csv # consent, approval, closure, demand, and experiment gate
+│   └── press-release-distribution-registry.csv # creator claims vs destination-owned evidence
 └── _source/                        # GITIGNORED: transcripts + link to iCloud archive (private authority)
     └── .gitignore                  # ignores everything here
 ```

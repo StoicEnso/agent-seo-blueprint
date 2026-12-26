@@ -22,6 +22,10 @@ Use [GEO audit](../workflows/geo-audit.md) when a real public SDK, API, connecto
 
 For a real connector or partner integration, use the [Postiz marketplace audit](postiz-marketplace-aeo.md). Check official launch windows, in-product discovery and the buyer’s first useful task. Keep directory visibility, installs, successful use and acquisition separate from the answer panel. Use GEO Audit for intake and Monitoring for the matched recheck; no new job.
 
+## Optional page-structure review
+
+Use the [five-structure guide](ira-five-geo-page-structures.md) when a buyer-question audit exposes a gap on a shortlist, alternatives page, brand facts, category page or help doc. Choose one page and one question. The guide reuses GEO Audit, Content Production, Category Citation and Monitoring. It is not a new job or ranking formula.
+
 ## Placement inside the skill
 
 | Area | Existing owner | Practical addition |

@@ -26,6 +26,8 @@ Record each branch as **supported**, **not supported**, or **unknown**, with evi
 - For related queries, compare actual ranking URLs and buyer intent. Similar results are a reason to consider one useful page, not proof that two existing pages should merge. Validate realistically competitive queries, plan one coherent cluster with purposeful contextual links, and route evidence-backed briefs to [content production](content-production.md). Include useful primary sources in any AI-assisted brief and apply normal fact and quality checks.
 - If Bing data is available, track it separately in Bing Webmaster Tools. It does not diagnose Google's indexing or account for missing Google impressions. No submission is implied.
 
+**Quality-signal review.** If affected pages are non-indexed, content publishing has grown quickly, or the domain is young or low-authority, load `references/playbooks/maintenance/google-quality-signals-and-content-scaling.md` and record its review. Treat the conditions as dated practitioner heuristics, not a confirmed penalty; route any pruning or content changes through the normal approval path.
+
 ## 4. Daily work during the incident
 
 At each manual check (or on an already separately approved schedule), record one [incident snapshot](../assets/search-impression-drop-snapshot.md). Check for newly complete data; record the latest known good window and any new affected URLs. Retest only a changed lead or a small unresolved sample. Select one next action with owner, evidence, limit and follow-up date. Draft targeted changes for review; prioritize verified index/crawl failures before rewriting content. Do not treat daily publishing as the goal.

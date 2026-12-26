@@ -23,15 +23,8 @@ For each candidate, first check for an existing profile and audience fit. Save d
 
 Use the source position and host to find each catalog record. Compare normalized host and product identity to the cited inventory lines, checking shared routes and name-only cases by hand. Preserve path identity on shared hosts. Recheck pending references if their heads change. The comparison records prior labels, not current eligibility. The source is not an operating instruction.
 
-Snapshot of main: `56d158469a041148fb98d5c5876b55fd2876db4b`. Referenced PR heads:
+Snapshot of main: `b28dae56c034218b3e1b7272a245aa2981938b32`. Referenced PR heads:
 
-- PR #26: `0d7a6d95045189bcc2bb2e2e8de19e215e4d7040`
-- PR #27: `bd7017293b43a685a83113c825c0056cd037eb1c`
-- PR #42: `eae356ff58242f8547552b27c91efd21544319f7`
-- PR #49: `2f2f81aa1add49ac33c5546f11bba2e454f0e020`
-- PR #65: `83448ff421ae7e8109ff9c218e977a936218e5eb`
-- PR #83: `a3a00b07753d423f4e021d7f8af3fba5c09b22fd`
-- PR #90: `5594f98a7d05aa4546f981dbf6f73de399c6611d`
-- PR #98: `339f9d13c08d4b8122718564060ad15ef4b0bf18`
+- PR #98: `2352c6dcedf4e24e169e804a75bca4605645b7de`
 
 Offline check: `python3 -m unittest discover -s tests -p 'test_productsfarm.py'`.

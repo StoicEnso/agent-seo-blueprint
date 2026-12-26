@@ -1,0 +1,51 @@
+source_row,source_entry_url,disposition,surface_type,first_party_evidence_url,evidence_observed_at,reason
+1,http://tools.launchllama.co,hold,launch_platform,https://tools.launchllama.co/submit,2026-12-07,Existing Void/Dotstore lead; the operator's own public form notes require sign-in and either a site badge or five upvotes and a review. Do not duplicate or use it as an open form.
+2,http://crunchbase.com,reuse,company_profile,,,Startup backlink candidate register (Crunchbase). Genuine company identity only.
+3,http://mcpshelf.co,research,mcp_marketplace,https://mcpshelf.co/submit,2026-12-07,"Public suggestion form says free, with automatic screening and possible publication. Only for a real MCP server. Do not install the vendor's connector or send a test suggestion."
+4,http://stackshare.io,reuse,developer_profile,,,Startup backlink candidate register (StackShare); genuine stack or developer content only.
+5,http://launchmcp.co,hold,mcp_marketplace,https://launchmcp.co/pricing,2026-12-07,Owner pricing FAQ says the free Community tier needs three upvotes before publication and calls the badge optional; the pricing table says upvotes plus badge. Hold on the vote gate and conflicting badge terms. Do not install the submission connector.
+6,http://nicklaunches.com,reuse,launch_platform,,,Startup backlink candidate register and directory guide (Nick Launches).
+7,http://g2.com,reuse,software_review,,,Startup backlink candidate register (G2). No manufactured reviews.
+8,http://f6s.com,reuse,company_profile,,,Void/Dotstore intake (F6S); Full main and Public #65 at review time. Genuine company profile only.
+9,http://whatlaunched.today,reuse,launch_platform,,,RankInPublic and Void/Dotstore intakes; check existing records before profiling.
+10,http://alternativeto.net,reuse,software_discovery,,,Startup backlink candidate register (AlternativeTo).
+11,http://producthunt.com,reuse,launch_platform,,,"Startup backlink candidate register and Product Hunt section. Launch route, not a backlink guarantee."
+12,http://capterra.com,reuse,software_review,,,"Startup backlink candidate register (Capterra); check common vendor intake for sibling brands, do not assume three submissions or three links."
+13,http://topsaas.space,research,launch_platform,https://www.topsaas.space/submit,2026-12-07,"Owner documents a free SaaS/AI listing and a $9 paid option. Pricing says free links are nofollow. Public page is explanatory; form, account and current launch conditions are not verified. Skip paid followed links."
+14,http://trustradius.com,reuse,software_review,,,Startup backlink candidate register (TrustRadius). No manufactured reviews.
+15,http://getapp.com,reuse,software_review,,,GetApp appears in the Full launch94 supplement. Check the actual vendor route and existing Capterra intake before any write.
+16,http://goodfirms.co,reuse,software_review,,,Startup backlink candidate register (GoodFirms); Full LaunchRepo source resolves an account subdomain. Verify the correct listing route before use.
+17,http://softwaresuggest.com,reuse,software_review,,,Full LaunchRepo and Void/Dotstore intakes; Public #65 includes the source row. No review incentives.
+18,http://aidirectori.es,research,ai_directory,https://www.aidirectori.es/submit-ai-tool,2026-12-07,Distinct from the previously recorded paid distribution service: an operator-owned page documents a free listing in its own AI catalog. AI fit only. Do not submit a URL to test auto-fill or trigger publication.
+19,http://saashub.com,reuse,software_discovery,,,Startup backlink candidate register (SaaSHub).
+20,http://softwareadvice.com,defer,software_review,,,Check for shared vendor intake with Capterra and GetApp first; no separate route or incremental listing verified here.
+21,http://selecthub.com,defer,software_review,,,"Product category, eligibility, and current vendor route not established. Do not infer free self-serve posting."
+22,http://saasworthy.com,reuse,software_discovery,,,Void/Dotstore intake; Full main and Public #65 at review time.
+23,http://startupstash.com,reuse,startup_resources,,,Startup backlink candidate register (Startup Stash).
+24,http://startupslab.site,reuse,launch_platform,,,RankInPublic historical source record; recheck current route and status before qualifying.
+25,http://wellfound.com,reuse,company_profile,,,Startup backlink candidate register (Wellfound). Use only for a genuine employer/company purpose.
+26,http://brownbook.net,reuse,local_directory,,,"RankInPublic and Void/Dotstore evidence; generic/local business scope, not a default SaaS pick."
+27,http://peerlist.io,reuse,developer_profile,,,Startup backlink candidate register (Peerlist); genuine portfolio or launch only.
+28,http://dev.to,separate,community,,,Editorial/developer contribution only. The Full Seonatia and Void/Dotstore reviews already separate this from directory submission.
+29,http://hashnode.com,separate,hosted_content,,,Genuine technical publication only; not a new directory route.
+30,http://github.com,separate,developer_hosting,,,Genuine repositories or documented registry contributions only. A github.com root does not identify a submission route or authorize a PR to a third party.
+31,http://gravatar.com,separate,identity_profile,,,Genuine public identity profile only; not an editorial reference or SaaS directory.
+32,http://randomsaas.com,research,software_discovery,https://randomsaas.com/submit,2026-12-07,Route redirects to sign-in. Operator pricing describes free review without a followed link and sells followed links on Premium. Not an open-form queue item; skip the paid tier.
+33,http://rapidapi.com,separate,api_marketplace,,,Existing API/agent-surface guidance in Full and Public #50. Requires a real API and compatible marketplace terms.
+34,http://microlaunch.net,reuse,launch_platform,,,Startup backlink candidate register (Microlaunch).
+35,http://betterlaunch.co,reuse,launch_platform,,,Existing directory playbook (BetterLaunch). Recheck current terms and destination before use.
+36,http://stackboo.com,research,launch_platform,https://stackboo.com/submit,2026-12-07,Route redirects to sign-in. Owner pricing describes free listing with no badge and optional paid placements. Treat the owner's link claim as unverified. Not an open-form queue item.
+37,http://peerpush.com,reuse,launch_platform,,,Full LaunchRepo and Void/Dotstore intakes; Public #65 includes the source row.
+38,http://twelve.tools,reuse,software_discovery,,,Acadictive route review (Full main and Public #83); keep the existing row.
+39,http://theresanaiforthat.com,reuse,ai_directory,,,Full LaunchRepo and Void/Dotstore intakes; Public #65 includes the source row.
+40,http://linkcentre.com,reuse,general_directory,,,Acadictive and prior catalog reviews. Preserve the existing disposition; don't import again from social proof.
+41,http://dropyoururl.app,hold,launch_platform,https://dropyoururl.app/pricing,2026-12-07,Operator terms say a free box stays while the site's badge remains. Paid options do not belong in the free queue. No badge install or ownership check.
+42,http://futuretools.io,reuse,ai_directory,,,"Full LaunchRepo, RankInPublic and Void/Dotstore intakes; Public #49/#65 cover the source. Keep editorial eligibility checks."
+43,http://listbulb.com,reuse,general_directory,,,Void/Dotstore lead; Full main and Public #65 at review time.
+44,http://topai.tools,reuse,ai_directory,,,Startup backlink candidate register (TopAI.tools).
+45,http://gitlab.com,separate,developer_hosting,,,"Only real code, docs or project work; no empty project for a link."
+46,http://capylaunch.com,hold,launch_platform,https://capylaunch.com/submit,2026-12-07,Main flow describes a badge and community upvotes; FAQ mentions an alternative without the badge but does not establish a clean route. Keep out of the free queue pending first-party clarification.
+47,http://huggingface.co,separate,model_dataset_hosting,,,"Real model, dataset or demo only; no thin profile or model card for a backlink."
+48,http://smollaunch.com,reuse,launch_platform,,,Full candidate register and Void/Dotstore; Public #65 includes the source row.
+49,http://shipnlaunch.com,research,launch_platform,https://www.shipnlaunch.com/submit,2026-12-07,Route redirects to sign-in. The operator FAQ says the $0 launch can use a standard nofollow link without a badge; a followed free link is badge-conditioned. Keep the badge path out of the queue.
+50,http://mcp.so,hold,mcp_marketplace,https://mcp.so/submit,2026-12-07,Inspected form exposed a $39 paid submission option; no current free submission option was verified. Do not infer free access from existing listings.

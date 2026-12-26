@@ -14,6 +14,7 @@ scripts:
   - scripts/prompt_panel.py
   - scripts/social_fetch.py
   - scripts/geo_metrics.py
+  - scripts/buyer_citations.py
   - scripts/rank_social_opportunities.py
   - scripts/approval_queue.py
 outputs:
@@ -95,6 +96,8 @@ Required evidence includes:
 
 Do not run providers in parallel against a shared rate limit. Use modest cadence. A browser path remains read-only. Do not bypass CAPTCHA or access controls.
 
+Once the original row is saved, [challenge the first recommendation](../references/playbooks/maintenance/cross-platform-ai-citation-loop.md#challenge-the-first-recommendation) in that same chat where permitted. Keep this second turn in the separate follow-up file. Use only first answers in Steps 4 and 5 and in matched retests.
+
 ## 4. Parse and verify before scoring
 
 Entity aliases and competitor names must come from product truth, not fuzzy invention. Retain the raw answer. Mark uncertain mentions and sentiment as `unknown` or `needs_review`.
@@ -120,6 +123,14 @@ Report separately:
 - sample size, failures, and 95% Wilson interval for visibility.
 
 The convenience `all_providers` block is not a universal score. Do not compare or trend it unless the exact provider/sample mix is unchanged and clearly disclosed.
+
+### Optional explicit buyer-recommendation check
+
+For sole picks versus ties, options, mentions and citations, load the optional buyer-recommendation check and source-claim assessment in `references/playbooks/maintenance/cross-platform-ai-citation-loop.md`. Copy `assets/buyer-recommendation-panel.json` into the private project, freeze the question/context, and record manually reviewed answers. Run `python3 scripts/recommendation_panel.py <panel.json>` for offline, provider/surface/context-separated arithmetic. Missing or unclear answers are not absences; do not turn three runs per provider into a pooled 0/9 ranking score or a conversion forecast. Existing `geo_metrics.py` metrics retain their original meaning.
+
+### From saved answers to editorial decisions
+
+Use [buyer citation review](../references/playbooks/maintenance/buyer-citation-review.md) to build per-domain, per-URL and question tables from reviewed first answers. Link existing pages, a reproducible comparison and an optional video brief to evidence before drafting. Feed qualified sources into Step 9. Keep project-specific release and communication controls.
 
 ## 6. Collect public social evidence
 
@@ -161,6 +172,7 @@ For each useful opportunity choose one lane:
 
 1. **Observe only** — weak or volatile evidence.
 2. **Owned content** — create or improve a page that directly answers the buyer question.
+   When the response needs a bounded question-led, use-case, alternative, or comparison content pilot with first-party referral/signup review, route the content decision through `references/playbooks/content/evidence-bound-ai-referral-content-pilot.md` and its `assets/ai-referral-content-pilot.csv` template. Inspect existing-page reuse first and preserve separate provider, referral, signup, and paid-outcome lanes.
 3. **Product feedback** — route repeated unmet needs to the product backlog.
 4. **Affiliated community draft** — only where community rules allow it and the speaker can disclose the relationship clearly.
 5. **Editorial outreach draft** — offer checked product facts, methodology, screenshots, or corrections to an independent editor.
@@ -228,6 +240,8 @@ This is a manual review loop. Reuse the existing [Monitoring](monitoring.md) rev
 - **Weekly — review open items and decide whether to retest.** Read completed results by provider and surface. Keep branded accuracy separate from unbranded discovery. Check changed citations and buyer questions, then record no change or propose one well-supported fix during the pilot. Run a matched panel only when it is due under the approved plan or when a material change warrants it within that plan. Log the data window, evidence link, owner, approval state and next check on the existing board.
 - **Monthly and after an approved release — maintain the sources.** Recheck priority pricing, feature, comparison and help pages for stale facts, broken links, rendering and index eligibility. Route URL and release checks to [Technical SEO Maintenance](technical-seo-maintenance.md); route copy to [Content Production](content-production.md) and independent source corrections to [Authority and Links](authority-and-links.md) as drafts only. After a release, verify the exact live change before a matched retest, and report answer observations separately from search, referrals and qualified outcomes.
 
+For the Full edition, use the existing [Recurring Work Delivery](recurring-work-delivery.md) handoff when applicable; keep the same project board and link to the answer evidence rather than copying it.
+
 ## Stop conditions
 
 Stop and mark the lane blocked when:
@@ -247,3 +261,30 @@ Stop and mark the lane blocked when:
 For the bounded AEO pilot, close with the eight-question panel, linked evidence for collected slots, explicit blocked/unknown slots, and one approved next check or a no-change reason. Social collection is not required for the pilot. For the full loop, use the closeout below.
 
 The workspace contains validated product truth, a versioned ten-question panel, raw provider-specific answer runs, deterministic separated metrics, raw public social captures, a ranked research-only opportunity file, and an approval queue with no externally executed action. Findings state sample sizes and limitations. Every proposed page or draft maps to a real observed gap and preserves human approval.
+
+## Product-led AEO gap-to-action extension
+
+For a HubSpot-style strategy or a site-specific full evaluation pack, load
+`references/hubspot-aeo-gap-to-action.md`. It maps all 12 source points into these
+existing workflows and supplies `assets/aeo-gap-action-map.csv` and
+`assets/aeo-site-evaluation-brief.md`. Reuse current evidence, panels, tickets, and
+source custody; source results are self-reports, not promised uplifts. Research and
+drafts do not authorize external writes, spend, publication, schedules, or deployment.
+
+For Runpod-style claims, use the **Runpod acquisition evidence extension** in the
+same guide and the draft-only `assets/aeo-acquisition-review.json`. Check complete
+body delivery, our own referral denominator, matched prompt cohorts, mature paid
+account definitions and total cost scope. Reuse current evidence; no new monitor,
+provider purchase, production write or schedule is authorized by this review.
+## Optional Tibo path
+
+Use this path only when the user asks for Tibo's coordinated growth loop. The normal workflows remain the default. Read `references/tibo-growth-lessons.md` and copy `assets/tibo-growth-lessons.csv`; all eleven lessons are mapped, but select only the rows supported for this project.
+
+1. Freeze one product, audience, literal buyer-question panel and dated baseline. Keep provider observations separate.
+2. Route dated community questions and niche ideas to `workflows/research-and-ideation.md` (T01/T03/T04). Reject unsupported demand and reuse adequate existing pages.
+3. Route one owned answer, material refresh or genuinely useful free-tool brief to `workflows/content-production.md` (T03/T05/T06/T08). Retain article QA and the publication gate.
+4. Route suitable editorial opportunities, verified placements, voluntary reviews and disclosed affiliate proposals to `workflows/authority-and-links.md` (T02/T07/T10/T11). DRAFT only; no fake reviews, top-reply manipulation or guaranteed ranking placement.
+5. Record the exact pilot contract in `research/<date>_tibo-pilot.json`. Require exact approval before any external action, paid call, live change or new schedule.
+6. Route the stable provider panel and same-period search/product outcomes to `workflows/monitoring.md` (T06/T09/T11). Keep mentions, citations, referrals, activation and net contribution separate; close as adopt/revise/reject/inconclusive before any expansion.
+
+No purchase of Bazzly or Outrank, daily article quota, weekly backlink quota, monthly automation, additional worker fleet or automatic deployment is implied.

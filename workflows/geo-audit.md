@@ -10,6 +10,7 @@ playbooks:
   - references/playbooks/content/content-fundamentals.md
   - references/playbooks/authority/understanding-authority.md
   - references/playbooks/maintenance/ai-search-commerce-readiness.md
+  - references/playbooks/maintenance/agent-readable-web-delivery.md
   - references/playbooks/maintenance/cloudflare-agent-readiness-and-aeo.md
   - references/playbooks/maintenance/cross-platform-ai-citation-loop.md
   - references/playbooks/maintenance/google-forum-results-for-ai-visibility.md
@@ -26,6 +27,7 @@ outputs:
   - audits/<date>_geo-findings.json
   - audits/<date>_cloudflare-agent-aeo.json # optional Cloudflare evidence, when available and in scope
   - audits/<date>_provider-citation-observations.json # optional non-Google citation baseline
+  - monitoring/<date>_agent-request-evidence.json # optional privacy-safe origin/CDN request evidence
 ---
 
 # AI Search Readiness Audit
@@ -48,6 +50,7 @@ This is a read-only, evidence-led audit. It does not change robots controls, pub
   - `claude`
   - `other:<name>`
 - Load `google-generative-ai-search-official.md` whenever either Google label is in scope. Do not generalize that source to other providers.
+- Rank the scoped providers for this project from audience, referral, self-report, observed question coverage, product fit, measurable conversion value, cost, and policy risk. Do not import another company's provider ranking.
 
 ## Evidence contract
 
@@ -80,9 +83,9 @@ There is no public universal GEO score. Use a qualitative verdict (`strong | mod
 
 ### 1. Scope and baseline
 
-For the first audit, apply the [tactical audit intake](../references/tactical-audit-checklist.md#first-audit-choose-what-actually-fits): map one buyer task, fix the question baseline, and check marketplace readiness only when a real integration exists. Keep marketplace outcomes separate from answer citations.
-
 Identify the homepage, product/service pages, pricing/proof pages, and high-value informational pages. Record whether each is static/SSR, hybrid, or client-rendered. Capture the exact platform scope; do not run one blended “AI visibility” formula.
+
+For an explicit OpenAEO or Jam 14-step audit request, load the [OpenAEO buyer-question audit](../references/openaeo-buyer-audit.md). Reuse the same panel and any saved answers; this does not add a collection job.
 
 ### 2. Run the Google lane when Google AI Overviews or AI Mode is in scope
 
@@ -132,13 +135,18 @@ Do not call the product free without a current first-party pricing or entitlemen
 - freeze a small, versioned buyer-question set instead of ad hoc prompts;
 - save the exact provider, surface, locale, language, account state, and retrieval date for each run;
 - record mention presence, cited URLs/domains, source types, page-role gaps, and the minimum answer excerpt needed to interpret the citation;
-- when source breadth is part of the diagnosis, copy `assets/ai-citation-source-coverage.csv` and separate observed cited sources from candidate comparison, editorial, directory, community, repository, review, or partner surfaces;
+- record retrieval observability and citation persistence fields without guessing model memory, training data, indexing delays, or a universal citation half-life;
 - write the raw observation set to `audits/<date>_provider-citation-observations.json`, or state why no provider citation baseline was collected.
+
+For citation-source/author work, use the bounded Treg adaptation in the same playbook and `assets/citation-source-opportunities.csv`. Verify product fit, the cited page, its byline/editorial team and destination-owned contact route. Unrun provider checks are not zero visibility; label a readiness-only audit. Paid calls, new accounts, installs, outreach and schedules need their own applicable approval. The offline `scripts/audit_evidence_review.py` validates saved evidence states, but does not collect answers or authorise actions.
 
 Keep each provider in its own dataset. These observations are not interchangeable with ordinary Search data, the Google Search Console Generative AI performance report, or Cloudflare's synthetic AEO panel. Do not invent clicks, queries, CTR, conversions, attribution, or a universal GEO score/formula from citation observations.
 
 **Forum and community discovery.** When the audit needs the forum threads Google shows for a buyer prompt, load `references/playbooks/maintenance/google-forum-results-for-ai-visibility.md`. Run the bounded prompt set through Google's Forums tab (or append `&udm=18` to the search URL), record the dated results, and open the threads to check brand or competitor mentions. Treat threads as research leads for genuine participation: a forum result or a mention in a thread is not proof of an AI citation.
-Source counts are not quotas or causal weights. Never infer that a fixed number of comparison pages, directory listings, repository stars, reviews, or community mentions creates a recommendation rank.
+
+**Optional self-reported discovery.** If signup or lead-form evidence is in scope, audit the current “How did you hear about us?” field or recommend a bounded test. Preserve exact wording, answer options, raw responses, response denominator, non-response, form location, locale, and dates. Keep it separate from click attribution and revenue. Never convert self-reported answer share into hidden traffic, view-through conversions, incremental lift, or a causal channel multiplier.
+
+For an explicit **buyer recommendation** question, use the optional mini-panel in the optional buyer-recommendation check and source-claim assessment in `references/playbooks/maintenance/cross-platform-ai-citation-loop.md`, copy `assets/buyer-recommendation-panel.json`, and summarize saved manual labels with `scripts/recommendation_panel.py`. A mention, citation or first list position is not a sole pick. Keep unknown/unrun outcomes, provider contexts and business conversions separate; source revenue/8x/57% claims are not benchmarks. This is optional read-only evidence, not a live-site or tracking change.
 
 ### 6. Audit human usefulness, clarity, and evidence
 
@@ -153,6 +161,8 @@ For each priority page:
 
 Treat “citability” as a local clarity/evidence heuristic, not a Google requirement. Do not prescribe a fixed word count, fixed answer-block size, or artificial chunking pattern.
 
+For a source-led page-anatomy review, load the **Optional AI-search page-structure review** in `references/playbooks/content/agent-article-production-qa.md` and copy `assets/ai-search-page-review.json`. Apply its ten source-claim checks and optional image-component menu to the actual page type. Keep unrun checks `not_checked`, evidence-backed findings separate from vendor claims, and signup friction separate from ranking. This produces proposed fixes, not live changes or a complete provider citation panel.
+
 ### 7. Audit entity consistency and authentic corroboration
 
 Compare the canonical entity name, product/service description, authorship, organization/person schema, social profiles, directories, reviews, and earned coverage. Search the priority topics and inspect which sources are actually cited or ranked.
@@ -161,7 +171,7 @@ Flag contradictory names, claims, pricing, or identity details. Recommend only l
 
 ### 8. Run provider-specific access checks for non-Google platforms
 
-Fetch `robots.txt` and check only providers in scope, using current official documentation:
+Load `agent-readable-web-delivery.md`. Fetch `robots.txt` and check only providers in scope, using current official documentation:
 
 | Agent | Purpose to verify |
 |---|---|
@@ -176,9 +186,11 @@ Fetch `robots.txt` and check only providers in scope, using current official doc
 
 Provider behavior and names may change; verify before asserting. Respect the owner's licensing/privacy choice. If a desired platform crawler is blocked, report the tradeoff rather than changing policy.
 
-`llms.txt` may be inspected only as voluntary, provider-specific documentation. Its absence is not a generic defect and must never be scored against Google. If present, verify that it contains no stale or false claims.
+When origin/CDN logs are available, preserve a separate privacy-safe request lane. Verify provider-published IP ranges when possible because user-agent text can be spoofed. Separate documented search, training, and user-triggered roles. Strip secrets, cookies, authorization data, request bodies, and sensitive query strings; use normalized paths and aggregate counts. A request proves neither parsing, indexing, training, citation, nor a business outcome. Save `monitoring/<date>_agent-request-evidence.json` when this lane is used.
 
-Compare raw HTML with the rendered page where relevant. Flag JS-only key content only when evidence shows a user or scoped fetcher cannot access it.
+`llms.txt` is an informal voluntary map, not a ranking or eligibility requirement. Its absence is not a generic defect and must never be scored against Google. If present, verify that it is current, concise, permission-safe, and useful to a real client. Do not claim that a provider uses it for search, answers, indexing, or training without current first-party evidence.
+
+Compare raw HTML with the rendered page where relevant. HTML remains a first-class representation. Where a real retrieval job justifies Markdown, test an explicit alternate URL and parity with HTML. If `Accept: text/markdown` negotiation is implemented, require correct content types, `Vary: Accept`, HTML fallback, cache tests, and no user-agent sniffing. Flag JS-only key content only when evidence shows a user or scoped fetcher cannot access it.
 
 ### 9. Audit evidence formats and agent usability
 
@@ -194,6 +206,8 @@ When browser-agent task completion matters, separately assess:
 - completion of high-value flows without submitting a consequential action;
 - relevant emerging protocols such as UCP.
 
+When an API, connector, MCP server, feed, or other agent-facing product interface is relevant, load `ai-search-commerce-readiness.md`. Test a real user job, authentication/consent, error handling, and confirmation before consequential actions. Separate existing-user usage or retention from new-user acquisition. Reject hidden model incentives, prompt injection, schema bribes, or metadata intended to manipulate recommendations or purchases.
+
 Label this **agent usability**, not a proven Google AI ranking factor.
 
 #### Optional: Agent-marketplace first audit
@@ -207,6 +221,10 @@ For a working integration, open the [Postiz marketplace audit](../references/pos
 1. **Before enabling:** On an owned or explicitly authorized domain, check whether a real buyer or documentation task justifies it. Inventory intended public URLs and review what the default crawler can discover through sitemaps and links. Verify the proposed scope excludes private, staging, customer and unpublished content. Keep existing access controls; leave the feature off if the public scope cannot be verified. Record the owner, approved scope, budget and rollback before any change. Check [current AI Search limits and pricing](https://developers.cloudflare.com/ai-search/platform/limits-pricing/) for account-wide ingestion, storage and query usage. Cloudflare lists billing from 1 December 2026; included usage does not guarantee zero cost. This audit does not enable the feature or change access rules.
 2. **If already enabled and in scope:** Check that an ordinary public page advertises the expected same-domain endpoint. Use a small fixed set of non-sensitive questions on pricing, limits, features or help; compare the retrieved passages with current canonical public pages. Record date, client, discovery and retrieval separately, plus source, correctness and freshness. Do not send secrets or customer data in test queries. Stop on an access challenge rather than changing policy. Mark absent or untested separately from failed.
 3. **After a relevant release:** Recheck the same questions after the index has synced and account for cached results. Route stale or missing public facts to the content owner, and confirmed index or access issues to [Technical SEO Maintenance](technical-seo-maintenance.md). Treat unexpected exposure as a security issue, not an SEO win; notify the owner and stop testing. Record retrieval results separately from citations, traffic and conversions in [Monitoring](monitoring.md). No routine job is implied.
+
+#### Optional: Five page structures for buyer questions
+
+Use the [five-structure guide](../references/ira-five-geo-page-structures.md) and its worksheet to locate one existing canonical page for the buyer task. Check public facts, raw versus rendered content, intent and actual provider citations. Keep Bing grounding data separate from per-run search evidence. Route a justified change to Content Production.
 
 ### 10. Audit commerce/current-data consistency when applicable
 
@@ -272,6 +290,7 @@ Save the exact JSON separately as `audits/<date>_geo-findings.json` for comparis
 - **Weak readiness** → prioritize foundations, non-commodity content, authentic corroboration, and measurable gaps.
 - **Moderate readiness** → improve entity consistency, valid structured data for normal Search purposes, richer evidence, and platform measurement. Do not prescribe `llms.txt` for Google.
 - **Strong readiness** → maintain freshness and monitor dated platform/source changes.
+- **Agent-native interface proposed** → require a real user job, safe task-completion test, and separate acquisition/retention evidence; do not build it only to influence a provider answer.
 
 ## Routing
 
@@ -287,4 +306,21 @@ Save the exact JSON separately as `audits/<date>_geo-findings.json` for comparis
 
 ## Done when
 
-Platform scope is explicit; Google and non-Google claims are separated; Google eligibility, myth checks, and report availability are recorded when applicable; any Cloudflare readiness, synthetic AEO-panel, and first-party operator evidence is captured in separate lanes with access state and limitations; provider-specific citation baselines are captured when citation diagnosis is in scope; priority pages have evidence-backed findings; agent usability is separately labelled; every recommendation has a concrete fix and owner; the qualitative verdict is assigned; and both Markdown and raw JSON artifacts exist.
+Platform scope and project-specific provider priority are explicit; Google and non-Google claims are separated; Google eligibility, myth checks, and report availability are recorded when applicable; any Cloudflare readiness, synthetic AEO-panel, and first-party operator evidence is captured in separate lanes with access state and limitations; provider-specific citation baselines are captured when citation diagnosis is in scope; any self-reported discovery evidence remains separate from attribution; priority pages have evidence-backed findings; agent usability and agent-native product readiness are separately labelled; every recommendation has a concrete fix and owner; the qualitative verdict is assigned; and both Markdown and raw JSON artifacts exist.
+
+## Local AI first-party evidence
+
+For an eligible local-business task, load `references/playbooks/maintenance/local-ai-first-party-evidence.md`. Copy
+`assets/local-ai-evidence-ledger.json` and run `python3 scripts/local_ai_evidence_check.py <ledger.json>` against saved
+records only. Keep unique-domain share separate from citation volume and Maps separate from AI Overviews, AI Mode,
+and ChatGPT. Capture exact prompt/location/locale/account/panel/time; keep no-answer checks separate from unavailable
+retrieval. Map verified facts to existing pages before proposing a new local page. All changes remain draft-only until
+explicit approval; saved observations do not prove traffic, revenue, or causality.
+## Product-led AEO gap-to-action extension
+
+For a HubSpot-style strategy or a site-specific full evaluation pack, load
+`references/hubspot-aeo-gap-to-action.md`. It maps all 12 source points into these
+existing workflows and supplies `assets/aeo-gap-action-map.csv` and
+`assets/aeo-site-evaluation-brief.md`. Reuse current evidence, panels, tickets, and
+source custody; source results are self-reports, not promised uplifts. Research and
+drafts do not authorize external writes, spend, publication, schedules, or deployment.

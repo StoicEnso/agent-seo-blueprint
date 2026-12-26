@@ -46,4 +46,4 @@ verification: Based on a 17 December 2026 X post by Edward Sturm quoting Lily Ra
 - The About page comparison is one test in one session. It does not prove that every About page beats an AI page.
 - A page cannot guarantee a #1 ChatGPT ranking. Google says E-E-A-T is not a specific ranking factor. An About page supports trust and entity clarity; it is not a switch.
 
-**Related.** `references/playbooks/content/eeat-framework.md`, `workflows/geo-audit.md`, `references/playbooks/content/landing-pages.md`
+**Related.** `references/playbooks/content/eeat-framework.md`, `workflows/geo-audit.md`, `references/playbooks/content/landing-pages.md`, `references/playbooks/content/organization-entity-reconciliation.md`

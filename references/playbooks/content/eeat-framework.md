@@ -78,10 +78,12 @@ If trust is weak, raise that finding directly. Do not hide it behind a numeric a
 
 **Signals to check:**
 - [ ] The site or author is cited by reputable external sources.
-- [ ] The brand has consistent entity signals: sameAs profiles, schema, social profiles, directory listings, third-party mentions.
+- [ ] The brand has consistent entity signals: one canonical entity node, truthful schema, and reviewed profiles or identity records. For `sameAs`, apply `organization-entity-reconciliation.md`: every URL must unambiguously identify the exact node subject; mentions, products, repositories, reviews, and high-authority URLs are not interchangeable.
 - [ ] Topical coverage shows depth across related questions, not one isolated article.
 - [ ] Backlinks/mentions come from relevant sources, not obvious link schemes.
 - [ ] Reviews, testimonials, case studies, awards, certifications, or media mentions are visible where relevant.
+
+**Dated evidence note — 23 December 2026.** [The Social & SEO Study](https://x.com/illyism/status/2135582853371248691) (Ilias Ism) reports observational associations from 1.2M Google Top-100 rows, the 2026 Common Crawl link graph, 2,786 homepages and 1,193 YouTube channels: 2–3 live social profiles vs none (about +3 positions, stronger for smaller sites); posting frequency, follower count and subscriber count added little after authority controls; dead 404 profile links were about 10 positions worse; and verified two-way profile links beat one-way footer links while visible links beat `sameAs` stuffing. Treat this as a dated, self-reported lead, not a ranking factor: the study publishes no dataset and the author sells SEO services. Source note: [Ilias Ism: The Social & SEO Study](../../source-notes/2026-12-23-ilias-ism-social-seo-study.md).
 
 ---
 
@@ -136,4 +138,4 @@ Use ordinary audit severity, not a pseudo-scientific E-E-A-T score:
 - Assuming AI usage is automatically bad. The issue is whether the output is useful, accurate, reviewed, and enriched.
 - Applying the same bar to all topics. YMYL and high-stakes pages need stronger evidence and review.
 
-**Related.** `references/playbooks/content/content-fundamentals.md`, `references/playbooks/content/content-what-not-to-do.md`, `references/playbooks/foundations/seo-and-ai-future.md`, `workflows/site-audit.md`, `workflows/content-production.md`.
+**Related.** `references/playbooks/content/content-fundamentals.md`, `references/playbooks/content/content-what-not-to-do.md`, `references/playbooks/content/organization-entity-reconciliation.md`, `references/playbooks/foundations/seo-and-ai-future.md`, `workflows/site-audit.md`, `workflows/content-production.md`.

@@ -34,8 +34,6 @@ outputs:
 
 ## Step 1 — Pick a date'd output dir + resolve scope
 
-Use the [tactical audit intake](../references/tactical-audit-checklist.md#first-audit-choose-what-actually-fits) for one buyer-task baseline and a dated GSC/marketplace fit check where applicable. Route justified checks to GEO Audit and Monitoring; do not create an additional schedule.
-
 Create `docs/seo-research/<date>/{data,raw}` (or use a workspace via `scripts/workspace.py`). Confirm with the user: brand, product one-liner, the main/seed keyword, target geos (note spelling variants like personalized/personalised), and whether the site is pre-launch (technical = build spec) or live (technical = audit; add PageSpeed/GSC).
 
 **Define the niche STRICTLY.** "AI X" is not "X" — write down what's in-niche vs off-niche (adjacent verticals, generic-tool terms, competitor brands, service-hire intent) before pulling data; you'll commit this as the off-niche prune in `recompute.py`. See [number-reconciliation](../references/playbooks/research/number-reconciliation.md) §7–8.
@@ -99,3 +97,10 @@ python3 scripts/forecast.py --in pools.json --aio-haircut 0.5
 ## Next — operational rollout
 
 Once the plan exists and the user wants the operating sequence ("roll out BOFU, then mid, then top of funnel"), run **[full-funnel-rollout.md](./full-funnel-rollout.md)** (`scripts/funnel_rollout_cascade.mjs`): it extends this plan into a wave-by-wave BOFU→MOFU→TOFU rollout with entry/exit/KILL gates and the down-funnel handoff plumbing — TOFU as reach/citation only, built last, never a revenue line.
+
+## Agent-discoverable product growth
+
+Add an optional agent-discovery and first-value lane only when the product and evidence justify it. Load the 24-mechanism `references/playbooks/foundations/agent-discoverable-product-growth.md` and source map. Select one audience, job, constraint and reason to act now; retain pricing, trust, delivery and retention constraints. This supplements the SEO plan, not its live-data requirements. Use `assets/agent-product-growth-experiment.csv`; all external actions require exact approval; any external publication or spend requires separate explicit approval.
+## Tibo source cross-check (optional)
+
+Keep the normal master-plan pipeline as the default. Map useful source lessons to its existing research/content/authority/monitoring work; the optional Tibo path is a coordinated pilot, not a replacement plan. Read `references/tibo-growth-lessons.md` and the complete eleven-row `assets/tibo-growth-lessons.csv`. The optional coordinated entry is `workflows/ai-answer-visibility-loop.md#optional-tibo-path`; it preserves this workflow's existing approval and evidence gates.

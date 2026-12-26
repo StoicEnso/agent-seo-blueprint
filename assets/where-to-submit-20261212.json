@@ -1,0 +1,62 @@
+{
+  "credit": "Where to Submit Your Startup / SubmitMyStartup, MIT, Copyright (c) 2026 mmmmingos",
+  "repo": "https://github.com/mmmmingos/where-to-submit-your-startup/tree/0c4912aed427492a10d76549c523c49337c204be",
+  "readme_sha256": "32bac3ed3c66d3d78d4171c78ffc8f2e2014e42c931b61e56363a80f1a412fb1",
+  "data": "https://submitmystartup.com/api/v1/directories.json",
+  "data_sha256": "3c6d6e06d4700b28dfab15d111410931c29b9820aedcd6ceae0b2babfc25e9b7",
+  "generated_at": "2026-12-12T05:54:46.948Z",
+  "baseline": "b28dae56c034218b3e1b7272a245aa2981938b32",
+  "open_pr_heads": {
+    "97": "43f5350cc460e461ef062cebafc041ef8775da61",
+    "96": "24710e99b68e6708ae230d211cd7c05c8935800b",
+    "95": "907dbca96197710ca0cdc2772332b805e36945c2",
+    "94": "f7de6c0780c24d2454140669d9d1766f2fac2700",
+    "93": "66a29b11e334248fd9fda590b0699e05042e12d4",
+    "92": "4f29973a93a4b9d2d0d3cfc7fb5c9ee57c822974"
+  },
+  "counts": {
+    "coverage": {
+      "MISSING": 1014,
+      "REVIEW": 67,
+      "MAIN": 317
+    },
+    "source_state": {
+      "live": 1089,
+      "broken": 46,
+      "dead": 224,
+      "inactive": 7,
+      "closed": 32
+    },
+    "source_free": {
+      "No": 241,
+      "Yes*": 692,
+      "Yes": 124,
+      "Unknown": 341
+    },
+    "review_lane": {
+      "PAID": 241,
+      "CONDITIONAL": 352,
+      "SPECIAL_ROUTE": 52,
+      "EXCHANGE": 276,
+      "OTHER_ROUTE": 6,
+      "FREE_CHECK": 105,
+      "PRICE_UNKNOWN": 32,
+      "SENSITIVE": 6,
+      "COMMUNITY": 19,
+      "PROBLEM": 309
+    },
+    "missing_by_lane": {
+      "PAID": 182,
+      "CONDITIONAL": 232,
+      "SPECIAL_ROUTE": 48,
+      "FREE_CHECK": 86,
+      "EXCHANGE": 144,
+      "OTHER_ROUTE": 4,
+      "PRICE_UNKNOWN": 23,
+      "SENSITIVE": 5,
+      "COMMUNITY": 18,
+      "PROBLEM": 272
+    }
+  },
+  "rows_sha256": "d94773c74454f958dd82961c10c599e8226653b07ce151ddaa7109309bb914bc"
+}
