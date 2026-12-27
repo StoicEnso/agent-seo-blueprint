@@ -412,3 +412,7 @@ Use the [CrowdReply crosswalk](../../crowdreply-directory-source.md) for the thr
 ## Directory priority list — 20 December 2026
 
 [Zaim Builds' post](https://x.com/zaimbuilds/status/2134695390473814107) lists 26 directories and claims ProductArena reached 32 DR after submitting to them. The [source review](../../../audit-log/2026-12-20-zaim-productarena-26-directories.md) records the list and the limit of the evidence. The [directory priority list](../../../assets/directory-priority-20261220.csv) holds all 26 hosts in source order for first-pass review. P0 here is a research order only: every row is `UNVERIFIED_SOURCE_LEAD`, not a verified listing or an approved submission. Apply the first-party verification gate and the checks above before any account or submission; the claimed DR change is not proof that these listings caused it.
+
+## RankInPublic keyless Agent Submission API — 27 December 2026
+
+RankInPublic (`https://rankinpublic.xyz`, Ahrefs DR 55) exposes a public keyless Agent Submission API at `POST https://rankinpublic.xyz/api/agent/submit` (documented at `https://rankinpublic.xyz/llms.txt` and `https://rankinpublic.xyz/openapi.json`, no account or API key required). Supports instant free nofollow, free permanent DR 55 dofollow via homepage badge or public social mention (`POST /api/agent/verify-badge`), or $39 paid dofollow.
