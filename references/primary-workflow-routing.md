@@ -4,6 +4,7 @@ Pick the route by the deliverable, not the source's labels. For a creator checkl
 
 | If the next useful output is… | Start here | Hand off only when… |
 |---|---|---|
+| An ongoing internal-link programme (tier pages by money value, add contextual up-tier links, review every 14 days) | [Internal Link Tiering](../workflows/internal-link-tiering.md) | Tier pages carry a stated money/conversion reason and the next 14-day review has an owner. |
 | New buyer demand, a keyword map, or competitor/SERP evidence | [Research & Ideation](../workflows/research-and-ideation.md) | Validated intent and page ownership justify a content brief. |
 | An existing page brief, an internal link, or a native distribution draft | [Content Production](../workflows/content-production.md) | Exact approval permits release; technical maintenance checks the live change. |
 | A dated ongoing review of traffic, question queries or branded demand | [Monitoring](../workflows/monitoring.md) | Comparable evidence justifies one specific fix or a due retest. |
