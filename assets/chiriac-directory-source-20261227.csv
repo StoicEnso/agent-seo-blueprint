@@ -1,0 +1,58 @@
+source_row,destination,source_host,source_claimed_dr_unverified,source_claimed_monthly_visits_unverified,source_claimed_link_attribute_unverified,source_claimed_cost_unverified,source_claimed_badge_unverified,source_claimed_visit_floor_unverified,verification_status,inventory_overlap,disposition,observation
+1,Npmjs,npmjs.com,93,3.6M,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,no,NEW_SOURCE_LEAD_VERIFY_BEFORE_QUEUE,Author-reported source claim; no first-party check yet.
+2,Product Hunt,producthunt.com,92,5.7M,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+3,G2,g2.com,91,2.3M,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+4,Official MCP Registry,registry.modelcontextprotocol.io,91,40K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+5,DevPost,devpost.com,88,2.5M,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+6,FinancesOnline,financesonline.com,87,9.9K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+7,F6S,f6s.com,83,1.2M,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+8,OMR Reviews,omr.com,83,378K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+9,AlternativeTo,alternativeto.net,82,2.5M,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+10,Indie Hackers,indiehackers.com,82,760K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+11,SaasHub,saashub.com,81,728K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+12,Brownbook,brownbook.net,80,244K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+13,Genspark,genspark.ai,79,10.2M,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,no,NEW_SOURCE_LEAD_VERIFY_BEFORE_QUEUE,Author-reported source claim; no first-party check yet.
+14,Eu Startups,eu-startups.com,79,2.0M,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+15,Stackshare,stackshare.io,78,235K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+16,Alternative Me,alternative.me,77,746K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+17,Glama,glama.ai,77,337K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+18,SaasWorthy,saasworthy.com,75,185K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+19,Crozdesk,crozdesk.com,74,149K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+20,Viesearch,viesearch.com,73,48K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+21,Orynth,orynth.dev,73,31K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+22,Active Search Results,activesearchresults.com,73,15K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+23,AI Bot,ai-bot.cn,72,961K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+24,MCP Servers,mcpservers.org,72,766K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+25,Getlatka,getlatka.com,72,199K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+26,SideProjectors,sideprojectors.com,72,159K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+27,The Rundown,supertools.therundown.ai,72,20K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+28,Comparecamp,comparecamp.com,72,16K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+29,NAVS,navs.site,72,1.1K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+30,Future Tools,futuretools.io,70,272K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+31,LinkCentre,linkcentre.com,70,66K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+32,Sidebar,sidebar.io,70,45K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+33,Libhunt,libhunt.com,66,247K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+34,Startup Stash,startupstash.com,66,111K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+35,AI Tools Inc,aitools.inc,66,70K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+36,Sitelike,sitelike.org,63,443K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+37,Startup Ranking,startupranking.com,62,117K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+38,Submission Web Directory,submissionwebdirectory.com,61,30K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+39,Addonbiz,addonbiz.com,61,16K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+40,WebCatalog,webcatalog.io,60,1.4M,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+41,Sites Directory,siteswebdirectory.com,60,36K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+42,Product Watch,productwatch.io,60,27K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+43,Startupinspire,startupinspire.com,60,15K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+44,Directory Web Promotion,promotebusinessdirectory.com,59,34K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+45,SoMuch,somuch.com,59,11K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+46,Open Future,openfuture.ai,58,34K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+47,KitPloit,kitploit.com,57,122K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,no,NEW_SOURCE_LEAD_VERIFY_BEFORE_QUEUE,Author-reported source claim; no first-party check yet.
+48,Marketing Internet Directory,marketinginternetdirectory.com,57,37K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+49,Launching Next,launchingnext.com,57,32K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+50,Saas Po,saaspo.com,56,125K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+51,Saas AI Tools,saasaitools.com,54,28K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+52,GPTs Hunter,gptshunter.com,54,4.2K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,no,NEW_SOURCE_LEAD_VERIFY_BEFORE_QUEUE,Author-reported source claim; no first-party check yet.
+53,Bizmaker,bizmaker.org,53,24K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+54,AI Tools Directory,aitoolsdirectory.com,51,101K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+55,Startups Gallery,startups.gallery,50,212K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+56,TOOOLS.design,toools.design,50,110K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
+57,Business Software,business-software.com,50,27K,dofollow,free,none,1000+,UNVERIFIED_SOURCE_LEAD,yes,CHECK_EXISTING_RECORD_THEN_VERIFY,Author-reported source claim; no first-party check yet.
