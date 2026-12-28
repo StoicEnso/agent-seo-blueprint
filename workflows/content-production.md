@@ -169,6 +169,8 @@ For agent-facing docs, comparison evidence, sample tasks or launch notes, load `
 For a justified best-of, alternatives or buyer-comparison brief, load `references/playbooks/content/evidence-led-buyer-shortlists.md`, the complete `references/commercial-shortlist-source-map.json`, and `assets/commercial-shortlist-brief.json`. Use current source ownership, pricing and limits, fair criteria, real trade-offs, truthful dates and CTA terms. Treat all 14 source steps and six conversion ideas as conditional design prompts, not ranking requirements. Keep publication and outreach approval-gated; measure Search, named-provider observations and business outcomes separately.
 ## Existing-page internal-linking optimisation branch
 
+For an ongoing tiered internal-link programme (the main internal-link route), use `workflows/internal-link-tiering.md` and load `references/playbooks/content/tiered-internal-link-programme.md`. The branch below remains the saved-HTML missing-link scan that feeds it.
+
 For Google-assisted or programmable missing-link discovery, load `references/playbooks/content/internal-linking-optimisations.md` and use `scripts/internal_link_opportunities.py` on a bounded saved-HTML manifest. Copy `assets/internal-link-opportunity-review.csv`; keep retained links in the existing `assets/internal-link-ledger.csv`. Resolve the keyword owner, protected/revenue pages and overlapping PRs first. Reject footer-only matches, aliases, duplicates and already-useful links. Read-only candidates are not approval to edit, merge, deploy, request indexing or schedule work.
 ## Product-led AEO gap-to-action extension
 

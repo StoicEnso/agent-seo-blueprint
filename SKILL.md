@@ -51,6 +51,7 @@ For research, ongoing SEO, backlinks, content and AI visibility, open [Choose on
 | Plan or run citation outreach for AI answers | Load `references/aeo-citation-outreach.md`, then use `workflows/geo-audit.md` and `workflows/category-citation-loop.md`; all outreach and paid placements stay approval-gated |
 | Turn verified customer questions into a bounded search-led founder or expert answer series | Load `references/playbooks/content/cross-platform-commercial-intent-distribution.md`, copy `assets/search-led-expert-answer-map.csv`, then run `workflows/content-production.md`; pilot 3–10 questions, keep owned/search/social/answer-provider outcomes separate, and require explicit approval before every external publication |
 | Build a current-year statistics page that can earn editorial links and support a relevant money page | Load `references/playbooks/authority/statistics-page-link-earning.md`, copy `assets/statistics-page-brief.csv`, then run `workflows/content-production.md` and `workflows/authority-and-links.md`; keep the URL yearless, require auditable data and methodology, and hold publication and outreach for explicit approval |
+| **Main ongoing internal-link path:** run the tiered internal-link programme — tier pages by money value, add contextual up-tier links, review every 14 days | Load `references/playbooks/content/tiered-internal-link-programme.md`, then run `workflows/internal-link-tiering.md`; copy `assets/internal-link-tiers.csv` and `assets/internal-link-ledger.csv`; live edits stay approval-gated |
 | Plan a topic cluster with distinct page roles and an inspectable contextual-link ledger | Load `references/playbooks/content/topic-architecture-and-internal-link-ledger.md`, then run `workflows/research-and-ideation.md` and `workflows/content-production.md` |
 | Find missing contextual links with Google or a bounded saved-HTML scan | Load `references/playbooks/content/internal-linking-optimisations.md`, run `scripts/internal_link_opportunities.py` for offline review candidates, and keep the existing link ledger; no automatic publication |
 | Check whether search and AI crawlers can reach the site at all | Load `references/playbooks/maintenance/ai-crawler-access-and-robots.md`, run `python3 scripts/robots_ai_crawler_check.py <host>`, then use `workflows/technical-seo-maintenance.md`; verify the WAF and rendering layers too, and change no crawler posture without explicit owner approval |
@@ -141,7 +142,7 @@ Distilled, original methodology grouped by area. Load the specific file a step n
   number-reconciliation, winnability-and-serp-regimes, reddit-serp-mining
 - **content/** — content-fundamentals, content-types-overview, cross-platform-commercial-intent-distribution,
   programmatic-seo, programmatic-pattern-library, free-tools-strategy, content-pages, landing-pages, articles,
-  content-rings, on-page-optimization, topic-architecture-and-internal-link-ledger, internal-link-routing,
+  content-rings, on-page-optimization, topic-architecture-and-internal-link-ledger, tiered-internal-link-programme, internal-link-routing,
   image-search-optimization, title-rewrites, comparison-and-alternatives-pages, first-hand-proof-kb, blog-refresh,
   content-what-not-to-do, agent-article-production-qa,
   full-funnel-rollout, E-E-A-T, and schema references
