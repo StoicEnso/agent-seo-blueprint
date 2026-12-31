@@ -26,6 +26,12 @@ For a real connector or partner integration, use the [Postiz marketplace audit](
 
 Use the [five-structure guide](ira-five-geo-page-structures.md) when a buyer-question audit exposes a gap on a shortlist, alternatives page, brand facts, category page or help doc. Choose one page and one question. The guide reuses GEO Audit, Content Production, Category Citation and Monitoring. It is not a new job or ranking formula.
 
+## Arcads agent-run AEO loop (31 December 2026)
+
+Romain Torres's [post of 31 December 2026](https://x.com/rom1trs/status/2138649796969726243) describes the in-house AEO loop he runs with "Grok Bot": 350 prompts a day in Peec (ChatGPT, Perplexity, Google AI Overviews), Slack picks for topics, articles (Claude and ChatGPT how-tos, MCP guides, model comparisons), and outreach drafts for the lists LLMs quote. A human approves the emails. The post claims Arcads moved from 19.4% of tracked AI answers on 20 November to 40.6% on 31 December; its chart shows 17.7% on 1 December to 40.6% on 31 December, labelled "2.3× in 30 days".
+
+Use it as an illustration of the loop this reference already owns, not as a proven method. The two start values disagree, and the post shows no prompt list, article list, send log, control or quality review. "3–4 articles every hour" is a volume claim, not a cadence to copy. Slack access needs an owner-approved, scoped data rule. Outreach stays a draft until exact approval. Map the work to [the loop](../workflows/ai-answer-visibility-loop.md), [content production](../workflows/content-production.md), [authority and links](../workflows/authority-and-links.md) and [monitoring](../workflows/monitoring.md). See the [source note](source-notes/2026-12-31-romain-torres-arcads-aeo-grok-bot.md) and [audit log](../audit-log/2026-12-31-romain-torres-arcads-aeo-grok-bot.md).
+
 ## Placement inside the skill
 
 | Area | Existing owner | Practical addition |
