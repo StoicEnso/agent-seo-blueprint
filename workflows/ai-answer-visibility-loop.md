@@ -288,3 +288,7 @@ Use this path only when the user asks for Tibo's coordinated growth loop. The no
 6. Route the stable provider panel and same-period search/product outcomes to `workflows/monitoring.md` (T06/T09/T11). Keep mentions, citations, referrals, activation and net contribution separate; close as adopt/revise/reject/inconclusive before any expansion.
 
 No purchase of Bazzly or Outrank, daily article quota, weekly backlink quota, monthly automation, additional worker fleet or automatic deployment is implied.
+
+## Arcads agent-run AEO example (31 December 2026)
+
+The [Arcads example](../references/aeo-operations.md#arcads-agent-run-aeo-loop-31-december-2026) shows an in-house team running this loop with agents: daily prompt tracking, Slack-derived topics, article drafting and email outreach with human approval. Treat the reported visibility figures as self-reported, do not copy the hourly article volume as a quota, and keep Slack access, drafting and outreach inside the approval rules above.
