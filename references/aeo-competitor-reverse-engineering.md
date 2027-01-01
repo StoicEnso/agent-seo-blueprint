@@ -10,6 +10,10 @@ Source: [jam's post](https://x.com/spreadjam/status/2135510535177396297), 22 Dec
 
 **Do not use it to** claim the cause of a recommendation, promise a ranking, install a plugin without approval, or contact publishers without exact owner approval. Use the existing [AI answer visibility loop](../workflows/ai-answer-visibility-loop.md) for the panel and records, [GEO audit](../workflows/geo-audit.md) for readiness and citations, and [category citation loop](../workflows/category-citation-loop.md) for source coverage.
 
+## Where the questions come from
+
+Step 2 below assumes you have 50–100 buyer questions. [Competitor ad-spend question mining](playbooks/research/competitor-ad-spend-questions.md) (SpreadJam, 1 January 2027) fills that gap: mine five competitors' six-month paid-search spend and turn it into 100 natural buyer questions with a Claude prompt. Use it as the question-sourcing step, then return here for the visibility loop and the fixes. Paid-search spend is a proxy for commercial intent, not proof of AI demand.
+
 ## The five steps
 
 1. **Give the agent the business context.** Work inside the website repository. Give it product documentation, customer research, sales-call notes, website analytics and past campaign material. Ask how customers discover, evaluate and buy. Use summarised or anonymised customer evidence; do not put secrets or unnecessary personal data into the repository.
