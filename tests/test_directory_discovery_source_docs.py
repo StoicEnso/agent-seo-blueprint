@@ -55,6 +55,7 @@ class DirectoryDiscoverySourceDocsTests(unittest.TestCase):
             'https://gist.github.com/sosidudku1/311f704aed8fec04770b37c02a29e904': 48,
             'https://x.com/seonatia/status/2119508015246168431': 8,
             'https://x.com/acadictive/status/2128498177628102663': 3,
+            'https://x.com/hridoyreh/status/2138663357855236157': 1,
         })
         self.assertTrue(
             {
@@ -69,8 +70,8 @@ class DirectoryDiscoverySourceDocsTests(unittest.TestCase):
             }.issubset(fields)
         )
         directory_rows = [row for row in rows if row["route_type"] != "hosted_publishing_experiment"]
-        self.assertEqual(len(directory_rows), 267)
-        self.assertEqual(len([row for row in directory_rows if row["source_url"] != "https://launchrepo.dev/"]), 201)
+        self.assertEqual(len(directory_rows), 268)
+        self.assertEqual(len([row for row in directory_rows if row["source_url"] != "https://launchrepo.dev/"]), 202)
         self.assertTrue(
             all(row["verification_status"] == "UNVERIFIED_SOURCE_LEAD" for row in directory_rows)
         )

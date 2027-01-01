@@ -60,6 +60,14 @@ Six documented routes merit separate research, not submission: MCP Shelf, TopSAA
 
 Use `reuse` to find the prior catalog record, including pending PRs where noted. `hold` and `defer` are not new candidates. `separate` is for real developer, content, identity or marketplace work and not directory submission. No row enters a live submission tracker or grants permission for accounts, connector installs, votes, reviews, badges, payments or publication. Public listing, link attributes, indexing, referrals and AI citations are unverified.
 
+## Hridoy Reh backlink checklist v6 — 31 December 2026
+
+The [v6 checklist](https://x.com/hridoyreh/status/2138663357855236157) (Hridoy Reh, @hridoyreh, 40,412 followers, 31 December 2026 15:47 UTC) is titled "13 places to get backlinks for startup (v6)" but numbers its entries 1–4 and 6–13, so it names **12 places**: Random SaaS (claimed DR 17), DevTo (91), SaaS Club (63), 500px (90), That AI Collection (45), GIPHY (91), Altern (70), BotsFloor (48), My First Million (66), Gumroad (92), Bootstrappers (38) and EarlyHunt (66). The missing number 5 is not recoverable from the post.
+
+Checked against `assets/startup-backlink-candidates.csv` on 1 January 2027: 11 of the 12 names are already research leads from the same author's 9 July 2026 checklist (source `2079831605863178416`). Random SaaS was absent and is added as a new unverified candidate row. Several DR numbers have moved since the older capture (for example Altern 42→70, EarlyHunt 58→66); they are source claims on the day, not verified metrics, and the existing rows keep the earlier values because each is tied to its source record. The author's bio lists randomsaas.com, the first entry, so treat placement of his own site as promotion.
+
+The [audit record](../../../audit-log/2026-12-31-hridoy-reh-v6-backlink-places.md) lists the per-name overlap. Reuse the existing rows for the 11; do not create duplicates. No live check, submission or account action follows from this list.
+
 ## Where to Submit Your Startup — 12 December 2026
 
 Use the [source review and instructions](../../where-to-submit.md) for directory gaps, launch sites and community restrictions. Filter the dated supplement, resolve overlaps, then apply the verification pipeline below. The source is not submission approval.
