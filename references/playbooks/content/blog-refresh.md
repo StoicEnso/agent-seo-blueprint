@@ -55,3 +55,5 @@ For each page, answer in writing:
 ## Output
 
 `seo/refresh-<slug>.md`: baseline table, diagnosis, change list, evidence added, internal links added, ship date, and the 28-day result once available.
+
+For a short answer-first screen aimed at pages in positions 5–20, load [answer-first refresh](../../answer-first-refresh.md); this file remains the full refresh procedure.

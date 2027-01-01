@@ -26,7 +26,7 @@ Think of it as two planes that reference each other:
 - [How it works](#how-it-works)
 - [Repository layout](#repository-layout)
 - [The knowledge layer](#the-knowledge-layer-98-playbooks)
-- [The workflows](#the-workflows-14-runbooks)
+- [The workflows](#the-workflows-15-runbooks)
 - [Proposed requirements for ongoing SEO maintenance](docs/seo-maintenance-prd.md)
 - [Data integrations](#data-integrations)
 - [ICP persona subagents](#icp-persona-subagents)
@@ -111,7 +111,7 @@ references/
     course-index.md            # human-readable mirror (6 chapters, 62 lessons)
   integrations/                # 10 source/threshold references, including Bing, DataForSEO, CWV, Linkdr review, and public social research
   coverage-map.md              # proof: every lesson → its playbook(s)
-workflows/                     # 13 runbooks: 5 core + 4 operational deep dives + 1 delivery wrapper + 1 bounded change review + 2 planning workflows
+workflows/                     # 15 runbooks, including the ongoing internal-link tiering programme (table below)
   research-and-ideation.md  content-production.md  site-audit.md
   authority-and-links.md    monitoring.md         technical-seo-maintenance.md
   geo-audit.md              category-citation-loop.md
@@ -198,7 +198,7 @@ heuristics · Example · Pitfalls · Related**. Frontmatter tags the `source_les
 
 ---
 
-## The workflows (13 runbooks)
+## The workflows (15 runbooks)
 
 Each runbook has frontmatter (`goal`, `playbooks`, `scripts`, `integrations`, `outputs`) and concrete numbered steps.
 
@@ -206,6 +206,7 @@ Each runbook has frontmatter (`goal`, `playbooks`, `scripts`, `integrations`, `o
 |---|---|---|
 | **research-and-ideation** | niche find/validate → keyword research → competitor gaps → match-and-exceed → keyword→sitemap/topic architecture; can evaluate observed tactics and summon ICP personas | keyword map, sitemap, optional topic/link ledgers |
 | **content-production** | content-type and SaaS-family selection → brief/topic architecture → optional cross-platform map → optional evidence packet, draft, anti-slop rewrite, lint, bounded QA | content brief; optional topic/link ledgers, distribution map, source packet, review draft, QA report |
+| **internal-link-tiering** | the main ongoing internal-link programme: tier pages by money value, add contextual up-tier links, review every 14 days with Search Console evidence | tier map, edge ledger, 14-day review note |
 | **site-audit** | technical + on-page + content + opportunity + authority audit; optional contextual-link/orphan evidence | prioritized, severity-ranked fix list; optional internal-link architecture ledger |
 | **authority-and-links** | pick tactics, including one-site hosted-publishing pilots and bounded press-release distribution → ranked opportunity list → **drafted** outreach/releases (never auto-sent) | opportunity list, outreach drafts, optional hosted-publishing/press-release plans |
 | **monitoring** | rank/traffic snapshots + GSC 4–20 and recurring measured content opportunities + optional Google AI, Cloudflare agent/AEO, provider citation, privacy-safe request-log, and internal-link evidence + update response + ROI measurement | ordinary-search, opportunity, request, architecture, and separated AI-evidence snapshots |

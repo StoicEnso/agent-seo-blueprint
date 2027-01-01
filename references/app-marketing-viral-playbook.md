@@ -2,7 +2,7 @@
 
 Source: [Om Patel (@om_patel5), 25 December 2026](https://x.com/om_patel5/status/2136347072240742774), "if you're serious about marketing your app and going viral, i'm begging you to read this" — 10 image cards. Each card summarises a YouTube video (channel, views and length as of 25 December 2026) into five lessons, three "Do it in your app" actions and one "Careful" line. See the [audit log](../audit-log/2026-12-25-om-patel-app-marketing-viral-playbook.md) and [source note](source-notes/2026-12-25-om-patel-app-marketing-viral-playbook.md).
 
-**What it is.** Ten practical app-growth lessons: pricing and comparison, casino-style mechanics, fake-ad performance, paywall psychology, positioning, variable rewards, hooks, paid-style launches, long-running campaigns and brand ritual. It is marketing content, not a study.
+**What it is.** Ten practical app-growth lessons: pricing and comparison, casino-style mechanics, fake-ad performance, paywall psychology, positioning, variable rewards, hooks, paid-style launches, long-running campaigns and brand ritual. It is marketing content, not a study. Companion: [App marketing case studies](app-marketing-case-studies.md) (27 December 2026) — ten founder case studies with the channel that worked.
 
 **When to use.**
 - You need options for pricing, paywall, onboarding, ad creative, store listing or a launch.

@@ -18,6 +18,8 @@ official_guidance:
 
 Turn a validated topic into a small, useful page system with one clear conversion destination and inspectable contextual links. Use it after keyword/intent research and before drafting a cluster.
 
+For an ongoing internal-link programme, `workflows/internal-link-tiering.md` is the main path. This playbook supplies the page roles and the ledger the programme reuses.
+
 The source author reports a field study of 510 websites across 41 commercial searches, 40.4 million ranked keywords, and a 25,538-page crawl. It reports an association between deeper topic coverage and better positions, plus weak article-to-product linking on sampled sites. These are **self-reported observational findings**, not independently replicated causal proof. Do not turn them into a universal “topical authority score,” a guaranteed ranking lift, or a claim that backlinks no longer matter.
 
 The source video separately claims the project was “closing in on 49,000 AI mentions over three months.” It does not define an AI mention, identify the measured platforms, provide a baseline or control, separate branded from non-branded mentions, or isolate this playbook from other changes. Treat it as an unverified source-authored outcome, not evidence that topic architecture caused rankings, citations, traffic, or sales.

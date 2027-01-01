@@ -91,6 +91,10 @@ Comparison pins (23 October 2026):
 
 [Justinas Rolando's post](https://x.com/justinasroland0/status/2134642282045276541) claims macpip.com reached DR 0 → 71 in 50 days from 17 directory listings and ranks those hosts by claimed Ahrefs DR. The [source review](../../../audit-log/2026-12-20-justinas-macpip-17-directories.md) reconciles the list with [DIR-2026-12-13-01](../../macpip.md): twelve hosts overlap and five hosts are new leads (turbo0.com, peerpush.com, nicklaunches.com, uneed.best, votekicker.com). Keep DR values as unverified source metadata; the post gives no referring-domain, traffic or ranking evidence. The author runs MacPip, so the post is also a submission pitch.
 
+## Sergiu Chiriac 57-free-directories list — 27 December 2026
+
+[Sergiu Chiriac's 27 December post](https://x.com/s_chiriac/status/2137220461125927233) names 57 free, dofollow, DR 50+ startup directories with no badge and 1K+ monthly visits (picked from 350+ on aidirectori.es). The [57-row transcription](../../../assets/chiriac-directory-source-20261227.csv) records every entry with its claimed DR, claimed visits and `UNVERIFIED_SOURCE_LEAD`; the [source note](../../chiriac-directory-source.md) also holds the 14 December crosswalk. This is a discovery inventory only: no tracker rows, no live checks and no queue changes. Recheck route, cost, badge and link attribute on the destination before any submission.
+
 ## Conditional local-entity baseline
 
 A 2026-08-09 social checklist named 35 business profiles, general directories, maps, and content/community platforms as a universal “backlink starter pack.” The list is retained as a discovery source, not imported wholesale. A physical or service-area business may have a legitimate local-entity lane, but an online-only startup should not manufacture a location or create irrelevant profiles for links.

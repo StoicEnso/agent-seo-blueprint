@@ -151,3 +151,7 @@ A brief exists with a qualified live SERP, stable yearless URL, checked evidence
 ## Journalist follow-up branch
 
 For a finished chart/CSV/quote packet matched to a recent article, load [[journalist-ready-data-packets]]. It adds reporter-fit, aggregate-data privacy, deterministic chart and first-email packaging checks; it does not replace this playbook’s source, search-fit, architecture or publication gates.
+
+## AI-writer citation variant
+
+For the AI-writer citation route — a single topic statistics page built from first-party and verified public numbers, plus the build and monthly refresh prompts — load [[statistics-page-ai-citations]] (`references/statistics-page-ai-citations.md`). It adds the AI-citation mechanism and the prompt workflow; this playbook's SERP qualification, stable URL, evidence ledger, approval and measurement gates still apply.

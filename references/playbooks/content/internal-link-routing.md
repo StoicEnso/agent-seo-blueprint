@@ -13,6 +13,8 @@ Use this when informational pages have relevant search exposure and commercial p
 
 Route traffic to money. Do not sprinkle "related posts".
 
+**This is the supporting playbook for the main ongoing internal-link path.** `workflows/internal-link-tiering.md` is the default route for an ongoing internal-link programme; use this playbook for the route map, page roles and single-link audits that the programme consumes. The evidence rules below still apply.
+
 ## Two modes, named before any work starts
 
 - **Audit-only.** Read, measure, write drafts and evidence files. Change no page, source file, account or configuration. Validate proposed text in memory or in prepared copies under the report directory, never by editing the source tree. Record a before/after source inventory with source paths and byte SHA-256 hashes; the relevant source bytes must be unchanged. List evidence paths separately from source paths. Report live and draft-only counts separately: the audit makes no live writes, and draft counts are not an "after" improvement.
