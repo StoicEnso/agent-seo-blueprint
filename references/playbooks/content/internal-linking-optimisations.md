@@ -16,6 +16,8 @@ official_guidance:
 
 Find existing pages that already discuss a destination's topic but lack a useful contextual link to it. Keep this inside the existing topic architecture and internal-link ledger, rather than building a second content or backlink programme. An internal link joins two pages on the same site; it is not an acquired external backlink.
 
+This is a supporting playbook for the main ongoing internal-link path (`workflows/internal-link-tiering.md`); the saved-HTML scan below feeds candidate links into that programme's ledger.
+
 Use this for a homepage, product page, guide or calculator with a clear keyword/intent owner. Do not point every related phrase at the homepage. A specific calculator, comparison or guide is often the better destination.
 
 ## Source, coverage and limits

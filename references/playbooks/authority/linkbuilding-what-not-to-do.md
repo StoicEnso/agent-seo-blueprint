@@ -39,4 +39,8 @@ tools: [ahrefs, search-console]
 - Letting affiliate or PBN spam accumulate without disavowing it.
 - Confusing your own legitimate content ring with a PBN — the difference is real, useful, individually-earned properties vs. bought interlinked junk.
 
+## Paid listicle placements and AI answers
+
+A paid placement in a third-party listicle is still a paid link. Google's link-spam policy covers buying or selling links for ranking, including advertorials whose links pass ranking credit; a paid placement needs disclosure and a qualified link (`rel="sponsored"` or `rel="nofollow"`). If a publisher offers a followed link for money, decline. Where a project still considers a disclosed, qualified placement as advertising, screen the page against the citations AI answers already make for the buyer's fan-out queries — see [AI-search listicle placements](../../ai-search-listicle-placements.md). A placement is not an earned link and gives no citation guarantee.
+
 **Related.** [[content-rings-for-links]] (the PBN line), [[acquiring-domain-authority]] (niche-mismatch de-ranking), [[affiliate-programs]] (disavow workflow for affiliate spam), [[other-link-building]] (ABC boosting / swap-overuse risk), [[understanding-authority]]. Course ref: 04-14.
